@@ -1,0 +1,9 @@
+Metric,Value
+Total Customers,"2,000"
+Churned,352
+Retained,"1,648"
+Overall Churn Rate,17.6%
+Avg CLV (All),$854.52
+Avg CLV (Retained),$902.43
+Avg CLV (Churned),$630.21
+Est. Revenue at Risk,"$300,792"

@@ -1,0 +1,2001 @@
+customer_id,join_date,churn_date,churned,gender,age,region,plan,monthly_charge,tenure_months,support_calls,payment_delays,num_products,has_tech_support,has_online_backup,payment_method,satisfaction_score,clv
+CUST00001,2022-04-13,,0,Female,55,Central,Premium,99.41,26,1,0,1,1,1,E-Wallet,2.6,2532.95
+CUST00002,2023-03-12,2024-03-06,1,Female,36,Central,Basic,29.62,15,1,3,3,1,0,Credit Card,5.0,435.39
+CUST00003,2024-05-10,2024-06-09,1,Male,53,North,Standard,56.8,1,1,1,1,1,0,E-Wallet,3.2,55.66
+CUST00004,2022-09-28,,0,Male,30,South,Premium,94.69,21,1,1,2,1,1,E-Wallet,2.6,1948.78
+CUST00005,2022-04-17,,0,Female,63,North,Basic,31.38,26,2,0,2,0,0,E-Wallet,2.7,783.28
+CUST00006,2022-03-13,,0,Male,20,North,Premium,103.66,28,1,3,2,0,0,E-Wallet,2.2,2844.46
+CUST00007,2023-12-02,,0,Female,27,Central,Basic,29.0,7,0,0,2,0,1,Credit Card,1.3,203.0
+CUST00008,2022-01-21,,0,Female,55,West,Standard,64.75,29,0,0,2,0,1,Credit Card,3.4,1877.79
+CUST00009,2023-09-07,2024-05-04,1,Female,18,North,Standard,59.46,9,4,2,3,0,1,Bank Transfer,1.9,492.33
+CUST00010,2022-05-02,,0,Female,44,South,Premium,94.13,26,1,1,3,0,1,Cash,3.8,2398.4
+CUST00011,2023-04-12,,0,Female,63,East,Basic,32.74,14,1,0,3,1,0,Bank Transfer,4.5,449.26
+CUST00012,2022-08-03,,0,Male,25,North,Standard,58.55,23,1,2,1,1,1,Cash,3.9,1319.77
+CUST00013,2022-11-27,,0,Female,68,North,Premium,103.02,19,1,0,3,0,0,Cash,3.5,1918.16
+CUST00014,2023-04-04,,0,Female,63,South,Standard,56.16,15,3,1,1,1,1,Cash,2.0,791.82
+CUST00015,2022-03-29,,0,Male,59,West,Standard,61.23,27,0,2,1,0,1,Cash,4.3,1653.11
+CUST00016,2023-01-08,,0,Female,34,North,Basic,27.59,17,2,0,4,1,1,E-Wallet,5.0,450.25
+CUST00017,2022-04-10,,0,Female,26,North,Standard,60.59,27,2,3,3,1,1,E-Wallet,4.9,1570.6
+CUST00018,2024-05-21,,0,Female,23,West,Basic,32.29,1,1,1,2,0,1,E-Wallet,2.2,31.64
+CUST00019,2023-10-26,,0,Female,60,South,Basic,31.59,8,3,2,3,1,0,Credit Card,3.4,237.58
+CUST00020,2022-05-11,,0,Female,42,North,Standard,60.2,26,2,1,4,0,1,Credit Card,3.2,1502.54
+CUST00021,2023-10-24,2024-05-21,1,Female,56,West,Basic,25.85,8,1,1,2,0,1,Credit Card,3.1,202.7
+CUST00022,2022-11-05,,0,Female,66,North,Premium,102.18,20,1,1,2,0,1,Credit Card,3.5,2002.75
+CUST00023,2024-02-09,,0,Female,45,East,Premium,103.08,4,1,3,3,1,0,Credit Card,5.0,404.09
+CUST00024,2022-12-10,,0,Female,50,Central,Standard,56.86,18,2,1,1,1,0,Cash,3.6,982.56
+CUST00025,2023-05-07,,0,Female,54,East,Premium,97.3,14,3,0,1,1,0,E-Wallet,3.1,1280.49
+CUST00026,2023-02-18,,0,Female,26,North,Standard,63.21,16,1,1,3,1,0,Credit Card,3.8,991.14
+CUST00027,2024-03-16,,0,Male,35,South,Basic,29.36,3,2,0,2,0,1,E-Wallet,2.2,84.57
+CUST00028,2023-01-21,,0,Female,38,Central,Premium,97.38,17,2,0,1,1,0,Bank Transfer,2.8,1589.24
+CUST00029,2022-07-11,,0,Female,19,East,Basic,30.81,24,0,1,2,0,0,Credit Card,4.5,739.38
+CUST00030,2022-10-04,,0,Male,60,West,Basic,28.07,21,3,0,2,0,1,E-Wallet,3.7,554.19
+CUST00031,2022-06-10,,0,Female,55,South,Premium,100.47,25,0,0,4,1,1,Credit Card,5.0,2511.83
+CUST00032,2023-04-05,2023-09-02,1,Male,57,East,Standard,58.75,15,1,1,3,0,1,E-Wallet,3.8,863.63
+CUST00033,2022-11-10,,0,Male,53,West,Premium,99.01,19,1,1,2,0,1,Credit Card,2.3,1843.52
+CUST00034,2022-01-22,,0,Female,67,North,Basic,33.32,29,1,0,4,1,0,Bank Transfer,1.9,946.99
+CUST00035,2022-09-10,,0,Male,60,West,Standard,52.58,21,2,0,4,1,0,E-Wallet,4.5,1060.1
+CUST00036,2024-01-18,,0,Female,54,East,Basic,31.65,5,1,0,2,1,0,Credit Card,2.5,155.11
+CUST00037,2024-05-06,,0,Female,32,East,Standard,62.83,1,5,1,4,0,1,Cash,2.4,56.54
+CUST00038,2023-07-15,,0,Female,45,North,Premium,98.12,11,0,0,2,0,0,Credit Card,3.0,1079.36
+CUST00039,2023-04-20,,0,Male,35,West,Standard,62.8,14,1,1,1,1,1,Bank Transfer,4.5,861.66
+CUST00040,2022-02-28,2023-03-25,1,Male,51,West,Basic,27.11,28,1,3,1,1,0,Cash,3.1,743.98
+CUST00041,2023-05-26,,0,Female,39,North,Basic,28.01,13,1,3,3,1,1,Cash,2.7,356.85
+CUST00042,2023-11-13,,0,Other,28,West,Basic,27.66,7,1,1,2,1,1,Credit Card,4.7,189.78
+CUST00043,2023-04-21,,0,Female,30,North,Standard,62.84,14,2,1,3,1,1,Credit Card,4.5,844.62
+CUST00044,2023-12-01,,0,Male,21,South,Premium,94.76,7,2,2,3,0,1,E-Wallet,5.0,636.75
+CUST00045,2024-02-22,,0,Female,39,East,Basic,34.91,4,1,1,1,1,1,Credit Card,4.9,136.85
+CUST00046,2022-07-09,,0,Female,24,South,Standard,59.08,24,1,0,1,1,1,Bank Transfer,4.6,1389.45
+CUST00047,2023-11-18,,0,Female,60,Central,Premium,101.83,7,4,1,2,1,1,E-Wallet,2.7,655.82
+CUST00048,2023-07-17,,0,Male,41,Central,Standard,61.58,11,2,0,1,0,1,Bank Transfer,4.2,650.24
+CUST00049,2024-05-25,,0,Female,21,Central,Standard,60.44,1,1,1,2,1,1,Credit Card,4.7,59.23
+CUST00050,2023-07-21,,0,Female,45,North,Premium,98.19,11,1,1,2,1,0,Bank Transfer,5.0,1058.47
+CUST00051,2022-09-01,,0,Other,32,West,Basic,33.72,22,1,1,2,1,1,Cash,3.7,726.94
+CUST00052,2024-04-11,,0,Male,18,South,Basic,28.45,2,0,1,2,1,0,Bank Transfer,3.0,56.89
+CUST00053,2023-05-20,,0,Female,20,South,Basic,27.8,13,0,0,2,0,0,E-Wallet,2.6,361.35
+CUST00054,2022-05-11,,0,Female,31,South,Premium,102.62,26,3,1,3,0,1,Credit Card,4.5,2508.11
+CUST00055,2023-04-30,,0,Male,55,South,Premium,100.43,14,2,1,4,0,0,Credit Card,2.8,1349.74
+CUST00056,2024-03-29,,0,Female,67,Central,Premium,104.06,3,1,0,3,0,0,Credit Card,3.6,305.95
+CUST00057,2023-10-09,2023-12-08,1,Female,18,South,Basic,29.8,8,1,1,2,1,0,Bank Transfer,2.6,233.65
+CUST00058,2022-01-21,,0,Male,55,West,Standard,58.04,29,1,1,1,0,1,Credit Card,3.3,1649.42
+CUST00059,2024-04-20,,0,Male,55,Central,Basic,30.81,2,3,0,3,1,1,Bank Transfer,3.9,57.93
+CUST00060,2022-06-16,,0,Female,38,South,Basic,28.65,24,0,0,4,0,1,E-Wallet,3.8,687.53
+CUST00061,2022-10-01,,0,Male,65,North,Standard,58.12,21,1,0,1,0,1,E-Wallet,4.2,1196.2
+CUST00062,2023-01-23,,0,Female,46,East,Premium,102.49,17,1,2,1,0,1,Credit Card,2.1,1707.41
+CUST00063,2023-08-24,,0,Male,22,East,Premium,105.48,10,0,0,1,1,0,E-Wallet,3.4,1054.85
+CUST00064,2022-11-12,,0,Female,66,East,Standard,59.25,19,1,0,3,0,0,E-Wallet,3.0,1103.25
+CUST00065,2022-01-14,,0,Male,27,Central,Basic,27.07,29,0,2,2,0,1,Credit Card,2.5,784.91
+CUST00066,2022-08-30,,0,Female,45,South,Basic,29.53,22,0,1,1,1,0,Credit Card,2.8,649.65
+CUST00067,2024-02-16,,0,Other,38,Central,Basic,31.53,4,0,1,3,1,0,Bank Transfer,2.6,126.14
+CUST00068,2022-12-12,,0,Other,67,West,Premium,100.76,18,1,0,2,1,1,Bank Transfer,3.8,1777.45
+CUST00069,2023-07-19,2023-09-17,1,Female,24,North,Premium,103.57,11,2,2,2,0,1,Credit Card,3.9,1093.73
+CUST00070,2024-06-16,,0,Male,20,North,Standard,61.99,1,1,1,2,0,0,Credit Card,4.4,60.75
+CUST00071,2022-12-06,2023-05-05,1,Female,62,East,Standard,56.68,19,1,1,1,1,1,Credit Card,3.8,1055.38
+CUST00072,2022-04-02,2023-05-27,1,Male,64,East,Basic,28.51,27,1,0,2,1,1,Cash,3.7,754.38
+CUST00073,2023-01-02,,0,Male,37,East,Basic,25.85,18,1,1,2,1,1,E-Wallet,3.6,455.95
+CUST00074,2023-03-31,2024-03-25,1,Male,36,South,Standard,63.42,15,2,0,2,0,1,Bank Transfer,4.2,913.31
+CUST00075,2023-03-04,,0,Female,52,West,Basic,24.01,16,2,1,3,0,0,Cash,1.4,368.86
+CUST00076,2023-05-24,,0,Female,21,West,Standard,56.14,13,0,0,3,0,1,Bank Transfer,3.4,729.82
+CUST00077,2024-02-15,,0,Female,22,West,Premium,98.45,4,3,1,1,1,1,E-Wallet,3.8,370.19
+CUST00078,2022-02-04,2022-12-31,1,Male,18,West,Standard,61.68,29,3,0,2,0,1,Credit Card,5.0,1681.44
+CUST00079,2022-07-25,,0,Male,21,East,Basic,28.43,23,0,1,3,1,1,Bank Transfer,2.4,653.78
+CUST00080,2022-03-22,,0,Other,29,North,Basic,28.89,27,1,2,1,0,1,Credit Card,2.4,764.54
+CUST00081,2023-07-16,,0,Male,44,East,Standard,58.95,11,4,0,1,1,1,Bank Transfer,1.2,596.61
+CUST00082,2024-05-21,,0,Male,59,West,Standard,60.51,1,1,0,2,0,0,Credit Card,2.1,59.3
+CUST00083,2023-01-23,2023-04-23,1,Male,40,East,Standard,56.33,17,1,1,2,1,1,Credit Card,3.3,938.43
+CUST00084,2022-01-02,,0,Female,42,West,Standard,57.15,30,1,1,1,0,1,Credit Card,2.8,1680.16
+CUST00085,2023-01-25,,0,Female,38,Central,Standard,65.03,17,1,1,3,1,1,Bank Transfer,2.8,1083.45
+CUST00086,2023-07-20,,0,Male,69,North,Premium,101.2,11,1,1,2,1,1,E-Wallet,3.5,1090.91
+CUST00087,2022-04-16,,0,Male,41,Central,Basic,32.27,26,1,0,4,0,0,Bank Transfer,4.1,822.3
+CUST00088,2024-02-11,,0,Female,42,South,Premium,100.16,4,2,1,1,1,0,E-Wallet,3.5,384.63
+CUST00089,2024-04-01,,0,Female,62,East,Basic,29.57,3,1,1,3,1,1,E-Wallet,3.5,86.93
+CUST00090,2023-04-22,,0,Male,63,South,Basic,31.36,14,0,0,1,1,0,Bank Transfer,3.9,439.06
+CUST00091,2023-12-04,,0,Female,49,East,Standard,62.17,6,1,1,2,1,0,Credit Card,1.7,365.58
+CUST00092,2023-02-06,,0,Male,49,Central,Standard,62.53,17,0,1,2,1,1,Cash,3.6,1062.98
+CUST00093,2023-12-31,,0,Male,22,West,Premium,99.61,6,0,1,2,0,1,Credit Card,3.4,597.66
+CUST00094,2023-07-10,,0,Female,53,West,Standard,62.86,11,3,1,3,0,1,E-Wallet,3.5,649.93
+CUST00095,2022-06-11,,0,Male,63,East,Premium,92.59,25,1,0,1,1,1,Bank Transfer,2.9,2268.49
+CUST00096,2022-07-21,,0,Female,59,West,Premium,102.67,23,0,0,2,1,1,Bank Transfer,3.3,2361.34
+CUST00097,2022-09-27,,0,Male,66,Central,Standard,58.71,21,1,2,1,0,1,Credit Card,3.9,1208.24
+CUST00098,2024-05-12,,0,Male,59,West,Standard,61.65,1,3,0,3,1,0,Bank Transfer,5.0,57.95
+CUST00099,2024-03-26,,0,Other,56,Central,Standard,58.04,3,2,1,1,0,0,E-Wallet,1.8,167.16
+CUST00100,2022-09-28,2024-02-20,1,Male,33,South,Premium,96.01,21,1,3,3,1,1,E-Wallet,4.1,1975.88
+CUST00101,2023-04-01,,0,Female,50,Central,Premium,101.01,15,1,2,3,1,1,Cash,4.7,1484.83
+CUST00102,2023-04-07,,0,Male,66,North,Basic,25.49,15,1,0,3,1,0,Credit Card,2.2,374.64
+CUST00103,2023-12-28,,0,Male,38,North,Premium,98.79,6,1,1,1,0,0,Bank Transfer,3.3,580.89
+CUST00104,2022-09-09,,0,Male,26,North,Basic,27.55,22,2,0,2,0,1,Credit Card,3.8,581.91
+CUST00105,2023-12-03,,0,Female,23,East,Standard,59.46,7,3,0,1,0,1,Cash,5.0,391.28
+CUST00106,2022-10-23,,0,Male,68,East,Basic,32.38,20,2,0,3,1,1,Credit Card,5.0,621.73
+CUST00107,2023-12-26,,0,Female,62,East,Standard,58.52,6,0,0,3,0,1,Bank Transfer,2.2,351.12
+CUST00108,2023-12-21,,0,Male,52,Central,Premium,100.93,6,1,0,2,1,1,Cash,3.2,593.49
+CUST00109,2024-01-19,,0,Other,56,East,Basic,32.21,5,0,1,3,1,1,Bank Transfer,3.7,161.04
+CUST00110,2022-12-04,2023-11-29,1,Male,39,South,Basic,28.17,19,2,1,1,1,0,Bank Transfer,4.1,513.79
+CUST00111,2024-05-28,,0,Female,58,North,Basic,28.21,1,3,2,2,1,1,Credit Card,3.7,26.52
+CUST00112,2022-02-22,,0,Female,22,Central,Standard,64.1,28,0,0,1,1,1,Bank Transfer,2.6,1794.74
+CUST00113,2024-03-02,,0,Female,59,North,Basic,29.75,4,0,1,4,0,0,Cash,2.5,119.01
+CUST00114,2022-08-05,,0,Female,40,East,Basic,31.52,23,1,1,3,1,0,Bank Transfer,2.0,710.4
+CUST00115,2024-02-03,2024-05-03,1,Female,34,Central,Basic,31.49,4,2,0,3,1,1,Credit Card,1.5,120.94
+CUST00116,2022-07-07,,0,Female,29,West,Standard,56.4,24,1,1,4,0,1,Credit Card,1.9,1326.43
+CUST00117,2023-01-15,,0,Male,40,South,Basic,27.71,17,2,0,2,1,1,Credit Card,4.7,452.18
+CUST00118,2023-05-08,,0,Male,33,East,Standard,61.12,13,3,0,4,0,0,Bank Transfer,4.2,746.84
+CUST00119,2022-02-10,2024-01-01,1,Female,20,East,Basic,23.79,29,1,0,2,0,1,Credit Card,4.1,676.06
+CUST00120,2022-06-06,,0,Female,47,South,Standard,59.36,25,3,1,3,1,1,Bank Transfer,3.3,1394.87
+CUST00121,2022-01-15,2024-05-04,1,Female,39,South,Basic,27.39,29,0,1,3,1,0,Bank Transfer,3.5,794.43
+CUST00122,2024-03-23,,0,Female,26,West,Standard,63.32,3,0,2,1,1,1,E-Wallet,3.2,189.96
+CUST00123,2022-03-06,,0,Male,46,East,Basic,31.03,28,1,2,2,1,0,Credit Card,1.9,851.42
+CUST00124,2024-05-06,2024-06-05,1,Male,64,East,Standard,63.56,1,0,2,1,1,1,E-Wallet,4.1,63.56
+CUST00125,2024-04-18,,0,Female,54,North,Premium,99.87,2,3,1,4,1,1,Bank Transfer,4.4,187.76
+CUST00126,2023-06-05,,0,Male,40,Central,Premium,99.65,13,2,2,1,1,1,Bank Transfer,2.3,1243.61
+CUST00127,2022-12-10,,0,Male,30,Central,Standard,59.08,18,0,0,2,1,1,Cash,2.3,1063.35
+CUST00128,2022-05-09,,0,Female,49,North,Standard,58.48,26,2,1,3,0,1,Credit Card,3.9,1459.68
+CUST00129,2023-10-10,,0,Male,63,Central,Premium,108.04,8,1,2,1,0,1,Bank Transfer,3.8,847.06
+CUST00130,2023-04-17,,0,Female,69,South,Standard,62.41,14,0,0,2,0,1,Credit Card,4.2,873.76
+CUST00131,2022-03-04,,0,Male,64,Central,Basic,26.79,28,4,0,2,1,0,Bank Transfer,4.9,690.15
+CUST00132,2022-05-19,,0,Female,65,Central,Premium,107.91,25,1,2,1,1,1,Bank Transfer,2.4,2643.74
+CUST00133,2023-05-14,,0,Male,40,North,Standard,58.78,13,1,0,3,1,0,Credit Card,3.4,748.79
+CUST00134,2023-08-16,2023-10-15,1,Male,62,West,Basic,30.95,10,0,2,1,0,0,E-Wallet,2.5,309.53
+CUST00135,2023-01-27,,0,Male,34,Central,Basic,32.81,17,2,1,1,1,0,Bank Transfer,2.6,535.44
+CUST00136,2023-11-06,,0,Male,57,Central,Basic,25.38,7,1,1,2,0,0,E-Wallet,3.1,174.08
+CUST00137,2023-02-23,,0,Male,38,West,Standard,57.51,16,0,0,2,0,1,Credit Card,4.9,920.13
+CUST00138,2022-10-16,2023-02-13,1,Male,19,North,Basic,34.93,20,3,2,4,1,1,Credit Card,4.6,656.77
+CUST00139,2023-01-14,,0,Female,54,West,Basic,29.32,17,0,2,3,1,0,E-Wallet,3.4,498.36
+CUST00140,2024-02-12,2024-04-12,1,Male,23,North,Basic,32.99,4,3,2,2,1,1,Credit Card,1.3,124.03
+CUST00141,2023-05-05,,0,Female,61,South,Standard,58.63,14,4,0,2,0,1,E-Wallet,3.9,755.15
+CUST00142,2022-08-19,,0,Female,35,North,Standard,59.7,22,3,1,2,0,1,Credit Card,3.9,1234.7
+CUST00143,2022-02-10,,0,Female,47,South,Basic,35.35,29,2,1,1,1,0,Credit Card,2.6,984.03
+CUST00144,2022-01-28,,0,Male,39,South,Basic,31.3,29,0,1,2,0,0,E-Wallet,4.3,907.77
+CUST00145,2022-05-15,,0,Female,50,North,Basic,28.96,25,3,2,3,0,0,E-Wallet,2.5,680.45
+CUST00146,2022-07-20,,0,Male,47,East,Premium,97.94,23,1,0,2,0,0,Bank Transfer,4.3,2207.57
+CUST00147,2024-04-19,2024-05-19,1,Male,34,North,Standard,58.21,2,0,1,1,1,1,E-Wallet,3.7,116.43
+CUST00148,2024-02-19,,0,Other,60,Central,Standard,63.71,4,3,0,2,1,1,E-Wallet,2.0,239.57
+CUST00149,2022-02-02,,0,Male,49,Central,Basic,32.29,29,1,2,1,1,0,Bank Transfer,3.1,917.58
+CUST00150,2022-02-17,,0,Female,59,East,Standard,56.54,28,0,1,3,1,0,Cash,3.6,1583.23
+CUST00151,2023-05-18,,0,Female,68,South,Standard,60.25,13,4,1,2,1,0,E-Wallet,3.8,720.61
+CUST00152,2023-02-11,,0,Female,31,East,Basic,29.79,16,1,0,2,1,1,Bank Transfer,4.5,467.1
+CUST00153,2023-07-28,,0,Female,27,Central,Basic,30.94,11,0,0,2,1,0,Bank Transfer,4.7,340.32
+CUST00154,2023-12-29,2024-04-27,1,Male,64,East,Standard,58.18,6,2,2,4,1,1,Cash,3.3,335.11
+CUST00155,2024-03-15,,0,Male,68,North,Premium,103.28,3,0,2,1,0,1,Credit Card,4.1,309.85
+CUST00156,2022-04-09,2023-12-30,1,Female,53,East,Premium,99.99,27,2,1,3,1,0,Credit Card,5.0,2591.64
+CUST00157,2023-11-15,,0,Male,51,South,Standard,61.11,7,1,0,2,0,1,Credit Card,2.5,419.22
+CUST00158,2024-05-21,,0,Male,26,North,Standard,57.64,1,1,1,3,0,1,Credit Card,2.9,56.48
+CUST00159,2023-12-27,,0,Male,59,West,Basic,27.79,6,0,0,3,1,1,Credit Card,1.8,166.72
+CUST00160,2023-07-01,,0,Male,45,Central,Standard,67.96,12,3,2,1,0,1,E-Wallet,2.9,766.62
+CUST00161,2024-01-09,,0,Male,28,Central,Standard,65.39,5,0,0,3,1,1,E-Wallet,3.7,326.95
+CUST00162,2023-09-05,,0,Male,31,East,Basic,29.78,9,1,1,3,1,0,Credit Card,1.4,262.67
+CUST00163,2023-04-07,,0,Female,56,North,Premium,104.59,15,0,0,1,0,0,E-Wallet,3.9,1568.84
+CUST00164,2023-10-05,,0,Female,64,West,Basic,33.63,8,2,0,1,1,1,Bank Transfer,3.0,258.26
+CUST00165,2024-02-08,2024-05-08,1,Female,36,North,Basic,28.11,4,1,1,2,1,1,Bank Transfer,3.4,110.21
+CUST00166,2022-01-05,,0,Male,32,Central,Standard,57.82,30,1,0,3,0,0,Bank Transfer,2.3,1699.77
+CUST00167,2022-08-06,,0,Male,45,North,Standard,62.0,23,2,0,3,1,1,E-Wallet,3.4,1368.87
+CUST00168,2023-05-18,,0,Male,41,West,Standard,60.77,13,3,0,3,1,1,Credit Card,5.0,742.61
+CUST00169,2024-02-06,,0,Female,25,East,Basic,28.78,4,1,0,3,0,0,Credit Card,3.1,112.83
+CUST00170,2023-02-02,,0,Female,60,South,Premium,102.15,17,5,0,3,0,1,Credit Card,1.3,1562.95
+CUST00171,2024-05-20,2024-06-19,1,Male,26,North,Standard,55.66,1,2,1,2,0,1,E-Wallet,4.7,53.44
+CUST00172,2024-03-05,,0,Female,64,South,Standard,60.34,3,1,1,1,0,1,E-Wallet,4.0,177.38
+CUST00173,2023-01-28,,0,Male,50,Central,Premium,96.27,17,0,0,4,0,1,Credit Card,3.6,1636.64
+CUST00174,2022-07-26,,0,Female,50,East,Standard,56.37,23,2,0,1,1,0,Credit Card,4.1,1244.69
+CUST00175,2022-01-15,,0,Female,36,East,Basic,27.87,29,3,0,2,0,1,E-Wallet,3.6,759.73
+CUST00176,2024-05-07,,0,Female,20,North,Premium,101.08,1,4,0,3,1,1,E-Wallet,5.0,92.99
+CUST00177,2023-07-08,,0,Female,27,East,Basic,27.96,11,1,0,2,0,1,Bank Transfer,4.3,301.46
+CUST00178,2024-06-10,2024-06-30,1,Female,57,North,Basic,26.34,1,1,1,1,1,0,E-Wallet,3.0,25.81
+CUST00179,2023-04-06,,0,Male,64,North,Standard,61.42,15,1,1,1,1,1,Cash,5.0,902.9
+CUST00180,2023-11-22,,0,Female,59,South,Premium,104.47,7,0,0,2,1,1,Credit Card,5.0,731.28
+CUST00181,2023-07-29,2024-03-25,1,Male,18,East,Basic,31.91,11,1,1,4,1,0,Bank Transfer,4.4,343.95
+CUST00182,2024-05-13,,0,Female,46,North,Standard,65.4,1,3,0,2,0,1,Credit Card,3.9,61.47
+CUST00183,2024-01-13,2024-03-13,1,Female,67,South,Basic,34.22,5,1,2,2,1,1,E-Wallet,2.6,167.67
+CUST00184,2022-08-29,,0,Female,51,West,Standard,58.53,22,1,0,2,0,0,Bank Transfer,4.2,1261.86
+CUST00185,2023-07-18,2024-05-13,1,Male,68,South,Standard,61.89,11,3,2,1,0,1,Credit Card,3.9,639.91
+CUST00186,2022-04-06,,0,Female,30,South,Standard,59.72,27,1,0,1,0,0,E-Wallet,3.5,1580.06
+CUST00187,2024-06-18,,0,Female,18,North,Basic,33.18,1,1,1,1,1,0,E-Wallet,4.2,32.51
+CUST00188,2024-01-04,,0,Female,51,Central,Standard,59.71,5,1,0,2,0,0,Credit Card,3.6,292.6
+CUST00189,2023-04-30,,0,Male,46,Central,Premium,97.62,14,4,1,1,1,0,Credit Card,4.0,1257.4
+CUST00190,2023-02-11,,0,Male,65,Central,Standard,64.11,16,4,2,1,1,0,Credit Card,4.5,943.7
+CUST00191,2022-08-19,,0,Male,64,South,Standard,60.94,22,0,0,3,1,1,Bank Transfer,2.2,1340.75
+CUST00192,2024-01-19,,0,Male,30,North,Premium,98.0,5,1,0,3,0,0,E-Wallet,2.5,480.2
+CUST00193,2023-10-17,2024-01-15,1,Female,65,East,Basic,28.49,8,3,0,4,0,1,Bank Transfer,2.6,214.27
+CUST00194,2022-06-20,,0,Male,66,South,Standard,57.98,24,1,0,2,0,1,Bank Transfer,5.0,1363.7
+CUST00195,2023-06-25,,0,Other,46,South,Premium,96.98,12,1,1,1,0,1,E-Wallet,4.1,1140.54
+CUST00196,2022-02-05,2022-12-02,1,Male,56,North,Basic,28.56,29,2,0,3,1,1,Bank Transfer,4.2,795.04
+CUST00197,2023-06-09,,0,Male,41,West,Standard,61.11,12,1,0,1,1,1,Bank Transfer,4.6,718.64
+CUST00198,2022-06-09,,0,Female,43,South,Basic,30.18,25,1,0,3,1,1,Bank Transfer,2.5,739.46
+CUST00199,2024-04-18,,0,Female,34,West,Standard,58.68,2,1,1,3,1,0,E-Wallet,1.5,115.0
+CUST00200,2023-11-30,,0,Female,24,West,Standard,64.48,7,1,1,3,1,1,Credit Card,3.4,442.31
+CUST00201,2022-08-31,,0,Female,30,Central,Basic,23.96,22,2,1,4,0,1,Credit Card,4.4,506.0
+CUST00202,2022-03-27,,0,Female,22,North,Standard,60.91,27,2,0,3,1,0,Credit Card,3.3,1578.75
+CUST00203,2024-03-06,2024-05-05,1,Male,43,West,Basic,29.56,3,0,1,3,0,1,E-Wallet,2.1,88.69
+CUST00204,2023-08-01,,0,Other,66,North,Standard,57.08,11,1,0,1,1,1,Bank Transfer,2.6,615.32
+CUST00205,2023-11-13,,0,Other,20,Central,Basic,31.08,7,0,1,4,1,0,Credit Card,2.3,217.58
+CUST00206,2023-07-11,,0,Female,24,North,Premium,99.33,11,1,1,1,1,1,Cash,2.9,1070.79
+CUST00207,2023-07-28,,0,Male,66,South,Basic,33.73,11,1,0,4,1,1,Cash,2.3,363.62
+CUST00208,2023-10-08,,0,Female,56,West,Premium,102.59,8,2,0,2,1,1,Cash,3.6,787.92
+CUST00209,2024-03-06,2024-04-05,1,Male,18,North,Standard,65.71,3,0,1,1,1,1,Credit Card,3.0,197.13
+CUST00210,2022-01-28,,0,Male,66,East,Basic,28.54,29,2,0,3,1,1,E-Wallet,4.1,794.55
+CUST00211,2023-09-12,,0,Male,34,North,Standard,64.18,9,2,1,1,1,0,Credit Card,2.5,554.51
+CUST00212,2023-07-10,,0,Male,60,West,Standard,56.49,11,4,0,3,0,1,Credit Card,3.8,571.7
+CUST00213,2022-12-06,,0,Female,42,Central,Standard,59.66,19,2,0,1,0,0,Bank Transfer,3.5,1088.16
+CUST00214,2024-03-08,,0,Female,20,Central,Basic,28.59,3,1,1,3,1,1,Bank Transfer,3.9,84.07
+CUST00215,2022-11-27,,0,Female,32,West,Standard,61.8,19,0,0,3,1,0,Credit Card,4.0,1174.15
+CUST00216,2023-10-02,,0,Male,46,South,Basic,31.72,9,1,0,3,1,0,Bank Transfer,4.1,279.81
+CUST00217,2023-05-21,,0,Male,60,South,Basic,27.29,13,1,0,2,0,1,E-Wallet,4.3,347.65
+CUST00218,2022-12-14,,0,Male,49,Central,Standard,61.96,18,1,1,1,0,1,Bank Transfer,4.0,1093.06
+CUST00219,2023-04-18,,0,Other,43,Central,Basic,28.85,14,0,0,3,0,0,Bank Transfer,3.8,403.88
+CUST00220,2022-08-19,,0,Male,33,West,Basic,27.54,22,1,0,1,1,1,Credit Card,2.8,593.75
+CUST00221,2022-07-09,,0,Female,42,South,Basic,29.95,24,1,0,2,0,1,Cash,4.4,704.53
+CUST00222,2022-08-13,2023-01-10,1,Female,45,Central,Basic,25.56,22,4,1,2,0,0,Credit Card,2.8,517.32
+CUST00223,2023-01-20,2023-12-16,1,Male,26,South,Basic,32.78,17,2,0,2,1,0,Bank Transfer,3.2,535.03
+CUST00224,2023-01-12,,0,Female,18,Central,Premium,99.82,17,0,1,1,1,1,Credit Card,2.6,1696.99
+CUST00225,2022-10-10,,0,Female,46,North,Basic,29.89,20,0,1,1,0,1,E-Wallet,2.6,597.78
+CUST00226,2023-09-25,,0,Female,39,East,Standard,59.73,9,2,0,1,1,0,Credit Card,3.2,516.05
+CUST00227,2023-09-20,,0,Female,33,North,Basic,34.93,9,1,1,3,1,1,Bank Transfer,3.3,308.09
+CUST00228,2024-01-15,,0,Male,58,Central,Premium,104.55,5,1,0,1,1,1,Bank Transfer,2.7,512.28
+CUST00229,2022-09-16,2023-06-13,1,Male,68,East,Basic,34.04,21,4,0,4,1,0,E-Wallet,3.5,657.7
+CUST00230,2022-12-25,,0,Female,61,East,Premium,99.73,18,0,1,1,1,0,Credit Card,3.7,1795.23
+CUST00231,2023-12-11,2024-02-09,1,Female,68,Central,Standard,56.64,6,3,1,1,0,0,Bank Transfer,3.0,319.47
+CUST00232,2023-04-01,2024-02-25,1,Male,58,Central,Basic,29.94,15,0,2,2,0,1,Credit Card,5.0,449.13
+CUST00233,2023-02-15,,0,Female,24,South,Premium,100.93,16,1,0,1,1,0,Cash,3.8,1582.63
+CUST00234,2023-10-11,,0,Female,31,Central,Standard,62.43,8,0,0,2,1,0,Bank Transfer,3.6,499.42
+CUST00235,2022-11-14,2023-04-13,1,Female,46,West,Basic,30.92,19,2,0,3,0,1,Bank Transfer,2.8,564.05
+CUST00236,2023-11-08,,0,Male,36,Central,Premium,96.91,7,2,0,1,0,0,Bank Transfer,3.6,651.24
+CUST00237,2022-08-13,,0,Female,36,West,Premium,98.38,22,2,0,3,1,1,Credit Card,3.7,2077.86
+CUST00238,2024-03-29,,0,Female,19,Central,Standard,58.11,3,3,2,2,0,0,Credit Card,3.5,163.87
+CUST00239,2022-08-22,,0,Male,58,South,Basic,31.61,22,4,0,1,1,1,Bank Transfer,4.9,639.73
+CUST00240,2023-11-15,,0,Male,62,West,Premium,101.68,7,3,0,1,0,0,Cash,1.8,669.06
+CUST00241,2023-10-26,,0,Other,32,North,Standard,62.07,8,4,0,4,1,0,Bank Transfer,3.1,456.86
+CUST00242,2024-04-06,,0,Male,20,West,Premium,100.89,2,5,0,1,0,1,E-Wallet,4.2,181.61
+CUST00243,2023-01-09,2024-04-03,1,Female,28,South,Standard,53.81,17,1,1,3,0,1,Credit Card,2.6,896.51
+CUST00244,2023-11-03,2024-05-01,1,Female,63,West,Basic,24.81,8,2,0,2,0,1,Cash,2.0,190.56
+CUST00245,2023-08-31,,0,Male,47,Central,Premium,99.57,10,0,0,1,1,1,Bank Transfer,3.0,995.69
+CUST00246,2023-04-17,,0,Female,57,Central,Basic,30.28,14,0,3,2,0,1,Bank Transfer,4.5,423.98
+CUST00247,2022-08-21,,0,Male,35,South,Basic,33.75,22,0,0,3,1,1,Bank Transfer,2.6,742.52
+CUST00248,2023-11-23,,0,Female,68,East,Standard,60.22,7,0,0,3,1,1,E-Wallet,3.1,421.56
+CUST00249,2022-04-23,,0,Male,65,Central,Standard,57.06,26,1,0,2,1,1,E-Wallet,3.9,1453.94
+CUST00250,2024-04-09,,0,Female,19,North,Basic,31.98,2,0,1,3,0,1,Bank Transfer,2.9,63.95
+CUST00251,2023-05-12,,0,Male,49,South,Premium,99.94,13,0,0,1,1,1,Bank Transfer,3.1,1299.2
+CUST00252,2023-03-18,,0,Male,25,West,Standard,58.78,15,2,1,4,1,0,Credit Card,2.8,846.49
+CUST00253,2023-07-18,,0,Other,39,West,Standard,55.15,11,2,1,3,0,0,Credit Card,2.9,582.34
+CUST00254,2022-09-25,2023-06-22,1,Male,23,North,Premium,100.25,21,1,0,3,1,0,Credit Card,2.3,2063.05
+CUST00255,2023-05-25,,0,Female,29,Central,Standard,60.68,13,1,0,3,1,1,Bank Transfer,3.2,773.02
+CUST00256,2024-03-17,,0,Male,64,South,Basic,27.0,3,1,1,2,1,1,Bank Transfer,4.6,79.38
+CUST00257,2023-01-21,,0,Female,57,North,Basic,32.22,17,2,0,3,0,1,E-Wallet,5.0,525.88
+CUST00258,2023-01-22,,0,Male,53,Central,Premium,101.95,17,1,0,2,1,0,E-Wallet,4.7,1698.56
+CUST00259,2022-04-23,2023-12-14,1,Other,32,South,Basic,30.14,26,1,2,2,0,0,Credit Card,3.6,767.88
+CUST00260,2023-09-05,,0,Male,45,West,Standard,60.03,9,0,0,2,0,1,E-Wallet,5.0,540.23
+CUST00261,2023-09-17,2023-11-16,1,Male,69,South,Standard,62.83,9,2,2,1,0,1,Credit Card,5.0,542.83
+CUST00262,2022-03-22,,0,Male,66,East,Standard,61.09,27,0,0,2,0,0,E-Wallet,3.7,1649.5
+CUST00263,2023-11-30,,0,Male,62,South,Basic,27.88,7,1,0,1,1,1,Credit Card,2.5,191.28
+CUST00264,2022-04-23,,0,Female,35,East,Standard,59.4,26,1,1,1,1,1,E-Wallet,4.8,1513.44
+CUST00265,2022-01-02,,0,Male,19,South,Standard,61.66,30,1,1,2,0,0,Bank Transfer,2.3,1812.82
+CUST00266,2023-10-04,,0,Female,30,East,Premium,93.89,9,0,1,3,0,1,Bank Transfer,2.6,845.04
+CUST00267,2022-08-08,,0,Male,62,West,Basic,27.2,23,1,1,2,0,1,E-Wallet,1.4,612.98
+CUST00268,2023-07-20,,0,Male,32,Central,Standard,62.04,11,2,1,3,1,1,Credit Card,4.2,655.1
+CUST00269,2024-05-04,2024-06-03,1,Female,37,East,Standard,63.62,1,1,4,1,1,0,Credit Card,1.2,62.34
+CUST00270,2024-01-06,,0,Female,46,East,Standard,63.05,5,4,1,2,0,0,Bank Transfer,4.5,290.04
+CUST00271,2022-08-13,,0,Male,59,West,Standard,62.67,22,1,0,1,1,0,E-Wallet,5.0,1351.16
+CUST00272,2023-01-20,,0,Male,46,East,Basic,30.38,17,1,0,1,0,0,Bank Transfer,5.0,506.12
+CUST00273,2023-02-07,2023-07-07,1,Male,20,North,Basic,26.9,16,3,0,2,1,1,Credit Card,2.2,404.63
+CUST00274,2023-09-30,,0,Female,36,West,Standard,59.4,9,3,1,2,1,0,Bank Transfer,1.6,502.53
+CUST00275,2022-05-10,,0,Female,20,North,Standard,54.01,26,1,2,1,0,1,Bank Transfer,2.9,1376.18
+CUST00276,2022-02-22,,0,Male,31,West,Standard,63.89,28,1,0,2,1,0,Bank Transfer,4.4,1753.2
+CUST00277,2023-11-15,2023-12-15,1,Female,57,East,Basic,27.54,7,0,1,3,0,1,E-Wallet,4.7,192.77
+CUST00278,2023-12-31,,0,Female,21,North,Basic,28.39,6,2,0,1,0,1,Bank Transfer,4.2,163.53
+CUST00279,2023-11-03,2024-03-02,1,Female,69,East,Basic,33.17,8,0,2,1,1,1,Credit Card,4.0,265.33
+CUST00280,2023-12-11,2024-05-09,1,Female,28,West,Basic,25.15,6,2,1,3,1,0,Credit Card,5.0,144.84
+CUST00281,2023-02-20,,0,Male,48,East,Standard,56.42,16,0,0,1,1,0,Bank Transfer,3.0,902.75
+CUST00282,2022-09-04,,0,Male,60,North,Premium,100.79,22,0,1,4,1,0,E-Wallet,2.7,2217.47
+CUST00283,2024-04-15,2024-05-15,1,Male,49,North,Basic,31.55,2,2,1,2,1,0,Credit Card,2.3,60.58
+CUST00284,2023-03-15,2023-08-12,1,Male,44,East,Basic,29.77,15,1,1,2,0,0,Cash,3.9,437.69
+CUST00285,2022-07-22,2022-11-19,1,Female,47,South,Basic,29.87,23,2,0,2,0,0,Credit Card,3.3,659.59
+CUST00286,2022-07-03,,0,Female,60,West,Standard,63.8,24,2,0,2,1,1,Bank Transfer,4.3,1469.84
+CUST00287,2022-05-03,2023-12-24,1,Male,19,West,Basic,31.9,26,2,1,1,1,1,Credit Card,3.0,796.2
+CUST00288,2023-02-05,,0,Male,66,East,Premium,101.49,17,3,0,4,0,0,E-Wallet,4.1,1621.87
+CUST00289,2024-02-06,,0,Male,26,South,Standard,62.32,4,1,4,2,1,1,E-Wallet,3.1,244.28
+CUST00290,2022-10-21,,0,Female,45,North,Premium,99.09,20,2,0,1,1,0,Credit Card,3.3,1902.49
+CUST00291,2022-10-07,,0,Male,48,Central,Premium,106.51,21,2,0,2,0,1,Cash,3.4,2147.23
+CUST00292,2024-04-16,,0,Female,51,Central,Standard,53.07,2,1,0,1,1,1,Credit Card,1.8,104.01
+CUST00293,2024-06-02,,0,Male,32,East,Standard,64.36,1,2,1,1,0,1,E-Wallet,3.4,61.79
+CUST00294,2023-09-02,,0,Male,65,South,Basic,32.7,10,1,1,2,1,0,E-Wallet,4.1,320.42
+CUST00295,2022-07-17,,0,Other,42,South,Standard,60.73,23,3,0,2,1,0,E-Wallet,2.5,1313.09
+CUST00296,2024-06-25,2024-06-30,1,Other,53,West,Premium,100.23,1,2,1,2,1,0,Cash,5.0,96.22
+CUST00297,2023-05-26,,0,Male,25,North,Basic,29.52,13,2,3,1,0,1,E-Wallet,3.5,368.45
+CUST00298,2024-01-22,2024-04-21,1,Female,26,South,Premium,103.3,5,2,1,2,1,1,Cash,2.9,495.84
+CUST00299,2022-05-24,,0,Female,54,Central,Basic,29.87,25,1,1,1,1,1,Credit Card,2.8,731.82
+CUST00300,2023-09-01,,0,Female,65,North,Premium,97.81,10,0,0,2,0,1,Credit Card,4.9,978.06
+CUST00301,2022-07-20,,0,Male,62,North,Premium,102.7,23,1,1,2,0,1,Bank Transfer,2.7,2314.77
+CUST00302,2022-05-04,,0,Female,56,East,Standard,64.74,26,4,1,3,1,1,E-Wallet,3.8,1548.68
+CUST00303,2022-07-06,,0,Female,49,South,Standard,54.21,24,1,2,3,1,1,Bank Transfer,4.4,1274.98
+CUST00304,2022-11-22,,0,Female,69,East,Standard,67.06,19,1,1,3,0,0,Credit Card,4.1,1248.68
+CUST00305,2023-04-09,,0,Male,34,South,Premium,96.88,14,1,1,4,0,1,E-Wallet,2.9,1329.19
+CUST00306,2022-12-15,,0,Male,52,West,Premium,97.11,18,0,1,4,0,0,Cash,4.3,1747.96
+CUST00307,2024-02-10,,0,Male,54,East,Premium,96.26,4,0,0,3,0,0,Bank Transfer,3.7,385.02
+CUST00308,2023-10-22,,0,Female,36,East,Standard,59.99,8,3,0,4,1,0,Credit Card,1.8,451.14
+CUST00309,2024-02-03,2024-03-04,1,Male,61,Central,Standard,56.15,4,0,2,3,0,1,Credit Card,4.7,224.6
+CUST00310,2023-02-07,,0,Female,46,East,Premium,96.52,16,1,1,3,0,1,Credit Card,2.9,1513.36
+CUST00311,2022-12-12,,0,Other,24,South,Standard,57.92,18,1,0,1,1,0,E-Wallet,3.3,1021.79
+CUST00312,2023-05-26,,0,Male,45,Central,Premium,100.41,13,2,1,1,0,1,Cash,3.8,1253.06
+CUST00313,2022-05-27,,0,Female,26,East,Standard,60.69,25,1,0,3,1,1,Credit Card,3.0,1487.02
+CUST00314,2022-05-28,,0,Male,45,East,Basic,33.71,25,2,0,2,1,1,Bank Transfer,4.3,809.13
+CUST00315,2024-05-13,,0,Female,23,West,Standard,63.64,1,1,2,3,1,1,E-Wallet,2.4,62.37
+CUST00316,2023-12-12,,0,Male,46,East,Standard,63.06,6,0,0,2,1,1,Credit Card,2.9,378.38
+CUST00317,2024-03-30,,0,Female,34,North,Basic,29.21,3,0,1,2,0,1,Bank Transfer,4.7,87.62
+CUST00318,2023-05-04,,0,Female,33,Central,Basic,24.47,14,2,3,3,0,0,E-Wallet,3.5,328.83
+CUST00319,2023-10-02,2024-01-30,1,Female,40,North,Standard,54.4,9,3,1,4,1,0,E-Wallet,2.4,460.22
+CUST00320,2023-07-05,,0,Female,48,Central,Basic,33.04,12,2,1,1,1,1,Bank Transfer,3.6,380.66
+CUST00321,2022-12-04,,0,Female,20,West,Basic,32.52,19,0,0,3,0,0,E-Wallet,3.9,617.9
+CUST00322,2024-05-21,,0,Female,38,East,Standard,58.14,1,0,0,3,1,0,Credit Card,1.9,58.14
+CUST00323,2023-10-03,,0,Female,43,East,Premium,95.67,9,3,1,2,1,1,Credit Card,5.0,809.35
+CUST00324,2024-02-18,2024-04-18,1,Female,53,East,Standard,56.85,4,3,1,2,0,0,Credit Card,5.0,213.75
+CUST00325,2023-04-18,2023-11-14,1,Male,59,Central,Premium,100.51,14,1,1,1,1,0,Bank Transfer,3.6,1379.05
+CUST00326,2022-05-31,2023-08-24,1,Female,54,East,Standard,60.52,25,2,1,1,1,1,Credit Card,3.3,1452.47
+CUST00327,2023-02-19,2023-08-18,1,Female,39,North,Basic,33.12,16,1,3,2,1,1,Credit Card,3.5,519.28
+CUST00328,2022-10-25,2024-03-18,1,Female,59,East,Standard,58.64,20,1,1,1,1,1,E-Wallet,4.4,1149.32
+CUST00329,2023-09-03,,0,Male,29,West,Standard,59.26,10,2,1,1,1,1,Bank Transfer,4.0,568.88
+CUST00330,2022-09-20,,0,Female,59,North,Standard,63.37,21,2,1,3,0,1,Credit Card,3.7,1277.46
+CUST00331,2024-02-03,,0,Male,30,East,Basic,23.61,4,4,1,2,0,0,Credit Card,4.9,86.9
+CUST00332,2022-05-24,,0,Female,28,East,Standard,60.94,25,3,0,2,0,0,Bank Transfer,4.6,1432.15
+CUST00333,2022-12-12,,0,Male,33,South,Basic,28.99,18,2,2,1,1,0,Credit Card,2.5,500.9
+CUST00334,2023-09-16,,0,Female,25,Central,Standard,62.13,9,1,1,3,1,1,Bank Transfer,4.4,547.97
+CUST00335,2023-07-26,2023-09-24,1,Other,57,North,Basic,31.53,11,3,1,3,1,1,E-Wallet,4.7,326.0
+CUST00336,2024-05-30,,0,Male,57,South,Standard,57.9,1,0,1,2,1,1,Credit Card,3.8,57.9
+CUST00337,2022-01-02,,0,Other,62,West,Standard,58.47,30,3,0,4,1,1,Credit Card,4.1,1648.8
+CUST00338,2024-06-15,,0,Male,19,Central,Basic,23.08,1,1,0,3,1,0,Credit Card,3.2,22.62
+CUST00339,2022-10-31,,0,Female,47,North,Standard,62.24,20,0,1,3,0,1,Credit Card,2.3,1244.8
+CUST00340,2022-09-11,,0,Female,47,East,Standard,60.71,21,2,1,3,1,1,Cash,5.0,1223.9
+CUST00341,2023-10-14,,0,Female,29,North,Premium,104.19,8,1,0,1,1,1,Bank Transfer,2.2,816.81
+CUST00342,2023-03-29,,0,Female,27,East,Premium,98.79,15,0,1,1,1,1,Bank Transfer,5.0,1481.88
+CUST00343,2022-02-06,,0,Female,61,Central,Standard,62.73,29,0,0,1,0,1,E-Wallet,3.4,1819.26
+CUST00344,2022-06-09,,0,Male,28,East,Standard,56.78,25,1,0,1,1,1,Credit Card,4.7,1391.12
+CUST00345,2022-01-09,,0,Male,32,West,Basic,21.88,30,1,1,1,1,1,Credit Card,3.5,643.14
+CUST00346,2022-08-21,,0,Female,33,East,Basic,29.71,22,1,0,3,0,0,E-Wallet,4.4,640.47
+CUST00347,2022-04-09,2022-11-05,1,Female,34,West,Basic,28.29,27,3,0,1,0,0,E-Wallet,3.9,718.0
+CUST00348,2023-10-21,,0,Female,43,Central,Standard,56.84,8,1,0,4,0,0,Bank Transfer,2.8,445.61
+CUST00349,2024-03-26,,0,Female,19,Central,Basic,32.68,3,0,0,2,1,0,Bank Transfer,3.6,98.05
+CUST00350,2022-07-27,,0,Male,67,North,Basic,33.61,23,2,2,1,0,1,E-Wallet,3.4,742.21
+CUST00351,2022-05-11,2023-12-02,1,Female,29,West,Standard,60.31,26,3,2,2,0,1,Credit Card,4.1,1473.89
+CUST00352,2023-02-08,,0,Male,68,West,Standard,59.44,16,1,0,1,1,1,Credit Card,3.6,932.06
+CUST00353,2022-06-01,,0,Female,43,South,Standard,60.18,25,3,2,4,1,1,Credit Card,3.8,1414.19
+CUST00354,2022-02-23,,0,Male,40,South,Basic,28.03,28,1,0,3,1,1,Bank Transfer,2.5,769.18
+CUST00355,2022-04-30,,0,Male,35,South,Standard,61.68,26,3,0,1,0,0,Credit Card,2.2,1507.41
+CUST00356,2023-11-04,,0,Male,49,East,Standard,55.37,7,1,0,4,1,1,Bank Transfer,3.6,379.85
+CUST00357,2023-09-20,,0,Male,66,South,Standard,56.77,9,4,1,3,0,1,E-Wallet,3.7,470.06
+CUST00358,2023-08-10,2023-10-09,1,Female,55,West,Basic,27.62,10,2,1,1,1,1,Bank Transfer,2.4,265.12
+CUST00359,2023-09-17,,0,Male,64,East,Standard,61.61,9,2,0,3,0,1,Credit Card,4.1,532.35
+CUST00360,2023-02-24,,0,Male,20,Central,Premium,99.08,16,3,0,2,1,0,Bank Transfer,4.1,1490.2
+CUST00361,2023-02-26,,0,Male,55,North,Basic,34.07,16,1,2,1,1,1,E-Wallet,3.7,534.24
+CUST00362,2022-04-14,,0,Male,20,South,Premium,102.4,26,1,0,3,1,1,Credit Card,3.5,2609.15
+CUST00363,2024-05-01,,0,Male,47,Central,Standard,57.59,2,1,1,1,1,1,Credit Card,2.2,112.87
+CUST00364,2022-09-11,,0,Male,18,West,Basic,31.89,21,3,0,2,0,1,Bank Transfer,2.2,629.52
+CUST00365,2022-08-15,,0,Female,47,North,Standard,58.77,22,1,0,1,0,1,Credit Card,3.9,1266.98
+CUST00366,2022-04-22,2024-02-11,1,Female,62,Central,Basic,31.41,26,1,0,4,1,0,Cash,2.7,800.32
+CUST00367,2023-05-25,2024-04-19,1,Female,49,North,Basic,32.55,13,4,2,3,1,0,Bank Transfer,2.7,389.24
+CUST00368,2023-04-18,,0,Male,45,South,Standard,63.33,14,1,2,1,0,0,Credit Card,3.8,868.94
+CUST00369,2022-04-09,,0,Male,38,West,Premium,100.6,27,0,0,2,0,0,E-Wallet,5.0,2716.09
+CUST00370,2022-06-02,,0,Female,63,North,Premium,104.79,25,2,1,1,1,1,Bank Transfer,3.1,2514.97
+CUST00371,2024-05-10,,0,Female,30,Central,Standard,61.31,1,2,3,3,1,0,Credit Card,5.0,58.86
+CUST00372,2024-06-14,2024-06-30,1,Male,44,South,Basic,30.4,1,3,0,1,1,1,Credit Card,3.4,28.57
+CUST00373,2024-05-27,,0,Male,53,South,Standard,59.08,1,1,0,3,1,1,Bank Transfer,4.1,57.9
+CUST00374,2022-12-04,,0,Male,24,Central,Standard,58.1,19,2,1,4,1,0,Credit Card,4.5,1059.67
+CUST00375,2023-12-07,,0,Male,39,Central,Premium,101.25,6,1,0,3,0,1,Credit Card,4.5,595.35
+CUST00376,2024-04-01,,0,Male,27,North,Premium,100.29,3,1,0,1,0,1,Credit Card,3.8,294.86
+CUST00377,2022-06-12,,0,Female,56,East,Premium,100.77,24,1,4,2,1,1,Credit Card,3.3,2370.17
+CUST00378,2023-12-21,,0,Female,32,South,Standard,61.43,6,1,0,2,1,1,E-Wallet,4.3,361.22
+CUST00379,2023-11-12,,0,Female,32,North,Standard,60.76,7,2,0,2,1,0,E-Wallet,3.9,408.31
+CUST00380,2022-06-10,,0,Female,21,Central,Basic,36.03,25,2,2,3,1,1,E-Wallet,3.1,864.72
+CUST00381,2023-08-03,,0,Female,49,North,Premium,98.41,11,1,0,2,1,1,Bank Transfer,4.9,1060.82
+CUST00382,2024-03-11,,0,Female,40,Central,Basic,31.29,3,2,1,2,1,1,Cash,4.0,90.11
+CUST00383,2023-02-02,,0,Female,23,West,Basic,29.31,17,3,1,3,0,1,Credit Card,2.8,468.32
+CUST00384,2022-10-04,,0,Male,41,Central,Basic,22.61,21,0,0,1,0,0,Credit Card,2.6,474.72
+CUST00385,2024-03-26,,0,Male,37,Central,Premium,99.41,3,1,0,2,1,0,Bank Transfer,5.0,292.26
+CUST00386,2023-05-19,2023-09-16,1,Male,54,Central,Standard,57.18,13,0,1,3,1,1,Bank Transfer,3.0,743.35
+CUST00387,2024-06-14,,0,Female,37,East,Standard,59.79,1,3,0,1,0,1,Bank Transfer,4.3,56.2
+CUST00388,2023-01-27,,0,Female,29,Central,Premium,99.91,17,5,1,3,1,1,Credit Card,3.9,1528.64
+CUST00389,2022-05-15,,0,Male,50,South,Premium,101.15,25,0,0,3,1,0,Credit Card,4.2,2528.65
+CUST00390,2022-07-14,,0,Female,45,South,Basic,28.4,23,2,1,3,1,0,Bank Transfer,5.0,627.06
+CUST00391,2023-02-05,,0,Male,25,North,Basic,28.77,17,0,2,1,0,0,Cash,4.5,489.17
+CUST00392,2023-10-02,,0,Female,18,East,Premium,102.09,9,3,1,1,0,0,Bank Transfer,4.3,863.7
+CUST00393,2022-02-02,,0,Male,54,North,Premium,97.56,29,2,0,2,0,1,Credit Card,3.3,2716.15
+CUST00394,2023-11-19,,0,Male,39,South,Standard,54.47,7,0,0,1,0,1,E-Wallet,2.8,381.32
+CUST00395,2023-04-05,,0,Female,23,South,Standard,60.46,15,3,0,4,1,0,Credit Card,5.0,852.5
+CUST00396,2024-06-01,,0,Male,38,West,Basic,33.2,1,0,1,3,0,0,Credit Card,3.5,33.2
+CUST00397,2023-04-15,,0,Male,49,Central,Premium,102.06,14,2,1,1,1,0,Credit Card,3.4,1371.65
+CUST00398,2023-01-10,,0,Male,52,South,Standard,60.52,17,0,3,4,0,1,E-Wallet,3.8,1028.78
+CUST00399,2022-01-22,2024-05-11,1,Female,32,North,Standard,63.74,29,4,1,3,0,1,E-Wallet,3.7,1700.63
+CUST00400,2024-01-20,,0,Female,22,North,Basic,33.24,5,3,0,1,1,1,Bank Transfer,5.0,156.21
+CUST00401,2023-11-01,2024-05-29,1,Male,63,Central,Premium,99.0,8,1,2,2,1,1,Credit Card,4.0,776.14
+CUST00402,2022-02-07,,0,Female,67,Central,Standard,60.73,29,1,2,1,1,0,Credit Card,2.2,1726.02
+CUST00403,2022-08-18,,0,Female,65,West,Basic,30.86,22,1,3,4,1,0,Credit Card,2.8,665.37
+CUST00404,2022-12-31,,0,Male,23,East,Standard,59.73,18,0,0,2,1,1,Cash,3.5,1075.14
+CUST00405,2023-07-17,,0,Male,42,North,Standard,63.39,11,0,1,3,1,1,Bank Transfer,4.5,697.32
+CUST00406,2023-03-14,,0,Male,63,Central,Standard,59.53,15,2,1,2,1,1,Credit Card,2.0,857.28
+CUST00407,2024-02-15,,0,Male,57,North,Standard,58.49,4,2,0,3,0,1,E-Wallet,4.0,224.6
+CUST00408,2022-10-10,,0,Female,46,Central,Standard,52.22,20,2,1,1,1,1,Bank Transfer,4.2,1002.54
+CUST00409,2022-01-27,,0,Male,24,South,Premium,97.6,29,0,1,4,0,0,Cash,4.4,2830.26
+CUST00410,2022-08-14,,0,Female,57,North,Basic,26.04,22,0,0,4,1,1,E-Wallet,3.4,572.96
+CUST00411,2022-10-04,2023-08-30,1,Female,30,South,Basic,29.87,21,1,0,2,0,1,Credit Card,4.5,614.7
+CUST00412,2024-03-08,,0,Male,55,North,Basic,26.23,3,1,1,3,1,0,E-Wallet,2.7,77.11
+CUST00413,2023-09-01,,0,Female,35,East,Standard,61.82,10,0,1,3,1,1,Bank Transfer,4.4,618.16
+CUST00414,2022-10-11,,0,Male,19,West,Standard,63.32,20,4,1,4,0,1,Credit Card,3.4,1165.0
+CUST00415,2024-05-28,,0,Other,25,South,Premium,99.9,1,2,0,2,1,0,E-Wallet,3.5,95.9
+CUST00416,2023-04-26,,0,Female,28,Central,Standard,57.04,14,1,0,2,0,1,Bank Transfer,3.5,782.56
+CUST00417,2023-03-29,,0,Female,50,East,Standard,60.85,15,1,1,3,0,0,Credit Card,4.2,894.48
+CUST00418,2024-04-08,,0,Female,55,North,Premium,105.67,2,1,2,3,0,0,Bank Transfer,2.4,207.11
+CUST00419,2024-03-26,,0,Male,65,South,Basic,34.74,3,0,2,2,1,0,Bank Transfer,4.4,104.21
+CUST00420,2023-10-21,,0,Female,44,North,Premium,95.77,8,0,1,3,1,0,Credit Card,4.4,766.17
+CUST00421,2023-05-31,,0,Female,37,North,Standard,55.66,13,0,2,1,1,0,Credit Card,3.2,723.59
+CUST00422,2023-07-01,,0,Female,29,North,Standard,54.89,12,1,2,3,1,0,Bank Transfer,3.5,645.52
+CUST00423,2022-07-11,,0,Female,60,West,Standard,56.58,24,0,1,1,1,1,Credit Card,2.6,1357.9
+CUST00424,2022-02-18,,0,Female,48,West,Standard,60.74,28,4,3,1,1,0,E-Wallet,2.3,1564.79
+CUST00425,2023-05-27,,0,Male,44,Central,Basic,28.32,13,0,1,2,0,1,Credit Card,3.7,368.16
+CUST00426,2022-01-17,,0,Male,49,South,Standard,57.47,29,1,3,2,0,0,Credit Card,3.7,1633.41
+CUST00427,2022-06-21,,0,Female,27,East,Standard,63.11,24,2,1,2,0,1,Credit Card,3.2,1453.99
+CUST00428,2022-08-08,2023-01-05,1,Male,20,East,Premium,101.58,23,2,0,2,1,0,Bank Transfer,2.3,2242.89
+CUST00429,2022-06-07,,0,Female,62,East,Standard,54.88,25,2,1,2,0,0,Bank Transfer,4.0,1317.02
+CUST00430,2023-04-22,,0,Female,44,North,Premium,102.94,14,1,0,1,0,0,Bank Transfer,3.1,1412.27
+CUST00431,2022-02-15,2022-08-14,1,Male,52,West,Standard,61.51,28,4,1,3,1,1,Credit Card,2.8,1584.45
+CUST00432,2023-01-08,,0,Male,48,South,Standard,61.57,17,3,0,2,0,1,E-Wallet,4.8,983.97
+CUST00433,2023-06-02,,0,Female,32,North,Premium,98.28,13,0,0,2,1,0,Credit Card,2.5,1277.62
+CUST00434,2022-04-09,2022-07-08,1,Male,33,West,Standard,59.43,27,1,1,2,0,0,Credit Card,4.1,1572.47
+CUST00435,2024-06-10,,0,Female,30,West,Premium,94.07,1,1,0,4,0,0,Credit Card,2.0,92.19
+CUST00436,2024-01-15,,0,Male,66,South,Standard,62.59,5,1,1,3,0,0,Credit Card,2.1,306.7
+CUST00437,2022-02-06,2022-03-08,1,Female,52,South,Standard,56.99,29,4,3,1,0,1,Bank Transfer,4.0,1520.58
+CUST00438,2022-10-07,2023-01-05,1,Male,69,South,Basic,27.38,21,0,1,3,1,1,Credit Card,3.2,574.94
+CUST00439,2022-12-15,,0,Female,28,North,Standard,57.34,18,4,0,4,0,1,Credit Card,2.3,949.51
+CUST00440,2023-05-12,,0,Male,38,Central,Basic,35.39,13,0,0,2,0,0,E-Wallet,4.4,460.09
+CUST00441,2022-10-29,,0,Female,68,South,Standard,57.98,20,2,1,4,1,1,Credit Card,3.9,1113.29
+CUST00442,2022-06-30,,0,Male,28,Central,Basic,32.82,24,1,2,2,1,0,E-Wallet,1.4,771.85
+CUST00443,2023-08-30,,0,Female,47,North,Basic,29.92,10,1,0,2,1,0,E-Wallet,4.5,293.2
+CUST00444,2022-04-09,2022-07-08,1,Female,65,Central,Basic,27.5,27,3,1,2,1,1,Credit Card,2.4,698.02
+CUST00445,2023-12-01,2024-05-29,1,Male,52,East,Basic,26.96,7,1,1,3,1,0,Bank Transfer,1.8,184.94
+CUST00446,2022-04-26,,0,Male,39,Central,Basic,28.1,26,2,2,1,0,1,Bank Transfer,2.7,701.46
+CUST00447,2022-07-10,,0,Male,55,South,Premium,99.77,24,0,0,1,1,1,Credit Card,3.5,2394.4
+CUST00448,2022-09-10,,0,Female,48,North,Premium,101.8,21,0,2,1,1,0,Cash,3.6,2137.7
+CUST00449,2022-06-10,,0,Female,31,South,Standard,58.58,25,1,1,1,0,1,Bank Transfer,1.9,1435.14
+CUST00450,2022-09-13,2023-01-11,1,Female,41,East,Premium,98.46,21,4,2,2,0,0,E-Wallet,2.1,1902.34
+CUST00451,2022-11-19,2023-06-17,1,Male,67,South,Basic,27.35,19,4,0,2,0,0,E-Wallet,2.7,478.02
+CUST00452,2022-05-08,,0,Male,66,South,Premium,96.41,26,1,0,1,0,1,Credit Card,2.8,2456.47
+CUST00453,2022-01-18,2023-04-13,1,Female,49,South,Basic,26.16,29,1,1,4,0,1,Credit Card,4.3,743.38
+CUST00454,2024-03-03,,0,Female,53,West,Basic,32.95,3,1,0,1,0,0,Credit Card,3.1,96.89
+CUST00455,2024-01-05,,0,Other,49,East,Standard,58.4,5,3,2,2,1,1,E-Wallet,4.2,274.5
+CUST00456,2023-07-20,2023-09-18,1,Male,32,South,Basic,28.67,11,0,0,1,1,1,E-Wallet,4.6,315.36
+CUST00457,2023-07-24,,0,Female,60,South,Standard,57.99,11,0,0,1,1,0,Bank Transfer,4.1,637.89
+CUST00458,2022-11-19,,0,Male,52,South,Standard,59.04,19,2,0,1,1,1,Credit Card,1.0,1076.88
+CUST00459,2024-05-21,2024-06-20,1,Male,20,North,Premium,101.1,1,3,1,2,0,1,Credit Card,3.2,95.04
+CUST00460,2023-11-17,,0,Female,33,West,Standard,58.53,7,0,1,3,1,1,E-Wallet,3.3,409.71
+CUST00461,2024-03-02,2024-05-31,1,Female,22,North,Basic,30.53,4,1,0,1,1,0,Cash,3.4,119.69
+CUST00462,2023-09-18,,0,Other,38,West,Standard,64.24,9,1,1,2,0,1,Credit Card,1.4,566.64
+CUST00463,2022-10-15,,0,Male,27,South,Basic,27.53,20,0,0,1,0,0,Credit Card,2.7,550.62
+CUST00464,2024-05-03,2024-06-02,1,Male,36,East,Standard,58.67,1,4,0,3,0,1,Credit Card,2.1,53.98
+CUST00465,2023-10-25,,0,Female,42,Central,Basic,31.91,8,0,2,3,0,1,Credit Card,2.6,255.31
+CUST00466,2023-10-01,,0,Female,21,Central,Standard,64.48,9,0,0,1,0,0,E-Wallet,3.2,580.34
+CUST00467,2022-06-04,,0,Male,46,South,Standard,56.26,25,1,2,2,0,0,Bank Transfer,2.8,1378.45
+CUST00468,2023-05-05,2023-11-01,1,Male,36,North,Standard,54.89,14,0,1,4,0,1,Bank Transfer,2.6,768.43
+CUST00469,2023-01-21,,0,Male,60,East,Premium,99.99,17,1,0,2,0,1,Bank Transfer,3.3,1665.8
+CUST00470,2024-02-24,,0,Female,19,West,Premium,99.68,4,1,0,2,1,0,Credit Card,3.0,390.74
+CUST00471,2022-04-14,,0,Male,27,South,Standard,62.09,26,1,0,2,0,1,Credit Card,3.7,1582.07
+CUST00472,2023-01-28,,0,Male,60,East,Standard,61.63,17,1,0,2,0,1,E-Wallet,3.1,1026.8
+CUST00473,2024-03-21,,0,Male,42,East,Basic,29.89,3,2,1,4,1,0,E-Wallet,1.9,86.08
+CUST00474,2022-09-03,,0,Male,37,West,Standard,63.14,22,2,0,4,1,0,Bank Transfer,2.5,1333.47
+CUST00475,2022-06-25,,0,Male,65,East,Basic,27.95,24,0,0,3,0,1,Credit Card,3.2,670.73
+CUST00476,2022-02-08,,0,Female,36,North,Basic,30.62,29,0,2,2,1,0,Credit Card,3.1,888.12
+CUST00477,2023-04-22,,0,Male,40,North,Premium,96.34,14,0,0,2,0,0,Credit Card,2.1,1348.8
+CUST00478,2023-11-13,,0,Female,41,North,Standard,59.86,7,0,0,2,0,0,Bank Transfer,4.2,419.05
+CUST00479,2024-01-29,2024-03-29,1,Male,28,East,Standard,55.61,5,4,1,4,0,1,Bank Transfer,3.8,255.79
+CUST00480,2023-06-22,,0,Female,63,North,Basic,26.64,12,1,1,3,1,0,Bank Transfer,2.9,313.32
+CUST00481,2024-05-16,,0,Female,51,West,Standard,65.12,1,2,1,2,0,1,E-Wallet,3.3,62.51
+CUST00482,2024-03-28,,0,Female,45,East,Basic,24.52,3,1,0,1,1,1,Bank Transfer,2.4,72.08
+CUST00483,2023-02-12,,0,Female,22,Central,Basic,29.34,16,0,1,2,0,0,Bank Transfer,4.4,469.44
+CUST00484,2023-06-09,2023-09-07,1,Male,22,East,Basic,32.47,12,2,0,4,1,1,Credit Card,5.0,374.07
+CUST00485,2024-04-07,,0,Male,68,West,Standard,66.65,2,1,1,2,0,1,E-Wallet,2.9,130.64
+CUST00486,2023-05-21,,0,Female,38,Central,Standard,60.52,13,0,0,1,1,1,Bank Transfer,4.7,786.78
+CUST00487,2024-06-21,,0,Other,29,East,Basic,30.69,1,2,0,1,1,0,Credit Card,2.6,29.46
+CUST00488,2024-04-04,,0,Female,67,North,Standard,60.11,2,2,1,2,1,1,Bank Transfer,3.0,115.41
+CUST00489,2022-02-05,,0,Female,21,South,Basic,33.16,29,0,1,4,0,0,Bank Transfer,4.9,961.69
+CUST00490,2023-11-16,,0,Female,66,South,Standard,61.29,7,1,0,4,1,0,E-Wallet,3.4,420.42
+CUST00491,2022-01-20,,0,Male,59,North,Premium,98.26,29,2,1,4,1,1,Cash,4.2,2735.69
+CUST00492,2022-11-17,,0,Male,37,South,Standard,63.34,19,0,0,3,0,0,Bank Transfer,3.2,1203.39
+CUST00493,2024-02-15,,0,Female,55,South,Premium,98.6,4,1,0,2,1,1,E-Wallet,1.7,386.53
+CUST00494,2023-05-27,2024-03-22,1,Female,42,North,Premium,95.19,13,3,2,2,1,0,Credit Card,5.0,1163.28
+CUST00495,2023-02-04,2024-01-30,1,Male,31,North,Standard,55.2,17,5,0,2,1,0,Bank Transfer,3.3,844.62
+CUST00496,2023-10-16,,0,Female,28,East,Standard,59.39,8,2,1,3,0,1,E-Wallet,3.7,456.09
+CUST00497,2024-06-01,,0,Male,49,East,Premium,100.3,1,0,0,2,1,0,Bank Transfer,2.8,100.3
+CUST00498,2023-04-16,,0,Female,28,North,Standard,62.86,14,1,0,3,0,1,Bank Transfer,4.3,862.4
+CUST00499,2022-05-23,2023-11-14,1,Male,35,West,Basic,31.91,25,2,1,1,0,1,E-Wallet,4.2,765.9
+CUST00500,2022-04-02,,0,Male,44,South,Premium,100.23,27,2,1,1,0,0,Credit Card,1.9,2597.95
+CUST00501,2022-12-20,,0,Female,35,East,Standard,63.02,18,3,2,3,1,1,Credit Card,3.7,1066.38
+CUST00502,2024-04-13,2024-05-13,1,Male,40,South,Basic,30.03,2,2,2,4,0,0,E-Wallet,4.4,57.65
+CUST00503,2024-03-10,,0,Female,28,Central,Standard,56.12,3,3,0,2,1,0,E-Wallet,4.7,158.25
+CUST00504,2023-12-28,,0,Female,38,North,Premium,95.46,6,4,0,1,0,1,E-Wallet,4.1,526.96
+CUST00505,2024-05-03,,0,Female,61,West,Standard,63.83,1,2,1,4,0,0,Bank Transfer,4.2,61.27
+CUST00506,2022-02-20,,0,Male,22,Central,Standard,53.25,28,0,0,3,1,0,E-Wallet,3.0,1491.12
+CUST00507,2023-10-27,,0,Male,40,Central,Premium,99.39,8,1,2,2,1,1,E-Wallet,2.3,779.2
+CUST00508,2023-11-29,,0,Male,58,Central,Standard,68.94,7,0,2,2,0,1,Credit Card,3.2,482.55
+CUST00509,2023-07-29,,0,Other,42,North,Standard,61.37,11,0,1,2,0,1,E-Wallet,2.2,675.04
+CUST00510,2022-07-09,,0,Female,58,East,Standard,59.36,24,1,3,2,0,1,Credit Card,2.8,1396.25
+CUST00511,2022-05-05,,0,Female,27,North,Standard,54.94,26,2,0,3,1,1,Credit Card,2.7,1371.22
+CUST00512,2022-05-30,,0,Female,39,East,Standard,64.84,25,1,0,1,0,1,Bank Transfer,2.6,1588.63
+CUST00513,2022-11-10,,0,Female,36,Central,Standard,63.63,19,3,1,1,1,1,Credit Card,4.0,1136.46
+CUST00514,2023-07-24,,0,Female,18,Central,Standard,62.04,11,3,0,1,1,1,Credit Card,2.5,641.54
+CUST00515,2022-12-08,,0,Male,24,West,Premium,99.99,19,2,0,2,0,0,Credit Card,5.0,1823.79
+CUST00516,2022-11-01,,0,Female,21,East,Basic,31.71,20,0,0,1,0,1,Credit Card,4.5,634.12
+CUST00517,2023-11-23,,0,Male,18,Central,Basic,29.54,7,3,0,1,0,1,Credit Card,4.7,194.4
+CUST00518,2023-11-13,,0,Female,32,South,Standard,57.07,7,1,0,1,0,1,Bank Transfer,2.8,391.5
+CUST00519,2024-04-17,,0,Female,57,West,Premium,102.86,2,3,0,1,1,1,E-Wallet,3.7,193.37
+CUST00520,2024-02-22,,0,Female,29,North,Basic,29.84,4,3,1,2,1,0,E-Wallet,2.5,112.19
+CUST00521,2022-02-23,,0,Male,39,West,Basic,31.56,28,2,1,1,1,0,E-Wallet,3.7,848.22
+CUST00522,2023-03-20,2023-06-18,1,Male,39,South,Basic,29.63,15,1,1,2,0,1,Bank Transfer,1.7,435.51
+CUST00523,2023-09-05,2023-10-05,1,Male,67,East,Standard,61.38,9,2,2,2,1,0,E-Wallet,4.6,530.28
+CUST00524,2022-09-21,,0,Male,64,North,Basic,29.95,21,0,0,1,0,1,Credit Card,2.9,628.88
+CUST00525,2022-02-22,,0,Male,34,North,Standard,59.71,28,3,0,2,0,0,Credit Card,3.8,1571.63
+CUST00526,2023-07-26,,0,Female,46,East,Standard,60.08,11,1,2,4,1,1,E-Wallet,4.0,647.66
+CUST00527,2023-09-12,,0,Female,63,West,Premium,108.87,9,1,0,4,1,1,Bank Transfer,2.9,960.26
+CUST00528,2022-01-05,,0,Male,31,Central,Standard,62.4,30,1,2,1,0,0,E-Wallet,2.7,1834.48
+CUST00529,2022-04-13,,0,Male,67,West,Basic,37.75,26,5,1,3,1,1,Bank Transfer,3.4,883.31
+CUST00530,2022-07-15,,0,Male,37,South,Standard,59.97,23,2,1,2,1,1,Credit Card,4.3,1324.04
+CUST00531,2024-02-13,,0,Female,67,Central,Premium,99.06,4,0,0,1,1,0,E-Wallet,3.4,396.25
+CUST00532,2024-05-26,2024-06-25,1,Female,65,West,Standard,56.77,1,2,1,1,0,1,Bank Transfer,4.1,54.5
+CUST00533,2024-06-02,,0,Female,50,East,Premium,104.8,1,1,0,2,1,1,E-Wallet,4.3,102.7
+CUST00534,2022-12-16,,0,Female,60,South,Premium,97.27,18,1,2,2,1,0,E-Wallet,3.3,1715.92
+CUST00535,2022-02-16,,0,Other,32,South,Basic,35.42,28,4,1,3,1,1,Credit Card,3.4,912.39
+CUST00536,2024-05-16,,0,Female,29,South,Standard,56.94,1,4,0,3,1,0,Credit Card,3.6,52.39
+CUST00537,2024-04-02,,0,Male,57,Central,Basic,32.65,2,1,1,1,1,0,Credit Card,4.6,63.99
+CUST00538,2024-03-30,,0,Female,37,North,Standard,55.22,3,3,0,2,0,1,Credit Card,3.2,155.71
+CUST00539,2023-10-18,,0,Male,47,Central,Basic,28.66,8,4,0,2,0,1,Credit Card,4.6,210.97
+CUST00540,2022-09-26,2022-10-26,1,Female,55,West,Basic,30.06,21,3,1,2,1,1,Bank Transfer,3.8,593.31
+CUST00541,2023-01-05,,0,Male,20,North,Premium,98.2,18,1,1,4,0,0,Cash,2.8,1732.2
+CUST00542,2023-09-28,,0,Female,45,West,Basic,29.48,9,1,0,3,0,0,E-Wallet,3.5,260.03
+CUST00543,2022-04-16,,0,Female,43,North,Premium,99.5,26,2,2,4,1,0,E-Wallet,2.4,2483.43
+CUST00544,2023-11-01,,0,Female,47,Central,Basic,32.41,8,0,2,3,0,1,Credit Card,2.2,259.29
+CUST00545,2023-10-21,,0,Female,30,South,Basic,23.73,8,1,1,2,1,1,Credit Card,4.1,186.04
+CUST00546,2023-10-19,,0,Male,30,East,Premium,98.3,8,1,1,2,1,1,E-Wallet,4.3,770.68
+CUST00547,2022-04-30,,0,Male,19,South,Standard,63.75,26,4,1,2,0,0,Credit Card,3.5,1524.99
+CUST00548,2024-04-10,,0,Male,54,Central,Standard,61.68,2,1,1,2,1,1,E-Wallet,3.5,120.89
+CUST00549,2024-02-26,2024-04-26,1,Male,66,North,Basic,33.8,4,1,3,3,0,1,Cash,2.9,132.51
+CUST00550,2023-08-27,,0,Female,55,South,Standard,62.27,10,1,0,2,1,1,Bank Transfer,3.7,610.21
+CUST00551,2022-02-27,,0,Male,19,Central,Standard,56.74,28,1,1,1,1,0,E-Wallet,5.0,1556.93
+CUST00552,2022-12-12,,0,Other,53,West,Standard,61.97,18,3,0,3,0,1,Credit Card,4.5,1048.58
+CUST00553,2024-01-11,,0,Female,43,East,Standard,60.29,5,1,1,3,0,1,E-Wallet,3.4,295.42
+CUST00554,2023-04-19,,0,Female,28,South,Premium,106.79,14,4,1,2,0,1,Credit Card,3.3,1375.51
+CUST00555,2022-04-27,,0,Male,25,North,Standard,62.4,26,0,1,3,1,0,Credit Card,3.1,1622.31
+CUST00556,2024-04-09,,0,Female,61,West,Premium,101.56,2,4,0,1,1,1,E-Wallet,2.1,186.87
+CUST00557,2024-03-01,,0,Female,57,Central,Standard,62.0,4,0,0,2,0,0,E-Wallet,3.0,247.99
+CUST00558,2022-05-07,,0,Female,60,East,Standard,61.4,26,0,0,1,1,0,Bank Transfer,4.2,1596.31
+CUST00559,2023-01-28,,0,Female,39,North,Basic,31.32,17,0,0,1,0,1,Bank Transfer,2.6,532.36
+CUST00560,2024-06-26,,0,Female,37,Central,Standard,59.19,1,1,0,2,1,1,E-Wallet,3.2,58.01
+CUST00561,2023-10-03,,0,Male,25,Central,Premium,101.6,9,2,0,2,1,1,E-Wallet,2.4,877.79
+CUST00562,2022-02-27,,0,Female,46,South,Basic,32.84,28,0,2,3,0,0,Cash,4.3,919.39
+CUST00563,2023-09-26,,0,Male,57,South,Basic,33.17,9,0,3,3,1,1,E-Wallet,2.2,298.54
+CUST00564,2023-05-28,,0,Male,43,North,Basic,32.81,13,2,2,1,1,1,E-Wallet,4.1,409.44
+CUST00565,2024-01-21,,0,Male,47,Central,Basic,34.51,5,3,1,3,1,0,E-Wallet,4.5,162.22
+CUST00566,2024-03-12,,0,Male,34,South,Premium,103.36,3,3,2,2,0,1,Bank Transfer,3.2,291.47
+CUST00567,2022-04-06,,0,Male,37,East,Premium,101.88,27,5,0,1,0,1,Credit Card,2.8,2475.58
+CUST00568,2023-09-30,,0,Male,69,East,Standard,56.56,9,0,0,3,0,1,Credit Card,4.0,509.03
+CUST00569,2022-04-28,,0,Other,33,Central,Basic,26.56,26,1,0,2,1,0,E-Wallet,5.0,676.75
+CUST00570,2023-07-14,2023-10-12,1,Female,63,South,Standard,59.25,11,1,0,2,1,1,E-Wallet,4.8,638.67
+CUST00571,2023-08-24,,0,Other,60,North,Standard,60.13,10,0,1,4,0,0,Bank Transfer,3.4,601.3
+CUST00572,2023-05-03,,0,Male,24,North,Premium,104.18,14,1,1,2,1,0,Bank Transfer,2.6,1429.4
+CUST00573,2022-08-25,,0,Male,33,North,Standard,51.65,22,0,1,4,0,0,Credit Card,3.3,1136.32
+CUST00574,2024-06-03,,0,Female,62,East,Basic,26.89,1,1,1,2,0,0,Credit Card,1.8,26.35
+CUST00575,2024-06-15,,0,Male,64,South,Standard,59.41,1,0,0,1,0,1,Bank Transfer,2.9,59.41
+CUST00576,2022-09-29,,0,Male,65,South,Premium,97.0,21,3,3,2,0,1,Bank Transfer,4.0,1914.77
+CUST00577,2022-07-08,,0,Female,44,East,Standard,57.6,24,2,0,1,0,1,Cash,3.1,1327.0
+CUST00578,2023-12-05,,0,Male,40,North,Standard,58.49,6,0,0,2,0,0,Credit Card,2.9,350.96
+CUST00579,2023-03-23,,0,Female,41,North,Basic,27.15,15,0,1,3,1,1,Bank Transfer,3.4,407.29
+CUST00580,2023-08-04,2024-04-30,1,Female,26,Central,Standard,57.67,11,4,1,2,1,1,Bank Transfer,3.2,583.65
+CUST00581,2024-02-29,,0,Male,52,West,Premium,104.08,4,2,0,1,0,1,Cash,4.3,399.67
+CUST00582,2024-05-10,2024-06-09,1,Male,68,South,Basic,31.83,1,2,1,2,1,1,E-Wallet,2.2,30.56
+CUST00583,2022-09-04,,0,Female,37,South,Standard,62.28,22,2,2,1,1,0,Bank Transfer,4.0,1315.39
+CUST00584,2022-03-17,,0,Male,54,South,Basic,29.89,27,0,0,3,0,1,Cash,3.5,806.97
+CUST00585,2022-06-03,,0,Male,59,West,Basic,33.02,25,3,3,3,1,0,Bank Transfer,3.9,776.05
+CUST00586,2023-10-18,2024-02-15,1,Other,34,Central,Basic,32.53,8,0,0,4,1,1,Credit Card,2.1,260.27
+CUST00587,2023-03-11,,0,Male,64,West,Basic,31.79,15,2,0,1,1,1,Bank Transfer,4.4,457.71
+CUST00588,2022-03-27,,0,Female,48,North,Standard,58.03,27,3,0,2,1,1,Credit Card,4.0,1472.74
+CUST00589,2023-11-28,2024-02-26,1,Other,25,North,Basic,28.66,7,0,1,2,1,1,Bank Transfer,5.0,200.65
+CUST00590,2022-10-12,2024-01-05,1,Male,32,South,Basic,33.16,20,3,1,4,0,1,Cash,2.7,623.49
+CUST00591,2022-08-08,,0,Male,48,East,Premium,98.44,23,0,1,2,1,0,E-Wallet,2.9,2264.12
+CUST00592,2022-03-10,,0,Male,47,South,Standard,56.12,28,3,0,1,0,1,Credit Card,1.7,1477.19
+CUST00593,2022-02-16,2024-03-07,1,Male,63,East,Standard,58.38,28,4,1,2,1,1,Credit Card,2.7,1503.92
+CUST00594,2022-04-04,,0,Male,37,West,Standard,64.67,27,0,1,3,0,0,Credit Card,4.9,1746.04
+CUST00595,2024-01-20,,0,Female,56,North,Standard,58.38,5,0,2,3,0,0,Credit Card,3.8,291.92
+CUST00596,2023-03-29,,0,Male,29,East,Basic,30.97,15,3,3,3,1,0,Credit Card,2.8,436.72
+CUST00597,2022-07-23,,0,Female,66,West,Premium,98.14,23,2,1,1,0,1,Bank Transfer,3.6,2167.0
+CUST00598,2022-08-06,,0,Other,34,North,Basic,32.28,23,2,2,4,1,1,E-Wallet,3.4,712.75
+CUST00599,2023-04-19,2023-11-15,1,Female,59,East,Standard,61.6,14,2,0,1,0,0,E-Wallet,1.6,827.91
+CUST00600,2023-03-08,,0,Female,47,South,Basic,25.52,16,2,0,4,1,1,Credit Card,1.8,391.93
+CUST00601,2022-12-07,,0,Male,46,South,Standard,60.79,19,2,0,3,0,1,Credit Card,4.6,1108.88
+CUST00602,2023-07-05,,0,Female,36,South,Standard,54.94,12,1,0,3,0,0,Credit Card,4.2,646.12
+CUST00603,2023-09-04,,0,Female,63,West,Standard,58.33,10,2,0,3,0,1,Credit Card,2.0,559.95
+CUST00604,2022-10-16,,0,Male,28,South,Basic,29.96,20,1,0,1,1,0,Bank Transfer,3.4,587.13
+CUST00605,2022-09-11,,0,Male,51,Central,Standard,65.53,21,1,1,1,1,1,Credit Card,2.8,1348.62
+CUST00606,2024-01-04,,0,Female,67,North,Premium,100.94,5,0,0,1,1,0,Bank Transfer,4.6,504.72
+CUST00607,2022-12-23,,0,Male,24,West,Premium,97.69,18,2,1,1,1,0,E-Wallet,3.9,1688.06
+CUST00608,2022-01-23,,0,Male,61,South,Basic,29.04,29,0,1,2,1,0,Bank Transfer,2.4,842.11
+CUST00609,2024-02-01,,0,Male,51,North,Standard,62.76,5,0,1,1,1,0,E-Wallet,3.6,313.81
+CUST00610,2023-06-06,2024-01-02,1,Male,37,East,Premium,97.73,13,3,0,3,0,1,Credit Card,3.5,1194.25
+CUST00611,2024-01-28,,0,Female,67,South,Standard,63.28,5,4,0,2,0,0,E-Wallet,3.5,291.09
+CUST00612,2024-04-16,,0,Female,55,North,Standard,58.42,2,0,1,3,0,1,Credit Card,3.0,116.84
+CUST00613,2022-04-10,,0,Female,41,Central,Premium,97.24,27,3,1,3,0,0,Credit Card,3.5,2468.05
+CUST00614,2024-03-12,,0,Male,27,East,Premium,98.52,3,1,1,2,1,1,Credit Card,2.6,289.64
+CUST00615,2022-06-29,,0,Male,49,Central,Standard,55.14,24,1,0,1,1,1,Credit Card,2.3,1296.92
+CUST00616,2022-08-11,,0,Female,69,North,Standard,53.47,22,0,0,2,1,1,Bank Transfer,2.3,1176.39
+CUST00617,2024-06-24,,0,Male,32,Central,Basic,29.74,1,1,1,3,1,0,Cash,2.5,29.15
+CUST00618,2024-02-01,,0,Male,54,North,Standard,59.79,5,0,2,2,1,1,E-Wallet,3.9,298.94
+CUST00619,2023-10-21,2024-03-19,1,Female,37,North,Basic,30.76,8,0,1,1,1,0,Bank Transfer,3.9,246.08
+CUST00620,2023-03-18,,0,Male,20,Central,Basic,29.73,15,0,0,3,0,0,Bank Transfer,5.0,445.91
+CUST00621,2023-08-31,,0,Female,54,North,Standard,66.98,10,0,0,1,0,1,Bank Transfer,3.3,669.78
+CUST00622,2024-02-08,,0,Male,57,South,Basic,30.5,4,2,1,3,0,1,E-Wallet,4.2,117.1
+CUST00623,2022-11-21,,0,Male,25,North,Standard,55.86,19,2,1,2,0,1,E-Wallet,3.5,1018.9
+CUST00624,2023-05-31,,0,Male,57,West,Standard,56.63,13,1,4,3,1,1,Bank Transfer,3.8,721.47
+CUST00625,2022-01-16,,0,Other,61,North,Standard,59.99,29,3,1,4,1,1,E-Wallet,4.3,1635.35
+CUST00626,2024-03-02,,0,Female,40,West,Standard,58.68,4,2,2,3,0,1,E-Wallet,4.1,225.35
+CUST00627,2022-12-02,,0,Female,57,North,Premium,96.3,19,2,0,2,1,1,Credit Card,3.6,1756.6
+CUST00628,2024-01-29,,0,Female,28,North,Basic,29.81,5,0,0,1,1,1,Credit Card,2.9,149.07
+CUST00629,2022-09-15,,0,Male,63,Central,Premium,99.86,21,1,3,3,0,1,E-Wallet,3.8,2055.06
+CUST00630,2023-05-12,,0,Female,25,South,Premium,104.78,13,0,1,2,0,0,E-Wallet,4.9,1362.1
+CUST00631,2024-06-14,,0,Male,46,South,Standard,57.24,1,1,0,1,1,0,Bank Transfer,3.7,56.1
+CUST00632,2022-06-09,,0,Female,47,East,Standard,58.74,25,3,1,3,1,1,Cash,3.1,1380.32
+CUST00633,2023-04-20,,0,Male,27,Central,Premium,104.77,14,2,1,1,0,0,Credit Card,4.3,1408.08
+CUST00634,2024-05-01,,0,Female,56,Central,Basic,30.98,2,2,2,1,0,0,Bank Transfer,2.1,59.47
+CUST00635,2023-10-26,,0,Male,45,South,Standard,57.22,8,1,1,4,0,1,Bank Transfer,3.1,448.64
+CUST00636,2024-06-26,,0,Male,66,Central,Standard,57.85,1,0,1,2,0,1,Cash,2.5,57.85
+CUST00637,2023-11-21,,0,Female,53,South,Basic,26.35,7,0,1,1,1,1,Credit Card,3.4,184.43
+CUST00638,2023-11-06,,0,Male,30,Central,Premium,100.22,7,2,1,3,0,0,Bank Transfer,4.7,673.49
+CUST00639,2023-01-15,,0,Male,49,North,Premium,103.08,17,6,2,3,0,0,Credit Card,4.1,1542.13
+CUST00640,2023-06-29,,0,Male,53,South,Premium,104.88,12,1,1,1,0,0,Bank Transfer,1.6,1233.42
+CUST00641,2023-11-22,2024-03-21,1,Male,54,South,Basic,25.53,7,2,2,3,1,1,E-Wallet,2.9,171.57
+CUST00642,2023-03-03,,0,Female,43,West,Basic,32.6,16,2,3,3,0,1,Credit Card,2.0,500.7
+CUST00643,2023-09-05,,0,Female,39,Central,Standard,60.48,9,1,0,1,0,1,E-Wallet,4.6,533.46
+CUST00644,2022-09-25,,0,Female,21,Central,Basic,29.2,21,1,0,2,1,0,Cash,2.9,601.02
+CUST00645,2024-04-14,,0,Female,48,South,Standard,58.74,2,1,1,1,0,1,Credit Card,3.6,115.13
+CUST00646,2023-07-31,,0,Male,35,North,Standard,54.23,11,1,1,3,0,1,E-Wallet,3.6,584.57
+CUST00647,2023-02-21,,0,Female,55,North,Standard,61.9,16,2,1,3,0,0,Credit Card,3.7,950.85
+CUST00648,2022-06-17,,0,Male,41,North,Standard,56.03,24,1,0,1,1,1,Credit Card,1.0,1317.91
+CUST00649,2024-04-21,,0,Male,40,Central,Standard,57.75,2,1,0,3,1,1,Bank Transfer,3.9,113.18
+CUST00650,2022-02-12,,0,Female,39,West,Basic,31.24,28,0,0,3,0,1,E-Wallet,3.0,874.83
+CUST00651,2023-07-10,,0,Male,19,South,Basic,24.54,11,2,0,2,0,1,Bank Transfer,4.3,259.14
+CUST00652,2022-10-12,,0,Female,48,East,Standard,56.03,20,2,0,3,0,1,Credit Card,3.7,1075.73
+CUST00653,2023-02-01,,0,Male,28,West,Standard,63.65,17,0,0,1,1,1,Cash,4.1,1081.98
+CUST00654,2022-01-12,,0,Female,45,East,Premium,100.36,30,1,1,4,1,1,E-Wallet,2.8,2950.47
+CUST00655,2023-08-30,2024-01-27,1,Female,63,West,Premium,98.0,10,4,0,2,1,1,Credit Card,2.4,901.63
+CUST00656,2022-10-29,,0,Female,49,North,Premium,100.37,20,1,0,2,1,0,Bank Transfer,4.4,1967.21
+CUST00657,2024-06-16,,0,Female,22,Central,Basic,32.0,1,1,1,3,1,1,Credit Card,4.1,31.36
+CUST00658,2022-09-10,2023-09-05,1,Female,55,East,Basic,33.36,21,1,0,2,1,1,Credit Card,3.7,686.64
+CUST00659,2023-05-14,2023-06-13,1,Male,27,West,Basic,26.65,13,3,1,3,1,1,Bank Transfer,3.7,325.7
+CUST00660,2024-01-24,2024-04-23,1,Female,57,Central,Standard,56.92,5,2,0,2,1,0,Bank Transfer,3.9,273.19
+CUST00661,2022-02-04,,0,Male,63,East,Standard,61.82,29,2,1,4,0,0,Credit Card,2.2,1720.93
+CUST00662,2023-12-28,,0,Female,41,South,Premium,101.91,6,1,0,2,1,0,E-Wallet,4.6,599.24
+CUST00663,2024-04-28,,0,Female,52,West,Standard,55.96,2,0,2,1,1,0,Credit Card,3.3,111.92
+CUST00664,2022-03-31,,0,Female,61,South,Premium,97.03,27,0,0,4,1,0,Bank Transfer,3.4,2619.76
+CUST00665,2024-02-15,,0,Male,65,North,Premium,99.41,4,1,1,3,0,1,Credit Card,3.1,389.68
+CUST00666,2023-08-28,2023-12-26,1,Male,40,South,Basic,30.06,10,1,0,3,1,1,Bank Transfer,1.0,294.6
+CUST00667,2023-08-25,,0,Female,34,South,Standard,60.15,10,1,0,4,1,1,Credit Card,4.1,589.43
+CUST00668,2023-02-22,,0,Male,18,West,Standard,55.91,16,3,2,1,1,1,Bank Transfer,2.5,840.92
+CUST00669,2022-04-25,,0,Male,48,North,Basic,30.12,26,2,0,2,0,1,Bank Transfer,3.6,751.68
+CUST00670,2023-09-09,2023-12-08,1,Male,48,South,Standard,57.84,9,4,2,1,0,1,Credit Card,2.7,478.9
+CUST00671,2024-06-21,,0,Female,59,Central,Standard,56.49,1,1,1,2,0,0,Credit Card,3.2,55.36
+CUST00672,2022-07-15,,0,Female,59,East,Basic,29.96,23,1,1,3,1,0,Bank Transfer,3.1,675.23
+CUST00673,2024-04-05,,0,Male,51,South,Standard,59.65,2,7,0,4,1,1,Credit Card,2.7,102.6
+CUST00674,2023-05-16,,0,Male,26,North,Standard,62.4,13,0,2,2,0,0,Bank Transfer,3.3,811.14
+CUST00675,2023-09-18,,0,Male,39,South,Basic,27.41,9,8,1,3,0,1,Bank Transfer,3.0,207.2
+CUST00676,2023-05-08,,0,Female,30,East,Standard,60.7,13,3,0,4,1,0,E-Wallet,2.5,741.7
+CUST00677,2022-03-16,,0,Female,42,North,Basic,25.28,27,0,1,3,0,1,Cash,4.7,682.67
+CUST00678,2023-02-17,,0,Male,65,West,Standard,59.17,16,0,1,1,1,1,Bank Transfer,2.7,946.65
+CUST00679,2023-01-11,2023-03-12,1,Male,35,North,Basic,31.38,17,2,1,2,1,1,E-Wallet,4.1,512.14
+CUST00680,2023-02-24,,0,Male,68,West,Premium,101.63,16,0,0,4,0,0,E-Wallet,4.2,1626.15
+CUST00681,2023-12-30,,0,Female,29,North,Standard,61.65,6,1,0,4,1,0,Cash,4.4,362.53
+CUST00682,2022-10-04,2022-12-03,1,Female,57,East,Basic,32.4,21,1,1,2,0,1,Credit Card,3.0,666.86
+CUST00683,2024-01-31,,0,Male,34,East,Standard,58.65,5,1,0,3,1,1,E-Wallet,3.3,287.4
+CUST00684,2023-11-07,,0,Male,32,North,Standard,61.48,7,1,3,1,0,1,Cash,3.3,421.73
+CUST00685,2023-01-29,,0,Male,59,South,Standard,65.6,17,1,0,1,1,1,Bank Transfer,4.0,1092.83
+CUST00686,2024-05-18,,0,Other,32,East,Standard,58.59,1,0,1,4,1,1,Credit Card,3.3,58.59
+CUST00687,2023-04-02,,0,Male,32,West,Standard,64.13,15,1,0,1,1,1,Cash,4.0,942.72
+CUST00688,2022-07-11,,0,Female,56,West,Basic,32.62,24,0,0,1,0,1,Bank Transfer,3.2,782.87
+CUST00689,2024-01-09,2024-05-08,1,Female,30,Central,Basic,29.19,5,2,1,2,0,0,Bank Transfer,4.6,140.12
+CUST00690,2023-11-20,,0,Male,34,West,Standard,59.44,7,1,1,2,1,0,E-Wallet,3.5,407.77
+CUST00691,2022-04-09,,0,Male,49,Central,Standard,60.35,27,1,2,2,1,1,Credit Card,3.4,1596.73
+CUST00692,2023-07-02,,0,Male,26,North,Standard,62.45,12,1,0,1,0,1,Credit Card,3.8,734.42
+CUST00693,2022-04-06,,0,Female,57,North,Premium,101.2,27,2,1,4,0,1,Bank Transfer,5.0,2623.05
+CUST00694,2023-10-26,,0,Female,37,North,Standard,58.57,8,1,2,4,0,0,Bank Transfer,2.9,459.15
+CUST00695,2023-10-25,,0,Female,43,South,Premium,93.74,8,2,0,2,1,0,E-Wallet,4.5,719.95
+CUST00696,2022-07-09,,0,Female,44,South,Basic,32.01,24,1,0,2,0,1,Bank Transfer,2.7,752.79
+CUST00697,2024-01-06,,0,Male,38,Central,Basic,24.19,5,2,1,3,0,0,E-Wallet,3.5,116.12
+CUST00698,2022-02-06,,0,Other,35,West,Premium,95.89,29,3,2,3,0,1,Credit Card,2.7,2614.02
+CUST00699,2024-02-19,,0,Female,30,West,Standard,58.78,4,1,0,2,0,0,Bank Transfer,3.1,230.43
+CUST00700,2023-01-04,,0,Male,33,North,Premium,96.35,18,2,0,2,0,1,Credit Card,2.8,1664.89
+CUST00701,2023-11-26,,0,Other,26,East,Basic,30.94,7,0,1,2,1,1,Bank Transfer,4.2,216.6
+CUST00702,2023-06-09,,0,Female,29,South,Standard,59.1,12,3,0,1,0,0,E-Wallet,3.0,666.66
+CUST00703,2022-10-06,,0,Female,61,South,Premium,102.35,21,2,1,2,1,0,Credit Card,4.0,2063.29
+CUST00704,2022-08-05,,0,Female,55,North,Basic,25.17,23,0,0,3,0,1,E-Wallet,3.0,578.84
+CUST00705,2024-05-16,2024-06-15,1,Female,36,South,Premium,98.0,1,5,0,3,0,1,Credit Card,3.5,88.2
+CUST00706,2024-05-22,,0,Female,24,North,Standard,60.0,1,3,1,3,0,1,Credit Card,5.0,56.4
+CUST00707,2024-03-08,,0,Male,52,Central,Standard,60.12,3,2,2,2,1,1,Credit Card,2.8,173.14
+CUST00708,2022-09-30,,0,Male,65,West,Standard,62.07,21,2,1,3,1,0,E-Wallet,2.8,1251.37
+CUST00709,2024-05-30,,0,Female,35,East,Premium,97.25,1,2,0,1,1,0,Credit Card,3.3,93.36
+CUST00710,2022-03-03,,0,Male,33,West,Basic,28.59,28,3,0,2,0,1,E-Wallet,3.5,752.38
+CUST00711,2023-08-19,,0,Male,56,West,Basic,31.51,10,1,1,3,1,0,E-Wallet,4.1,308.82
+CUST00712,2024-05-29,,0,Male,21,Central,Premium,93.39,1,1,0,2,1,1,Credit Card,3.5,91.53
+CUST00713,2023-12-30,,0,Male,42,South,Premium,101.14,6,1,0,2,0,1,Bank Transfer,3.7,594.73
+CUST00714,2022-12-08,2024-05-01,1,Female,49,East,Basic,32.28,19,3,0,2,1,0,Bank Transfer,2.3,576.55
+CUST00715,2023-02-01,,0,Female,57,South,Standard,55.99,17,1,1,4,1,1,Cash,3.8,932.78
+CUST00716,2023-11-30,,0,Male,30,West,Standard,59.04,7,4,0,2,0,0,Credit Card,3.8,380.25
+CUST00717,2022-01-19,,0,Male,62,North,Standard,64.47,29,0,1,3,0,0,Credit Card,4.2,1869.57
+CUST00718,2022-06-26,,0,Male,34,West,Basic,31.97,24,1,1,4,1,1,Bank Transfer,3.2,751.92
+CUST00719,2023-09-04,,0,Female,66,South,Standard,61.33,10,4,0,3,1,1,E-Wallet,3.5,564.24
+CUST00720,2023-01-31,,0,Female,54,West,Basic,32.96,17,1,0,2,0,0,E-Wallet,4.2,549.16
+CUST00721,2023-03-21,,0,Male,23,North,Premium,105.4,15,1,2,1,1,1,Cash,2.4,1549.43
+CUST00722,2022-08-21,2023-05-18,1,Female,36,Central,Premium,100.05,22,2,2,2,1,1,E-Wallet,1.7,2112.96
+CUST00723,2022-03-17,,0,Female,30,South,Standard,58.77,27,0,1,2,0,0,Credit Card,2.4,1586.75
+CUST00724,2022-09-22,2022-10-22,1,Female,43,West,Basic,32.96,21,0,1,3,0,1,Bank Transfer,2.9,692.07
+CUST00725,2023-03-31,,0,Female,31,South,Basic,29.43,15,0,1,2,1,1,E-Wallet,4.6,441.41
+CUST00726,2024-03-06,,0,Male,48,Central,Standard,57.21,3,0,0,4,0,1,Cash,5.0,171.62
+CUST00727,2023-12-19,2024-02-17,1,Female,21,West,Standard,58.37,6,3,3,1,0,0,Credit Card,2.6,329.21
+CUST00728,2024-01-05,,0,Male,56,West,Standard,60.93,5,0,0,3,0,1,Bank Transfer,3.4,304.63
+CUST00729,2023-01-19,2024-01-14,1,Female,25,South,Standard,58.64,17,5,0,2,0,1,E-Wallet,3.0,897.21
+CUST00730,2023-07-18,,0,Female,42,South,Standard,58.87,11,1,1,2,1,0,Bank Transfer,4.0,634.57
+CUST00731,2024-04-30,,0,Female,30,North,Basic,26.91,2,0,1,3,1,0,Bank Transfer,3.8,53.82
+CUST00732,2023-05-21,,0,Female,49,Central,Basic,34.3,13,0,3,1,0,0,Cash,2.6,445.85
+CUST00733,2023-01-02,,0,Male,55,North,Basic,28.96,18,2,1,1,1,0,E-Wallet,2.9,500.47
+CUST00734,2022-05-24,2024-04-13,1,Female,55,West,Basic,27.86,25,3,0,2,1,0,Credit Card,3.4,654.6
+CUST00735,2024-06-03,,0,Other,45,South,Standard,58.17,1,2,0,2,0,1,Credit Card,4.7,55.85
+CUST00736,2022-03-10,,0,Female,47,West,Premium,102.4,28,2,1,3,0,0,Bank Transfer,2.8,2752.45
+CUST00737,2022-04-09,,0,Male,20,West,Premium,101.71,27,1,1,4,1,1,Cash,1.9,2691.24
+CUST00738,2023-01-31,,0,Male,45,East,Basic,28.48,17,1,0,1,1,1,Cash,4.8,474.55
+CUST00739,2022-01-25,,0,Male,20,East,Basic,30.09,29,4,0,2,0,1,E-Wallet,4.0,802.72
+CUST00740,2024-06-09,,0,Female,62,West,Basic,30.82,1,2,1,3,0,1,Bank Transfer,2.3,29.59
+CUST00741,2023-04-14,2023-09-11,1,Female,51,South,Basic,27.88,14,5,2,4,0,0,Credit Card,3.8,351.26
+CUST00742,2023-04-29,,0,Male,33,West,Standard,55.37,14,1,0,4,0,1,E-Wallet,4.3,759.65
+CUST00743,2023-07-19,,0,Female,39,East,Standard,61.54,11,1,1,3,1,1,Bank Transfer,3.6,663.35
+CUST00744,2022-05-31,,0,Female,49,South,Basic,28.04,25,1,1,2,0,0,Bank Transfer,4.9,687.07
+CUST00745,2022-05-24,,0,Female,55,West,Basic,31.31,25,5,1,1,0,0,Bank Transfer,4.1,704.5
+CUST00746,2023-07-23,,0,Female,25,Central,Basic,30.95,11,1,1,2,1,0,Bank Transfer,3.8,333.67
+CUST00747,2022-02-08,,0,Female,25,Central,Basic,30.16,29,2,0,2,1,0,Cash,3.7,839.58
+CUST00748,2022-04-19,,0,Female,23,West,Standard,58.71,26,0,0,3,0,0,Credit Card,3.6,1526.5
+CUST00749,2023-11-24,2023-12-24,1,Male,31,South,Basic,28.09,7,1,2,2,0,0,E-Wallet,4.4,192.69
+CUST00750,2022-02-11,,0,Female,49,West,Standard,56.57,29,2,2,3,1,0,Bank Transfer,3.4,1575.04
+CUST00751,2022-07-05,,0,Female,52,West,Standard,58.15,24,1,0,2,1,1,E-Wallet,4.4,1367.59
+CUST00752,2023-02-02,,0,Female,27,East,Premium,101.7,17,0,1,3,0,0,E-Wallet,3.8,1728.84
+CUST00753,2022-08-11,,0,Female,20,Central,Premium,104.18,22,2,0,1,0,1,Credit Card,3.6,2200.36
+CUST00754,2023-09-26,,0,Female,29,East,Standard,63.74,9,0,2,1,0,1,Credit Card,3.2,573.69
+CUST00755,2022-05-13,,0,Male,66,East,Basic,30.43,25,1,2,1,1,1,Credit Card,3.2,745.44
+CUST00756,2022-06-12,,0,Male,48,West,Standard,64.18,24,1,0,3,0,0,Credit Card,3.8,1509.56
+CUST00757,2022-08-03,,0,Male,46,East,Premium,99.07,23,0,4,1,0,1,E-Wallet,4.5,2278.6
+CUST00758,2024-01-03,2024-04-02,1,Male,22,Central,Basic,26.12,5,0,1,3,0,0,Credit Card,4.0,130.58
+CUST00759,2022-08-23,,0,Female,69,East,Standard,65.75,22,4,0,1,0,1,Bank Transfer,2.8,1330.83
+CUST00760,2024-04-22,,0,Other,42,Central,Premium,101.59,2,2,3,2,1,1,Credit Card,1.9,195.05
+CUST00761,2023-10-20,,0,Male,58,East,Standard,55.39,8,2,2,4,0,0,Bank Transfer,4.2,425.37
+CUST00762,2024-01-21,,0,Male,48,Central,Basic,34.67,5,3,0,2,0,0,E-Wallet,5.0,162.94
+CUST00763,2023-08-11,,0,Female,38,East,Basic,27.76,10,0,1,1,1,0,Credit Card,3.2,277.6
+CUST00764,2022-01-09,,0,Male,37,East,Standard,58.41,30,1,1,1,1,0,Bank Transfer,3.0,1717.32
+CUST00765,2022-03-15,2023-12-05,1,Female,56,South,Basic,33.05,27,1,1,4,0,0,E-Wallet,4.3,874.61
+CUST00766,2023-05-07,,0,Female,39,Central,Standard,64.08,14,2,0,2,1,1,Credit Card,2.6,861.17
+CUST00767,2022-09-10,,0,Female,21,Central,Standard,56.99,21,1,1,2,0,0,E-Wallet,5.0,1172.81
+CUST00768,2022-08-18,2022-10-17,1,Male,30,Central,Basic,34.4,22,1,1,2,1,1,Credit Card,3.9,741.73
+CUST00769,2023-06-03,,0,Male,62,North,Premium,102.61,13,1,1,2,1,1,Credit Card,3.5,1307.29
+CUST00770,2022-06-23,,0,Female,59,East,Standard,57.59,24,2,0,1,1,1,Bank Transfer,2.7,1326.89
+CUST00771,2023-10-15,,0,Female,67,Central,Basic,29.25,8,1,2,3,1,1,Credit Card,4.4,229.34
+CUST00772,2022-06-17,,0,Male,66,North,Premium,104.54,24,2,1,3,0,1,E-Wallet,3.1,2408.56
+CUST00773,2022-06-19,,0,Female,37,South,Premium,95.31,24,2,1,1,1,1,Credit Card,4.2,2195.9
+CUST00774,2023-01-28,,0,Male,69,Central,Standard,64.13,17,0,0,3,0,1,Credit Card,3.9,1090.25
+CUST00775,2024-03-05,,0,Female,30,Central,Premium,102.53,3,7,2,3,0,0,Bank Transfer,4.8,264.53
+CUST00776,2023-09-26,,0,Male,34,North,Standard,61.52,9,1,2,4,1,1,Bank Transfer,3.7,542.58
+CUST00777,2022-07-13,,0,Female,53,East,Premium,100.39,23,2,1,1,1,1,E-Wallet,5.0,2216.5
+CUST00778,2023-06-01,,0,Male,50,South,Standard,65.9,13,0,1,2,1,1,Credit Card,4.1,856.71
+CUST00779,2022-01-29,,0,Male,18,Central,Standard,66.34,29,0,1,3,0,1,E-Wallet,3.6,1923.97
+CUST00780,2022-06-14,,0,Male,32,East,Premium,98.14,24,3,0,1,1,0,Cash,3.1,2214.14
+CUST00781,2023-02-26,,0,Male,30,South,Standard,61.83,16,1,0,1,0,1,Bank Transfer,4.4,969.44
+CUST00782,2022-12-05,,0,Female,34,West,Basic,35.61,19,2,0,3,1,1,E-Wallet,3.1,649.58
+CUST00783,2023-10-10,,0,Other,41,West,Standard,57.63,8,1,0,2,0,0,Bank Transfer,2.7,451.86
+CUST00784,2023-05-11,,0,Male,25,South,Standard,60.72,13,1,1,2,0,1,Credit Card,3.0,773.57
+CUST00785,2022-12-31,,0,Male,67,North,Basic,33.0,18,3,0,2,0,0,Credit Card,3.3,558.39
+CUST00786,2024-04-12,,0,Female,44,South,Premium,93.95,2,1,0,3,1,1,Credit Card,5.0,184.13
+CUST00787,2022-12-08,2024-02-01,1,Female,62,South,Basic,32.48,19,1,0,2,0,1,Cash,3.8,604.7
+CUST00788,2023-05-15,,0,Female,40,North,Basic,26.72,13,2,0,3,1,0,Credit Card,2.8,333.52
+CUST00789,2023-10-19,2024-02-16,1,Male,63,North,Premium,100.57,8,3,1,2,0,0,Bank Transfer,4.6,756.26
+CUST00790,2023-05-26,,0,Male,25,East,Standard,63.42,13,1,1,2,0,0,Credit Card,3.7,808.01
+CUST00791,2022-11-23,,0,Female,25,East,Basic,22.82,19,3,1,2,0,1,E-Wallet,4.8,407.61
+CUST00792,2022-08-05,,0,Male,43,North,Standard,62.35,23,1,2,1,1,1,Credit Card,5.0,1405.31
+CUST00793,2022-10-28,,0,Female,64,West,Standard,66.1,20,0,2,2,0,0,E-Wallet,2.0,1322.1
+CUST00794,2022-05-12,2023-11-03,1,Male,30,West,Basic,28.39,26,1,3,2,0,0,Credit Card,1.1,723.38
+CUST00795,2024-03-14,,0,Female,56,South,Premium,101.72,3,1,0,4,1,1,E-Wallet,5.0,299.06
+CUST00796,2022-03-11,,0,Male,54,Central,Standard,64.0,28,3,1,2,0,1,E-Wallet,2.8,1684.37
+CUST00797,2022-09-09,,0,Female,66,South,Standard,55.21,22,3,1,2,1,0,E-Wallet,1.8,1141.77
+CUST00798,2023-02-19,,0,Female,45,South,Standard,62.26,16,2,1,2,0,0,Credit Card,3.0,956.35
+CUST00799,2024-02-26,,0,Female,42,Central,Standard,63.06,4,4,1,3,1,1,Credit Card,2.5,232.07
+CUST00800,2023-03-21,,0,Male,33,North,Basic,31.91,15,2,0,2,0,1,E-Wallet,2.7,459.44
+CUST00801,2024-05-25,2024-06-24,1,Female,19,West,Basic,30.25,1,2,0,1,1,1,Credit Card,4.4,29.04
+CUST00802,2022-07-01,,0,Female,35,South,Standard,56.99,24,0,1,3,1,1,Credit Card,3.1,1367.73
+CUST00803,2022-06-16,2023-03-13,1,Female,34,Central,Premium,104.16,24,2,1,2,1,1,Bank Transfer,1.9,2399.94
+CUST00804,2022-04-01,,0,Female,47,East,Basic,30.09,27,4,1,2,1,1,Credit Card,3.5,747.52
+CUST00805,2023-12-15,2024-02-13,1,Female,56,South,Standard,57.28,6,2,0,2,1,1,Credit Card,2.6,329.92
+CUST00806,2024-05-07,,0,Female,30,West,Premium,99.04,1,1,1,3,0,0,Bank Transfer,3.3,97.06
+CUST00807,2023-06-15,,0,Male,49,North,Basic,31.1,12,2,0,2,0,0,Bank Transfer,3.3,358.22
+CUST00808,2022-02-08,,0,Female,67,South,Basic,25.31,29,0,1,1,1,0,Credit Card,4.3,733.89
+CUST00809,2022-05-06,2022-07-05,1,Female,46,South,Basic,30.04,26,2,0,3,1,1,Bank Transfer,3.0,749.89
+CUST00810,2023-03-27,,0,Male,63,Central,Standard,58.74,15,2,0,1,0,1,Bank Transfer,4.2,845.85
+CUST00811,2022-06-22,,0,Male,47,East,Basic,34.0,24,2,1,3,1,0,E-Wallet,1.9,783.32
+CUST00812,2023-10-15,,0,Male,35,East,Standard,54.37,8,4,0,1,0,1,Credit Card,4.4,400.13
+CUST00813,2024-01-24,,0,Female,30,North,Standard,62.81,5,1,0,2,1,0,Bank Transfer,4.8,307.75
+CUST00814,2022-08-08,,0,Female,60,West,Standard,64.24,23,2,2,1,1,0,Bank Transfer,3.3,1418.45
+CUST00815,2023-09-30,2023-11-29,1,Female,38,North,Basic,24.48,9,1,0,2,1,0,Bank Transfer,2.7,215.9
+CUST00816,2022-02-27,,0,Female,47,South,Standard,54.84,28,0,0,3,0,1,Credit Card,2.4,1535.48
+CUST00817,2023-10-22,,0,Male,38,South,Premium,105.35,8,1,1,1,1,1,Credit Card,3.5,825.93
+CUST00818,2023-04-21,,0,Male,65,East,Premium,97.28,14,1,1,2,1,1,E-Wallet,4.7,1334.64
+CUST00819,2023-04-01,,0,Male,34,West,Premium,109.27,15,0,0,4,0,1,Credit Card,3.1,1639.12
+CUST00820,2024-04-08,,0,Male,57,Central,Standard,54.57,2,0,0,2,1,1,E-Wallet,4.6,109.14
+CUST00821,2024-06-13,2024-06-30,1,Male,36,West,Standard,60.5,1,3,3,3,1,1,Cash,2.3,56.87
+CUST00822,2022-12-27,2024-05-20,1,Male,69,South,Basic,29.92,18,3,0,4,0,0,Bank Transfer,3.1,506.24
+CUST00823,2022-01-01,,0,Female,32,Central,Basic,29.37,30,1,1,4,0,0,Bank Transfer,3.5,863.34
+CUST00824,2023-01-22,,0,Female,26,West,Basic,31.38,17,1,1,3,0,0,Credit Card,3.7,522.77
+CUST00825,2022-12-14,2023-09-10,1,Other,69,West,Standard,61.55,18,2,0,2,1,1,Cash,3.2,1063.62
+CUST00826,2022-07-09,,0,Female,27,Central,Basic,29.49,24,3,0,4,1,0,E-Wallet,4.7,665.23
+CUST00827,2023-05-20,2024-01-15,1,Female,61,South,Basic,26.95,13,2,1,3,1,0,E-Wallet,4.8,336.3
+CUST00828,2022-07-10,,0,Male,48,West,Premium,103.13,24,0,1,3,0,1,Bank Transfer,3.3,2475.2
+CUST00829,2023-05-23,2023-07-22,1,Female,40,Central,Basic,31.87,13,1,1,1,1,0,E-Wallet,3.0,406.08
+CUST00830,2023-01-04,,0,Female,69,South,Basic,30.33,18,3,0,4,1,1,E-Wallet,2.9,513.25
+CUST00831,2023-02-13,,0,Male,47,Central,Basic,31.78,16,0,2,3,1,1,Credit Card,4.5,508.47
+CUST00832,2024-04-03,,0,Male,50,Central,Standard,62.3,2,0,1,3,0,0,Bank Transfer,2.8,124.59
+CUST00833,2022-04-27,2022-06-26,1,Female,69,West,Standard,57.7,26,4,2,1,1,0,Bank Transfer,2.0,1380.3
+CUST00834,2022-05-14,,0,Male,26,South,Standard,61.67,25,4,2,1,0,0,Credit Card,2.2,1418.46
+CUST00835,2022-02-27,,0,Female,64,West,Standard,58.33,28,2,0,4,0,0,E-Wallet,4.2,1567.93
+CUST00836,2023-07-10,2023-12-07,1,Female,18,North,Premium,102.4,11,0,0,2,1,1,Credit Card,2.1,1126.36
+CUST00837,2023-11-16,,0,Male,61,North,Premium,99.41,7,2,2,2,1,1,Bank Transfer,3.1,668.05
+CUST00838,2023-11-03,,0,Male,52,South,Premium,101.83,8,1,0,3,0,0,Credit Card,3.6,798.31
+CUST00839,2022-06-22,,0,Male,28,Central,Premium,98.69,24,1,2,1,1,0,Credit Card,1.8,2321.16
+CUST00840,2024-04-08,,0,Male,51,West,Standard,61.98,2,0,2,2,0,1,Bank Transfer,3.7,123.96
+CUST00841,2024-03-25,,0,Male,33,West,Basic,27.05,3,0,0,2,1,0,Cash,3.2,81.16
+CUST00842,2022-05-29,,0,Female,26,South,Basic,30.1,25,0,1,2,0,0,Bank Transfer,1.6,752.46
+CUST00843,2022-03-21,,0,Male,49,South,Basic,32.93,27,2,2,2,0,1,Credit Card,3.7,853.59
+CUST00844,2024-06-04,,0,Female,32,North,Standard,61.39,1,2,0,1,1,1,Bank Transfer,3.9,58.94
+CUST00845,2022-08-01,,0,Male,29,East,Premium,100.57,23,0,1,1,1,1,Credit Card,3.7,2313.02
+CUST00846,2022-07-22,,0,Female,50,South,Standard,65.4,23,0,1,2,1,1,Credit Card,4.0,1504.22
+CUST00847,2024-02-03,2024-03-04,1,Male,62,East,Basic,33.06,4,1,0,4,1,0,Credit Card,3.8,129.6
+CUST00848,2022-08-17,,0,Male,31,South,Standard,62.56,22,0,0,2,1,1,Credit Card,4.2,1376.25
+CUST00849,2023-11-07,,0,Female,25,Central,Premium,101.96,7,1,0,1,1,0,Bank Transfer,2.6,699.47
+CUST00850,2022-08-15,,0,Female,25,Central,Standard,62.34,22,1,1,1,1,1,Bank Transfer,2.1,1344.01
+CUST00851,2023-10-21,2024-04-18,1,Male,44,North,Premium,104.96,8,0,2,3,0,1,Credit Card,2.3,839.69
+CUST00852,2023-06-16,,0,Female,29,North,Premium,98.74,12,0,0,4,0,0,E-Wallet,2.7,1184.84
+CUST00853,2023-03-17,,0,Male,18,East,Premium,103.02,15,5,1,2,0,0,Credit Card,5.0,1390.75
+CUST00854,2023-02-06,,0,Female,60,South,Premium,101.06,17,3,2,1,1,0,Cash,2.7,1614.93
+CUST00855,2022-02-16,,0,Male,57,West,Standard,58.84,28,2,1,2,0,0,Bank Transfer,3.0,1581.64
+CUST00856,2022-08-21,,0,Male,59,North,Basic,29.69,22,1,0,3,0,0,Credit Card,3.3,640.13
+CUST00857,2022-11-01,2024-02-24,1,Female,68,West,Basic,30.65,20,1,1,2,0,1,Cash,3.1,600.69
+CUST00858,2023-06-10,2023-10-08,1,Female,28,West,Standard,57.41,12,2,2,2,1,1,Credit Card,5.0,661.37
+CUST00859,2022-05-23,,0,Male,56,South,Basic,32.58,25,3,0,3,0,0,Bank Transfer,1.8,765.68
+CUST00860,2023-02-19,,0,Female,60,East,Premium,99.68,16,1,0,4,0,0,Credit Card,5.0,1563.01
+CUST00861,2023-05-28,,0,Female,48,South,Basic,30.24,13,0,0,1,1,0,E-Wallet,3.6,393.18
+CUST00862,2023-01-08,,0,Male,34,North,Premium,104.06,17,0,0,4,1,0,Bank Transfer,4.5,1769.05
+CUST00863,2023-07-20,2023-09-18,1,Female,50,West,Standard,60.38,11,2,3,2,0,0,Credit Card,3.5,637.6
+CUST00864,2024-06-04,,0,Male,49,South,Basic,34.65,1,2,1,3,1,1,Credit Card,4.3,33.26
+CUST00865,2022-09-16,,0,Female,46,South,Premium,98.42,21,1,0,2,0,0,E-Wallet,2.6,2025.39
+CUST00866,2023-10-18,,0,Female,38,South,Standard,56.7,8,1,0,2,1,1,Credit Card,2.1,444.52
+CUST00867,2023-04-16,,0,Female,38,North,Standard,59.12,14,3,0,3,0,1,Credit Card,5.0,778.02
+CUST00868,2022-01-12,,0,Male,57,East,Basic,21.55,30,1,2,2,1,1,Bank Transfer,5.0,633.45
+CUST00869,2022-11-26,,0,Male,40,South,Standard,62.71,19,1,2,1,1,0,E-Wallet,2.4,1167.61
+CUST00870,2024-01-06,,0,Male,23,North,Basic,26.87,5,1,1,2,1,1,Credit Card,4.2,131.68
+CUST00871,2024-02-23,,0,Male,39,West,Standard,58.14,4,1,0,2,0,1,Credit Card,4.7,227.9
+CUST00872,2022-12-24,,0,Male,67,Central,Standard,62.14,18,0,1,1,1,0,E-Wallet,4.2,1118.5
+CUST00873,2023-02-12,,0,Female,55,North,Standard,60.35,16,3,0,4,0,0,Credit Card,3.3,907.62
+CUST00874,2023-10-30,,0,Male,54,Central,Standard,58.67,8,2,1,1,1,1,Bank Transfer,5.0,450.57
+CUST00875,2023-01-08,2023-09-05,1,Male,62,South,Standard,53.88,17,2,1,2,1,0,Cash,4.2,879.33
+CUST00876,2022-01-08,2022-09-05,1,Female,68,South,Basic,33.89,30,2,1,1,1,1,E-Wallet,2.6,976.1
+CUST00877,2022-05-02,,0,Male,25,North,Premium,102.16,26,1,0,2,1,0,Credit Card,3.1,2603.02
+CUST00878,2022-12-14,,0,Female,58,Central,Basic,36.16,18,2,0,2,1,0,Credit Card,2.4,624.8
+CUST00879,2023-11-07,,0,Male,66,South,Standard,58.2,7,0,0,2,1,0,Credit Card,3.4,407.41
+CUST00880,2022-03-31,,0,Female,52,West,Standard,55.63,27,0,0,1,0,0,Cash,3.4,1501.92
+CUST00881,2023-10-10,2024-03-08,1,Male,68,East,Premium,102.97,8,2,0,1,1,1,Cash,4.3,790.84
+CUST00882,2023-11-29,,0,Male,28,East,Standard,59.43,7,0,1,3,1,1,Credit Card,4.2,415.98
+CUST00883,2022-11-12,,0,Female,41,South,Standard,61.87,19,1,0,2,1,1,E-Wallet,3.9,1152.1
+CUST00884,2022-06-27,,0,Male,66,Central,Standard,64.85,24,1,0,2,1,1,E-Wallet,3.9,1525.27
+CUST00885,2023-06-24,,0,Female,38,South,Standard,61.15,12,6,0,1,1,0,Credit Card,4.5,645.79
+CUST00886,2024-01-02,,0,Male,68,Central,Basic,30.49,6,0,0,3,1,1,Credit Card,3.3,182.95
+CUST00887,2024-05-18,,0,Male,19,West,Standard,60.68,1,0,0,1,1,1,Credit Card,1.1,60.68
+CUST00888,2022-02-10,,0,Female,57,Central,Standard,55.08,29,2,1,4,0,1,Bank Transfer,5.0,1533.38
+CUST00889,2024-01-10,,0,Male,36,South,Premium,103.31,5,2,1,2,1,1,E-Wallet,2.6,495.91
+CUST00890,2023-12-05,,0,Female,56,West,Standard,63.51,6,1,0,2,0,1,Cash,4.2,373.42
+CUST00891,2023-05-17,,0,Other,45,North,Standard,61.58,13,0,0,3,0,0,Credit Card,3.2,800.56
+CUST00892,2022-05-25,2022-09-22,1,Female,34,East,Basic,25.44,25,5,0,3,0,1,Credit Card,4.9,572.49
+CUST00893,2022-07-20,,0,Female,23,South,Premium,99.63,23,3,0,2,1,0,Bank Transfer,2.5,2153.93
+CUST00894,2023-12-25,,0,Male,36,South,Premium,104.31,6,1,0,2,0,1,E-Wallet,2.8,613.32
+CUST00895,2023-04-06,,0,Male,55,South,Basic,28.29,15,2,1,2,1,0,Bank Transfer,3.0,407.42
+CUST00896,2024-01-02,2024-05-01,1,Male,45,West,Basic,33.54,6,2,1,4,1,1,Bank Transfer,4.1,193.21
+CUST00897,2024-01-22,,0,Female,19,North,Standard,60.16,5,0,2,3,1,1,Bank Transfer,3.7,300.78
+CUST00898,2024-06-27,,0,Other,55,Central,Basic,32.13,1,4,0,1,1,1,Credit Card,4.1,29.56
+CUST00899,2023-07-12,,0,Male,54,North,Basic,28.75,11,0,2,1,1,1,Bank Transfer,3.6,316.29
+CUST00900,2023-07-01,,0,Female,68,West,Basic,30.24,12,0,0,1,0,1,Cash,4.4,362.92
+CUST00901,2022-09-10,,0,Male,69,South,Basic,31.3,21,2,0,1,0,1,Credit Card,4.4,631.01
+CUST00902,2023-01-25,,0,Female,21,East,Standard,56.74,17,0,0,1,1,0,Bank Transfer,5.0,964.59
+CUST00903,2023-08-17,,0,Male,39,South,Standard,60.81,10,0,2,3,0,1,Credit Card,3.8,608.12
+CUST00904,2024-06-01,,0,Other,43,Central,Basic,21.92,1,1,0,1,1,1,Bank Transfer,3.8,21.49
+CUST00905,2022-09-13,,0,Female,66,East,Basic,28.19,21,0,0,2,1,1,Bank Transfer,5.0,591.9
+CUST00906,2023-12-10,,0,Male,60,South,Basic,31.62,6,2,2,2,0,1,Bank Transfer,4.7,182.14
+CUST00907,2024-03-25,2024-04-24,1,Male,53,East,Standard,63.35,3,2,0,1,1,0,E-Wallet,4.0,182.45
+CUST00908,2023-03-26,2023-07-24,1,Male,30,North,Basic,31.41,15,1,1,1,1,0,Bank Transfer,2.1,461.7
+CUST00909,2022-01-10,,0,Male,69,West,Standard,55.82,30,2,0,1,0,1,Bank Transfer,1.8,1607.59
+CUST00910,2024-04-03,,0,Male,49,South,Standard,63.09,2,1,0,1,1,1,Credit Card,4.1,123.65
+CUST00911,2024-03-08,,0,Female,34,Central,Basic,26.57,3,1,0,3,1,1,E-Wallet,4.2,78.12
+CUST00912,2022-08-30,2024-03-22,1,Female,58,North,Basic,31.83,22,1,0,3,1,1,Credit Card,2.8,686.31
+CUST00913,2022-09-08,,0,Female,53,South,Basic,26.67,22,3,2,1,1,1,E-Wallet,3.9,551.59
+CUST00914,2024-05-26,,0,Male,63,North,Standard,57.67,1,2,0,2,0,1,Credit Card,2.6,55.36
+CUST00915,2022-01-05,,0,Female,36,Central,Premium,97.12,30,2,1,1,1,1,Credit Card,4.1,2797.08
+CUST00916,2022-04-29,,0,Female,52,South,Basic,30.41,26,0,0,2,0,0,Credit Card,4.1,790.58
+CUST00917,2024-03-11,,0,Male,63,Central,Premium,99.4,3,1,0,2,1,1,Cash,4.1,292.25
+CUST00918,2023-01-09,,0,Female,57,East,Basic,31.52,17,1,1,2,1,1,Credit Card,3.8,525.07
+CUST00919,2022-03-06,,0,Female,45,Central,Premium,99.93,28,2,0,2,1,1,Credit Card,3.2,2686.23
+CUST00920,2022-05-26,,0,Male,18,East,Standard,55.44,25,2,0,1,1,0,Credit Card,3.3,1330.47
+CUST00921,2022-08-12,,0,Male,59,South,Standard,60.82,22,3,0,3,0,0,Credit Card,4.7,1257.7
+CUST00922,2022-08-27,,0,Female,35,East,Standard,54.7,22,0,2,3,1,1,Credit Card,3.9,1203.48
+CUST00923,2022-06-26,,0,Male,65,South,Standard,57.34,24,2,0,4,1,0,Bank Transfer,4.0,1321.08
+CUST00924,2024-02-18,,0,Female,57,South,Premium,98.9,4,1,1,1,1,0,Credit Card,3.6,387.68
+CUST00925,2024-05-02,,0,Female,50,West,Premium,98.69,1,2,1,3,0,0,Bank Transfer,4.2,94.74
+CUST00926,2022-10-09,,0,Female,29,South,Standard,55.05,21,0,0,3,1,1,Credit Card,4.5,1156.0
+CUST00927,2022-03-04,2022-05-03,1,Male,25,East,Basic,34.1,28,3,1,4,1,1,Bank Transfer,2.9,897.6
+CUST00928,2022-08-05,,0,Male,41,West,Basic,34.93,23,1,0,1,1,1,Bank Transfer,4.1,787.41
+CUST00929,2024-05-03,,0,Female,33,West,Premium,106.74,1,4,2,3,1,0,Credit Card,3.3,98.2
+CUST00930,2024-04-06,,0,Female,67,South,Standard,63.43,2,2,1,1,0,1,Bank Transfer,3.8,121.79
+CUST00931,2024-03-05,2024-04-04,1,Male,21,Central,Standard,58.8,3,2,1,2,1,1,Credit Card,4.3,169.35
+CUST00932,2023-11-20,2024-02-18,1,Female,55,Central,Standard,58.75,7,1,1,2,1,0,Credit Card,2.0,403.04
+CUST00933,2023-04-06,,0,Female,61,West,Premium,98.59,15,1,0,3,0,0,Bank Transfer,2.4,1449.22
+CUST00934,2023-09-02,,0,Male,44,South,Standard,65.95,10,0,1,3,1,1,Bank Transfer,2.8,659.47
+CUST00935,2022-04-15,,0,Male,26,Central,Premium,99.64,26,5,0,2,1,1,Bank Transfer,2.8,2331.65
+CUST00936,2022-04-09,,0,Female,64,South,Premium,103.8,27,3,0,2,0,1,Credit Card,3.3,2634.39
+CUST00937,2023-05-26,,0,Male,33,South,Standard,63.56,13,2,0,1,0,0,Credit Card,5.0,793.28
+CUST00938,2023-01-20,2023-09-17,1,Male,29,West,Basic,30.56,17,1,1,2,0,1,Credit Card,4.7,509.11
+CUST00939,2023-02-09,,0,Male,48,West,Premium,95.64,16,4,0,2,0,1,Bank Transfer,2.9,1407.75
+CUST00940,2024-04-02,2024-05-02,1,Male,41,North,Standard,59.71,2,1,0,1,0,1,Bank Transfer,4.4,117.03
+CUST00941,2023-06-02,,0,Female,31,Central,Premium,100.43,13,4,0,3,0,1,Credit Card,3.5,1201.15
+CUST00942,2023-04-21,,0,Female,62,Central,Basic,33.82,14,1,0,1,0,1,E-Wallet,3.8,464.06
+CUST00943,2023-12-10,,0,Male,42,Central,Basic,30.05,6,1,0,2,1,1,Credit Card,2.5,176.68
+CUST00944,2024-05-12,,0,Female,51,East,Premium,96.36,1,0,0,3,1,0,Cash,2.2,96.36
+CUST00945,2023-10-07,,0,Female,20,South,Standard,62.95,8,2,0,4,0,1,Credit Card,4.2,483.48
+CUST00946,2024-05-19,,0,Female,41,West,Standard,59.31,1,1,2,3,1,0,E-Wallet,3.5,58.12
+CUST00947,2024-02-10,,0,Male,59,Central,Premium,92.35,4,2,0,1,1,1,Bank Transfer,4.0,354.64
+CUST00948,2023-03-13,,0,Male,26,North,Standard,60.96,15,1,1,3,1,0,E-Wallet,5.0,896.18
+CUST00949,2022-01-23,,0,Other,43,Central,Standard,61.49,29,0,1,1,1,1,Credit Card,3.3,1783.28
+CUST00950,2023-07-19,2023-10-17,1,Female,37,South,Basic,27.46,11,1,2,4,0,0,Bank Transfer,3.3,296.03
+CUST00951,2023-11-08,,0,Male,57,South,Premium,99.41,7,3,0,3,0,1,Credit Card,5.0,654.14
+CUST00952,2023-12-15,,0,Male,27,West,Premium,101.96,6,2,0,3,0,0,Cash,3.5,587.31
+CUST00953,2023-04-03,2024-04-27,1,Male,36,East,Basic,30.99,15,1,0,1,1,1,Cash,2.7,455.48
+CUST00954,2022-03-24,,0,Female,20,West,Premium,95.3,27,2,0,2,1,1,Credit Card,4.2,2470.23
+CUST00955,2022-05-25,,0,Female,41,Central,Premium,103.75,25,2,1,3,1,1,Bank Transfer,3.3,2490.02
+CUST00956,2022-03-26,2022-05-25,1,Female,22,North,Standard,65.11,27,5,0,3,0,0,Bank Transfer,2.7,1582.15
+CUST00957,2022-03-19,,0,Male,20,West,Standard,58.46,27,2,1,1,1,1,Credit Card,3.6,1515.27
+CUST00958,2023-04-02,,0,Female,44,East,Standard,54.26,15,0,0,4,1,0,Credit Card,4.3,813.91
+CUST00959,2024-05-27,,0,Female,33,West,Basic,32.3,1,1,0,1,1,1,Cash,2.3,31.66
+CUST00960,2022-01-01,,0,Male,66,South,Standard,57.97,30,3,0,2,0,1,Bank Transfer,2.3,1634.77
+CUST00961,2022-02-20,,0,Female,32,Central,Premium,101.6,28,1,0,3,1,1,Credit Card,3.4,2787.8
+CUST00962,2023-11-16,,0,Other,52,Central,Standard,66.6,7,1,1,1,1,0,Credit Card,2.4,456.85
+CUST00963,2023-12-18,,0,Male,29,Central,Standard,55.35,6,4,1,1,1,0,Credit Card,2.2,305.54
+CUST00964,2024-02-11,,0,Female,58,Central,Basic,27.6,4,0,3,3,1,1,Bank Transfer,3.5,110.4
+CUST00965,2023-03-22,,0,Male,61,Central,Basic,29.41,15,0,3,2,0,0,Credit Card,4.6,441.1
+CUST00966,2023-03-25,,0,Female,43,Central,Standard,63.87,15,3,0,1,1,1,Bank Transfer,4.3,900.5
+CUST00967,2024-05-30,,0,Female,64,North,Basic,40.66,1,1,0,3,0,1,Credit Card,3.4,39.84
+CUST00968,2023-05-03,,0,Female,51,East,Standard,60.73,14,0,0,3,1,1,Credit Card,4.8,850.24
+CUST00969,2024-03-10,,0,Female,40,Central,Standard,55.09,3,1,1,2,0,1,Credit Card,5.0,161.97
+CUST00970,2022-02-03,,0,Male,48,East,Premium,98.95,29,0,1,1,0,0,E-Wallet,4.0,2869.65
+CUST00971,2022-12-14,,0,Female,67,Central,Basic,27.67,18,0,0,1,1,1,Credit Card,3.1,497.98
+CUST00972,2022-04-05,,0,Female,37,West,Standard,62.15,27,2,0,3,1,1,E-Wallet,5.0,1611.05
+CUST00973,2022-03-13,,0,Male,29,Central,Standard,61.12,28,2,0,2,1,0,Credit Card,5.0,1642.92
+CUST00974,2023-07-05,,0,Female,40,South,Basic,26.86,12,0,1,3,1,0,Bank Transfer,3.8,322.37
+CUST00975,2022-06-03,2023-06-28,1,Female,21,North,Basic,27.49,25,1,1,3,1,1,Credit Card,4.7,673.49
+CUST00976,2022-09-07,2023-05-05,1,Male,40,West,Basic,28.91,22,5,1,2,0,0,E-Wallet,2.7,572.41
+CUST00977,2023-11-05,2024-04-03,1,Female,65,West,Premium,99.27,7,1,1,1,0,1,E-Wallet,1.4,681.01
+CUST00978,2023-03-14,,0,Female,65,South,Basic,29.86,15,2,0,4,1,0,Credit Card,2.5,430.03
+CUST00979,2022-04-28,,0,Male,18,Central,Standard,60.14,26,1,1,2,0,0,Credit Card,3.7,1532.28
+CUST00980,2024-02-10,,0,Other,42,North,Premium,103.69,4,2,0,2,1,0,E-Wallet,3.4,398.19
+CUST00981,2024-06-09,,0,Male,19,West,Premium,98.8,1,0,0,4,0,0,Credit Card,4.5,98.8
+CUST00982,2022-11-02,2023-07-30,1,Male,47,North,Basic,28.36,20,2,1,4,0,1,Bank Transfer,2.0,544.5
+CUST00983,2022-09-25,,0,Male,20,West,Premium,95.97,21,2,1,2,1,0,Credit Card,2.0,1934.83
+CUST00984,2022-02-23,,0,Female,38,Central,Basic,29.32,28,2,1,1,1,1,Bank Transfer,4.3,788.08
+CUST00985,2022-08-24,,0,Female,42,West,Standard,60.76,22,1,2,4,0,1,Bank Transfer,2.1,1309.96
+CUST00986,2023-01-24,,0,Male,37,West,Premium,94.82,17,2,0,3,0,1,Credit Card,3.2,1547.43
+CUST00987,2024-01-04,,0,Male,66,East,Standard,58.96,5,0,0,2,0,0,Bank Transfer,3.5,294.81
+CUST00988,2024-02-02,,0,Female,69,Central,Standard,63.47,4,3,1,2,0,1,Bank Transfer,2.8,238.65
+CUST00989,2024-04-04,2024-05-04,1,Male,39,South,Basic,31.93,2,2,2,2,1,0,Credit Card,4.1,61.32
+CUST00990,2023-02-05,,0,Female,38,South,Standard,61.11,17,1,0,3,1,1,Bank Transfer,1.4,1018.1
+CUST00991,2023-09-16,2023-12-15,1,Female,50,Central,Standard,61.85,9,4,0,2,0,1,Bank Transfer,5.0,512.15
+CUST00992,2024-02-06,,0,Female,69,South,Basic,28.27,4,2,0,3,0,0,Credit Card,3.2,108.55
+CUST00993,2022-10-30,,0,Other,55,Central,Premium,97.87,20,3,0,3,0,1,Cash,3.3,1839.94
+CUST00994,2022-07-26,,0,Male,32,South,Premium,103.81,23,1,3,3,0,0,E-Wallet,5.0,2339.78
+CUST00995,2022-08-17,,0,Other,63,East,Premium,102.48,22,3,0,3,1,1,Credit Card,2.1,2119.2
+CUST00996,2024-05-02,,0,Female,69,South,Standard,57.75,1,1,0,3,0,0,E-Wallet,2.5,56.6
+CUST00997,2024-06-28,,0,Female,32,West,Standard,54.35,1,2,0,2,0,1,Credit Card,4.9,52.18
+CUST00998,2023-08-01,,0,Male,63,Central,Premium,97.81,11,1,1,1,1,1,Bank Transfer,1.9,1054.43
+CUST00999,2022-03-16,,0,Female,42,North,Premium,101.62,27,1,0,3,0,0,Credit Card,4.0,2688.88
+CUST01000,2023-03-11,2023-09-07,1,Male,38,North,Standard,58.02,15,1,2,2,1,1,E-Wallet,2.9,852.82
+CUST01001,2022-04-13,,0,Male,41,Central,Basic,30.98,26,2,1,1,1,1,E-Wallet,1.9,773.27
+CUST01002,2023-02-26,,0,Male,22,East,Basic,34.25,16,2,1,1,0,1,Bank Transfer,4.0,526.07
+CUST01003,2023-12-05,,0,Female,23,South,Standard,59.71,6,2,1,1,1,1,Credit Card,4.1,343.93
+CUST01004,2024-02-03,,0,Female,66,East,Standard,60.69,4,1,0,3,1,1,Credit Card,3.5,237.91
+CUST01005,2024-01-08,,0,Female,60,North,Premium,102.04,5,1,1,3,1,0,Bank Transfer,5.0,500.02
+CUST01006,2024-03-16,2024-04-15,1,Female,65,Central,Basic,26.74,3,1,0,1,1,1,Credit Card,2.7,78.63
+CUST01007,2022-11-02,,0,Male,61,Central,Basic,27.67,20,2,1,3,1,1,Credit Card,4.4,531.28
+CUST01008,2022-04-08,2022-07-07,1,Female,64,East,Standard,62.17,27,0,1,1,1,1,E-Wallet,3.8,1678.55
+CUST01009,2024-04-29,,0,Male,40,East,Standard,60.1,2,2,0,3,1,1,E-Wallet,4.5,115.39
+CUST01010,2024-03-08,2024-04-07,1,Female,21,South,Basic,30.36,3,1,0,2,1,0,Credit Card,3.0,89.24
+CUST01011,2022-12-01,,0,Female,44,West,Standard,60.09,19,1,1,3,0,0,Credit Card,2.1,1118.87
+CUST01012,2024-05-08,,0,Female,35,West,Standard,62.92,1,0,1,2,1,0,E-Wallet,2.8,62.92
+CUST01013,2023-03-11,2024-05-04,1,Female,38,South,Standard,61.3,15,2,2,2,0,0,E-Wallet,3.4,882.68
+CUST01014,2023-03-23,,0,Male,45,West,Standard,61.34,15,1,0,3,0,0,Bank Transfer,4.2,901.65
+CUST01015,2022-11-04,,0,Male,52,North,Basic,33.66,20,1,1,1,1,1,Credit Card,3.5,659.67
+CUST01016,2022-09-06,,0,Female,39,West,Standard,64.81,22,1,1,4,1,0,E-Wallet,3.7,1397.3
+CUST01017,2022-06-15,,0,Male,57,South,Premium,106.72,24,2,1,2,0,1,E-Wallet,5.0,2458.85
+CUST01018,2023-04-26,,0,Male,40,West,Basic,28.25,14,2,0,2,1,0,Credit Card,3.5,379.72
+CUST01019,2022-12-01,,0,Female,20,Central,Premium,107.4,19,1,1,2,1,1,Bank Transfer,3.0,1999.75
+CUST01020,2023-06-26,,0,Female,57,East,Standard,56.7,12,1,3,1,0,1,Bank Transfer,3.9,666.79
+CUST01021,2024-01-29,,0,Male,67,North,Premium,105.8,5,3,1,2,0,0,Bank Transfer,1.8,497.24
+CUST01022,2022-04-16,,0,Male,27,Central,Premium,98.09,26,1,1,4,0,1,E-Wallet,1.8,2499.29
+CUST01023,2023-07-17,,0,Female,42,Central,Basic,29.78,11,2,0,1,0,1,Bank Transfer,3.4,314.51
+CUST01024,2022-03-22,,0,Female,69,South,Standard,60.05,27,2,1,3,1,1,E-Wallet,2.6,1556.39
+CUST01025,2022-05-13,2023-08-06,1,Male,66,East,Basic,27.39,25,1,0,2,0,0,Bank Transfer,2.9,671.03
+CUST01026,2024-03-07,,0,Male,25,East,Premium,100.25,3,1,1,3,0,1,Credit Card,4.4,294.74
+CUST01027,2024-06-18,,0,Male,28,North,Standard,57.54,1,1,0,1,1,1,Bank Transfer,4.0,56.39
+CUST01028,2022-05-18,,0,Male,22,South,Standard,56.29,25,1,0,2,1,0,E-Wallet,3.4,1378.99
+CUST01029,2022-07-03,,0,Male,62,North,Standard,59.87,24,3,1,4,0,1,Cash,3.6,1350.75
+CUST01030,2023-02-05,,0,Female,54,West,Premium,104.76,17,1,1,1,0,0,Bank Transfer,3.1,1745.3
+CUST01031,2022-11-26,,0,Female,62,Central,Basic,29.23,19,2,1,2,0,0,Credit Card,4.3,533.12
+CUST01032,2024-02-24,,0,Female,55,North,Standard,62.81,4,0,0,2,1,1,Cash,4.3,251.25
+CUST01033,2023-05-23,,0,Male,46,Central,Standard,57.45,13,1,0,2,1,1,Bank Transfer,4.5,731.95
+CUST01034,2024-05-01,,0,Female,22,South,Standard,56.14,2,2,1,2,1,0,Cash,4.4,107.79
+CUST01035,2022-03-10,,0,Male,26,West,Standard,61.35,28,0,1,2,0,1,Credit Card,3.6,1717.84
+CUST01036,2023-06-30,2024-03-26,1,Other,65,South,Standard,65.26,12,3,1,1,1,0,Credit Card,2.8,736.1
+CUST01037,2024-02-13,,0,Female,19,West,Basic,30.62,4,3,1,4,0,0,Credit Card,3.3,115.12
+CUST01038,2022-02-22,,0,Male,18,West,Premium,102.47,28,0,3,3,0,1,E-Wallet,3.6,2869.16
+CUST01039,2023-03-26,,0,Female,57,Central,Basic,34.48,15,4,0,1,0,1,E-Wallet,2.8,475.76
+CUST01040,2022-07-24,,0,Male,68,South,Standard,59.88,23,1,1,2,1,0,Bank Transfer,5.0,1349.7
+CUST01041,2022-05-06,,0,Female,47,South,Basic,29.53,26,1,0,3,1,0,Credit Card,5.0,752.52
+CUST01042,2024-01-17,,0,Male,28,North,Basic,31.41,5,2,0,4,1,1,Credit Card,3.4,150.75
+CUST01043,2022-02-12,,0,Male,45,South,Basic,31.94,28,1,0,4,1,1,Bank Transfer,4.5,876.44
+CUST01044,2024-01-22,,0,Female,61,North,Standard,55.79,5,1,0,3,0,1,Bank Transfer,4.1,273.39
+CUST01045,2024-06-01,2024-06-30,1,Male,29,East,Standard,60.88,1,3,0,1,0,0,E-Wallet,3.0,57.22
+CUST01046,2022-04-21,,0,Female,56,East,Basic,29.99,26,0,0,4,1,1,Credit Card,3.9,779.69
+CUST01047,2024-01-31,,0,Male,43,East,Basic,27.62,5,3,1,3,1,1,Bank Transfer,2.7,129.82
+CUST01048,2023-10-25,,0,Female,30,South,Premium,99.78,8,1,0,2,1,1,Credit Card,2.6,782.28
+CUST01049,2022-07-02,,0,Female,25,South,Basic,26.49,24,0,1,2,0,1,Bank Transfer,4.0,635.86
+CUST01050,2024-04-27,,0,Female,45,North,Premium,95.46,2,0,2,2,1,1,Bank Transfer,4.0,190.91
+CUST01051,2022-04-05,,0,Male,47,West,Basic,30.19,27,2,0,3,0,0,Cash,5.0,782.54
+CUST01052,2023-01-09,,0,Male,26,North,Standard,62.7,17,2,0,1,1,0,Bank Transfer,3.3,1023.2
+CUST01053,2023-06-04,,0,Male,56,East,Basic,28.95,13,1,0,1,1,0,Bank Transfer,3.0,368.8
+CUST01054,2024-06-18,,0,Male,48,North,Premium,97.11,1,3,0,1,1,0,Credit Card,4.4,91.28
+CUST01055,2022-12-26,,0,Female,38,West,Standard,57.57,18,0,0,2,0,1,Cash,3.5,1036.33
+CUST01056,2024-06-18,,0,Female,64,South,Standard,61.64,1,2,0,1,1,1,Credit Card,2.9,59.17
+CUST01057,2023-11-27,,0,Female,51,North,Basic,34.99,7,3,1,3,1,0,Credit Card,2.9,230.25
+CUST01058,2022-10-08,2024-05-30,1,Female,48,East,Standard,62.3,21,2,1,1,0,1,Cash,3.3,1256.0
+CUST01059,2022-07-14,,0,Female,69,East,Standard,63.89,23,1,1,4,0,1,E-Wallet,4.6,1440.13
+CUST01060,2024-05-13,2024-06-12,1,Female,42,South,Basic,26.85,1,1,1,3,1,0,Bank Transfer,3.9,26.31
+CUST01061,2022-07-14,2023-06-09,1,Male,29,North,Basic,29.77,23,3,1,4,0,1,Credit Card,2.7,643.59
+CUST01062,2023-10-29,,0,Female,18,West,Premium,103.05,8,1,1,3,0,1,E-Wallet,5.0,807.88
+CUST01063,2022-04-03,,0,Female,39,South,Basic,25.79,27,2,1,1,1,0,Credit Card,2.6,668.54
+CUST01064,2023-11-03,,0,Female,57,North,Standard,58.01,8,1,0,2,1,0,Credit Card,2.8,454.84
+CUST01065,2022-03-02,,0,Male,54,Central,Standard,62.82,28,1,0,1,0,0,Credit Card,4.7,1723.67
+CUST01066,2023-09-26,,0,Male,64,East,Premium,100.77,9,2,0,4,1,0,Credit Card,5.0,870.61
+CUST01067,2022-02-20,,0,Male,18,West,Premium,97.09,28,2,2,2,1,0,Cash,3.9,2609.9
+CUST01068,2023-02-07,2023-09-05,1,Female,18,West,Premium,95.1,16,0,1,2,1,1,Bank Transfer,2.2,1521.56
+CUST01069,2024-02-28,,0,Female,59,West,Basic,34.0,4,1,1,3,1,1,Bank Transfer,3.6,133.29
+CUST01070,2022-01-05,,0,Male,59,East,Premium,93.83,30,1,0,4,1,1,Cash,2.1,2758.6
+CUST01071,2023-04-11,,0,Other,38,North,Basic,31.89,14,0,1,3,0,0,Credit Card,5.0,446.42
+CUST01072,2023-08-27,,0,Male,32,South,Standard,58.39,10,2,1,3,1,0,Credit Card,3.8,560.55
+CUST01073,2023-11-13,,0,Male,34,North,Standard,63.13,7,0,0,2,0,1,Bank Transfer,4.3,441.92
+CUST01074,2024-04-08,,0,Male,39,South,Basic,26.86,2,2,0,2,0,1,Bank Transfer,3.1,51.58
+CUST01075,2023-06-18,,0,Female,55,West,Premium,107.83,12,1,1,1,1,0,Bank Transfer,5.0,1268.13
+CUST01076,2023-02-09,,0,Female,52,North,Basic,31.2,16,0,0,3,0,0,Credit Card,3.0,499.15
+CUST01077,2024-04-17,,0,Male,62,West,Standard,61.69,2,3,0,2,1,1,Bank Transfer,2.6,115.98
+CUST01078,2023-05-28,,0,Female,33,Central,Premium,97.67,13,0,1,1,1,0,Credit Card,3.8,1269.72
+CUST01079,2023-10-07,,0,Male,25,West,Premium,99.59,8,1,1,4,0,0,Credit Card,4.4,780.78
+CUST01080,2022-08-21,,0,Female,64,West,Basic,29.67,22,1,0,2,0,1,Credit Card,5.0,639.63
+CUST01081,2023-06-08,,0,Female,34,South,Standard,65.38,12,1,2,3,1,0,Credit Card,5.0,768.85
+CUST01082,2022-12-12,,0,Female,34,Central,Premium,101.19,18,2,1,3,1,0,Bank Transfer,4.7,1748.59
+CUST01083,2022-02-15,,0,Male,43,West,Basic,31.62,28,0,1,3,1,1,Credit Card,2.8,885.4
+CUST01084,2023-06-30,,0,Other,30,West,Standard,61.59,12,1,1,1,1,1,Cash,2.8,724.27
+CUST01085,2022-03-19,,0,Female,34,Central,Basic,31.88,27,2,0,1,0,1,Cash,2.6,826.22
+CUST01086,2023-12-31,,0,Male,55,Central,Standard,55.82,6,3,2,3,0,1,Bank Transfer,3.3,314.83
+CUST01087,2024-03-23,2024-05-22,1,Female,34,North,Premium,106.14,3,0,3,3,1,0,Cash,1.6,318.41
+CUST01088,2022-03-14,,0,Male,65,South,Standard,57.36,27,1,1,2,0,0,Cash,4.9,1517.68
+CUST01089,2024-03-04,,0,Female,31,Central,Standard,59.87,3,1,1,2,1,1,Bank Transfer,2.5,176.03
+CUST01090,2022-09-06,2024-03-29,1,Male,62,Central,Standard,64.58,22,1,1,1,1,1,Bank Transfer,2.4,1392.44
+CUST01091,2022-02-16,,0,Female,23,East,Standard,65.79,28,1,2,4,1,0,Cash,3.1,1805.38
+CUST01092,2022-05-01,,0,Female,52,Central,Basic,32.41,26,2,0,1,1,0,Bank Transfer,2.2,808.9
+CUST01093,2022-08-02,,0,Male,63,South,Basic,28.48,23,3,0,1,1,0,Credit Card,4.1,615.65
+CUST01094,2022-08-27,,0,Male,31,West,Standard,60.37,22,1,0,3,1,1,E-Wallet,2.5,1301.65
+CUST01095,2022-02-25,,0,Male,64,West,Standard,60.49,28,0,1,1,1,0,Credit Card,4.0,1693.75
+CUST01096,2022-12-16,,0,Male,25,West,Standard,60.6,18,1,1,4,1,1,Credit Card,4.4,1068.93
+CUST01097,2022-04-17,,0,Male,32,West,Basic,26.3,26,0,1,1,1,0,Credit Card,3.0,683.8
+CUST01098,2024-04-10,,0,Female,44,East,Standard,63.77,2,1,1,1,1,1,Credit Card,2.8,124.99
+CUST01099,2022-02-17,,0,Male,30,Central,Basic,30.39,28,1,1,2,1,1,Credit Card,2.7,834.0
+CUST01100,2023-07-27,,0,Male,66,West,Premium,97.82,11,3,0,2,1,1,E-Wallet,2.4,1011.49
+CUST01101,2022-12-03,,0,Female,48,North,Standard,58.49,19,1,0,1,0,1,Credit Card,3.1,1089.17
+CUST01102,2022-01-26,,0,Male,52,West,Basic,30.8,29,3,0,2,0,1,Credit Card,3.6,839.6
+CUST01103,2024-03-14,,0,Female,23,Central,Basic,25.78,3,0,1,2,0,0,Credit Card,2.1,77.34
+CUST01104,2022-09-14,,0,Female,22,West,Premium,102.63,21,1,1,3,0,0,Bank Transfer,2.9,2112.03
+CUST01105,2022-01-08,2024-03-28,1,Female,39,East,Basic,30.69,30,1,1,1,0,1,Cash,3.7,902.41
+CUST01106,2023-09-17,,0,Female,66,South,Premium,104.69,9,3,0,4,0,1,Credit Card,3.5,885.65
+CUST01107,2024-05-16,,0,Female,40,South,Basic,30.22,1,0,0,2,1,1,Credit Card,1.0,30.22
+CUST01108,2022-09-10,,0,Male,42,Central,Premium,96.73,21,2,2,1,1,1,Bank Transfer,4.1,1950.16
+CUST01109,2023-11-23,,0,Male,51,South,Premium,96.4,7,3,0,1,0,1,Bank Transfer,4.7,634.29
+CUST01110,2023-12-20,,0,Male,43,South,Standard,58.82,6,3,0,2,0,1,Credit Card,2.9,331.73
+CUST01111,2022-10-30,2024-04-22,1,Female,64,North,Basic,29.14,20,1,1,1,1,1,Credit Card,1.8,571.05
+CUST01112,2023-10-01,,0,Male,22,Central,Basic,28.29,9,3,2,2,1,1,Bank Transfer,2.7,239.32
+CUST01113,2022-02-25,,0,Female,43,Central,Standard,60.38,28,1,1,1,1,1,Credit Card,2.7,1656.7
+CUST01114,2023-12-27,,0,Other,37,South,Standard,58.21,6,0,1,3,1,1,Cash,4.7,349.27
+CUST01115,2023-06-10,,0,Female,23,South,Basic,30.75,12,1,0,2,1,1,Credit Card,2.4,361.65
+CUST01116,2023-04-19,,0,Female,23,South,Basic,28.43,14,0,1,1,0,1,Credit Card,3.1,397.99
+CUST01117,2022-01-28,,0,Male,67,East,Standard,61.89,29,2,0,2,0,1,E-Wallet,5.0,1722.88
+CUST01118,2022-03-19,,0,Female,35,West,Standard,59.06,27,1,0,3,1,1,E-Wallet,3.7,1562.72
+CUST01119,2022-08-04,,0,Female,21,East,Basic,33.73,23,1,0,1,0,0,Credit Card,3.7,760.24
+CUST01120,2023-01-21,,0,Male,34,Central,Basic,31.95,17,2,0,3,1,1,Cash,3.4,521.37
+CUST01121,2022-12-31,,0,Male,31,North,Premium,100.57,18,1,0,2,1,0,E-Wallet,4.5,1774.07
+CUST01122,2023-10-28,,0,Female,31,West,Standard,59.37,8,2,0,4,1,0,Credit Card,3.9,455.94
+CUST01123,2023-06-10,,0,Female,30,North,Premium,95.43,12,1,2,1,0,0,Bank Transfer,5.0,1122.29
+CUST01124,2023-11-30,2024-04-28,1,Female,24,Central,Standard,64.23,7,3,1,4,1,0,Credit Card,5.0,422.64
+CUST01125,2022-11-08,2023-10-04,1,Female,61,Central,Basic,27.95,20,1,3,2,1,1,Credit Card,3.8,547.77
+CUST01126,2024-06-01,,0,Female,32,North,Basic,30.26,1,0,1,2,1,1,Credit Card,3.5,30.26
+CUST01127,2022-01-07,,0,Female,36,North,Basic,31.02,30,4,1,2,0,1,Bank Transfer,3.7,856.19
+CUST01128,2022-01-03,,0,Male,60,North,Premium,99.44,30,1,0,1,1,0,E-Wallet,2.9,2923.52
+CUST01129,2023-09-15,,0,Male,64,Central,Standard,64.05,9,0,0,4,1,0,Bank Transfer,3.6,576.48
+CUST01130,2024-01-20,2024-02-19,1,Male,61,South,Basic,26.33,5,4,2,2,1,0,Credit Card,2.1,121.1
+CUST01131,2022-12-29,,0,Female,52,North,Premium,105.19,18,0,0,1,1,1,Bank Transfer,2.8,1893.45
+CUST01132,2024-01-21,,0,Female,34,West,Basic,32.0,5,2,1,1,1,1,Bank Transfer,4.3,153.62
+CUST01133,2023-05-23,,0,Female,52,Central,Premium,99.25,13,2,0,1,0,1,E-Wallet,4.0,1238.65
+CUST01134,2022-10-01,2023-03-30,1,Male,36,East,Premium,99.28,21,0,0,2,0,0,Credit Card,3.4,2084.97
+CUST01135,2023-05-21,,0,Female,37,East,Basic,23.34,13,1,0,2,1,1,Bank Transfer,3.9,297.35
+CUST01136,2024-03-16,2024-04-15,1,Female,53,West,Basic,27.45,3,2,0,2,1,0,Bank Transfer,5.0,79.04
+CUST01137,2024-01-09,,0,Female,52,South,Standard,58.93,5,1,1,2,0,1,E-Wallet,3.1,288.75
+CUST01138,2024-06-01,,0,Female,49,North,Standard,60.52,1,1,0,2,1,1,Credit Card,2.1,59.31
+CUST01139,2022-01-15,,0,Male,65,Central,Standard,63.77,29,3,2,2,0,0,Credit Card,4.1,1738.34
+CUST01140,2022-07-11,2022-09-09,1,Female,61,North,Premium,106.1,24,2,4,1,0,0,Bank Transfer,4.0,2444.6
+CUST01141,2023-09-23,,0,Male,57,Central,Standard,60.81,9,3,0,1,1,0,E-Wallet,4.3,514.43
+CUST01142,2023-04-30,2024-05-24,1,Male,41,East,Basic,30.61,14,1,1,1,0,1,Bank Transfer,2.3,419.93
+CUST01143,2022-01-28,,0,Female,34,North,Basic,28.52,29,3,0,4,0,1,Cash,2.0,777.43
+CUST01144,2023-12-15,,0,Female,24,West,Standard,54.84,6,1,1,3,1,1,Credit Card,3.8,322.49
+CUST01145,2022-02-08,,0,Female,60,South,Basic,28.17,29,1,1,4,1,1,Bank Transfer,3.7,800.67
+CUST01146,2022-09-30,,0,Female,67,West,Premium,99.37,21,5,0,2,0,1,Bank Transfer,3.1,1878.16
+CUST01147,2022-08-19,,0,Female,18,South,Basic,32.92,22,2,1,3,0,1,Bank Transfer,4.9,695.19
+CUST01148,2022-03-27,,0,Female,52,North,Basic,31.55,27,3,1,2,0,1,E-Wallet,3.5,800.7
+CUST01149,2023-04-19,,0,Female,49,North,Basic,30.65,14,2,1,2,0,0,E-Wallet,4.7,412.0
+CUST01150,2022-05-06,,0,Male,53,South,Standard,58.25,26,2,0,1,0,0,E-Wallet,4.4,1453.86
+CUST01151,2024-03-22,,0,Male,30,East,Basic,24.04,3,4,0,3,0,1,Bank Transfer,2.4,66.36
+CUST01152,2023-06-21,,0,Male,23,Central,Premium,94.22,12,4,0,4,0,1,Cash,2.6,1040.24
+CUST01153,2022-05-25,,0,Male,31,West,Standard,55.0,25,0,0,1,1,1,Bank Transfer,2.2,1374.97
+CUST01154,2023-06-09,2023-09-07,1,Male,54,West,Premium,99.11,12,3,1,1,0,1,E-Wallet,3.9,1118.01
+CUST01155,2022-07-31,,0,Male,65,West,Standard,62.97,23,1,0,3,0,0,Cash,3.6,1419.39
+CUST01156,2022-01-25,,0,Male,32,North,Basic,32.89,29,1,1,4,0,0,Bank Transfer,4.9,934.77
+CUST01157,2023-08-03,,0,Other,64,West,Premium,102.37,11,2,1,3,0,1,E-Wallet,4.1,1081.04
+CUST01158,2023-01-29,2023-10-26,1,Male,21,Central,Basic,28.44,17,0,1,1,1,1,Bank Transfer,2.2,483.56
+CUST01159,2022-03-08,,0,Female,57,Central,Standard,63.42,28,0,1,2,0,0,Credit Card,3.0,1775.84
+CUST01160,2022-08-21,,0,Male,33,South,Basic,27.2,22,2,2,2,0,1,Bank Transfer,1.4,574.4
+CUST01161,2022-04-19,,0,Female,45,North,Premium,102.55,26,2,0,3,0,0,Credit Card,3.8,2559.65
+CUST01162,2022-05-26,2023-12-17,1,Male,33,Central,Premium,94.97,25,0,1,3,1,1,Bank Transfer,5.0,2374.16
+CUST01163,2022-04-21,,0,Male,21,East,Standard,56.46,26,1,3,2,0,1,E-Wallet,3.6,1438.57
+CUST01164,2022-08-16,,0,Female,62,North,Standard,64.95,22,2,0,1,1,0,Credit Card,3.7,1371.7
+CUST01165,2022-04-21,,0,Male,43,North,Premium,99.38,26,1,1,4,0,0,Credit Card,3.5,2532.16
+CUST01166,2023-04-15,,0,Male,45,Central,Basic,27.95,14,1,0,3,0,0,Bank Transfer,3.9,383.43
+CUST01167,2022-02-03,,0,Male,49,East,Premium,103.3,29,3,0,4,1,1,Credit Card,3.3,2815.91
+CUST01168,2023-09-15,,0,Male,62,South,Basic,33.64,9,2,0,2,1,1,Bank Transfer,4.1,290.67
+CUST01169,2024-02-15,,0,Male,19,Central,Premium,98.69,4,1,2,3,1,0,Bank Transfer,2.7,386.87
+CUST01170,2023-01-04,,0,Male,48,East,Standard,60.83,18,1,0,3,0,1,Credit Card,2.8,1072.96
+CUST01171,2024-01-18,,0,Female,20,North,Premium,100.4,5,2,3,2,1,0,Credit Card,2.2,481.92
+CUST01172,2023-08-18,,0,Female,25,East,Standard,51.51,10,1,1,4,0,0,E-Wallet,3.5,504.79
+CUST01173,2023-07-08,,0,Female,41,North,Standard,55.8,11,0,3,1,1,0,Credit Card,2.4,613.83
+CUST01174,2023-03-01,,0,Male,32,Central,Standard,62.82,16,0,1,3,1,0,Bank Transfer,5.0,1005.07
+CUST01175,2023-09-05,,0,Female,60,Central,Basic,27.49,9,2,2,4,0,1,Cash,3.1,237.53
+CUST01176,2023-06-02,,0,Male,48,West,Standard,61.58,13,0,0,2,1,0,E-Wallet,1.5,800.53
+CUST01177,2023-11-23,,0,Male,26,West,Standard,60.78,7,1,3,2,1,1,Credit Card,2.4,416.94
+CUST01178,2022-10-09,,0,Female,56,West,Premium,103.64,21,1,1,2,0,1,Bank Transfer,3.6,2132.84
+CUST01179,2022-11-16,,0,Male,62,Central,Standard,55.9,19,2,1,3,1,1,E-Wallet,4.2,1019.59
+CUST01180,2024-01-08,2024-04-07,1,Male,19,South,Basic,31.17,5,1,1,3,1,0,E-Wallet,3.9,152.75
+CUST01181,2023-03-19,,0,Female,25,Central,Basic,29.79,15,0,2,2,0,1,E-Wallet,2.7,446.91
+CUST01182,2022-11-11,2022-12-11,1,Female,24,East,Standard,57.62,19,2,0,3,1,1,Bank Transfer,2.9,1051.0
+CUST01183,2024-05-26,2024-06-25,1,Female,61,Central,Basic,27.6,1,1,1,2,0,0,Credit Card,2.8,27.05
+CUST01184,2024-01-11,,0,Female,68,Central,Basic,30.67,5,3,0,1,1,1,Bank Transfer,4.1,144.16
+CUST01185,2023-01-12,,0,Other,56,North,Premium,101.88,17,0,2,2,1,1,Bank Transfer,3.6,1731.94
+CUST01186,2022-10-16,,0,Male,59,North,Standard,60.18,20,1,0,3,1,1,Bank Transfer,3.1,1179.54
+CUST01187,2023-03-13,,0,Male,33,North,Standard,60.27,15,2,2,1,0,1,Credit Card,2.8,867.95
+CUST01188,2023-10-24,2024-05-21,1,Male,52,Central,Basic,28.49,8,3,2,3,1,1,Credit Card,3.0,214.28
+CUST01189,2022-10-04,,0,Male,47,South,Standard,58.69,21,4,0,2,0,1,Cash,3.5,1133.96
+CUST01190,2023-12-11,2024-01-10,1,Male,27,East,Basic,27.61,6,1,3,3,0,0,Credit Card,4.8,162.36
+CUST01191,2023-08-05,,0,Female,55,East,Standard,58.43,11,0,0,1,0,0,Credit Card,3.7,642.78
+CUST01192,2023-05-18,,0,Female,35,South,Basic,31.77,13,3,1,3,1,1,E-Wallet,3.2,388.28
+CUST01193,2023-09-16,,0,Female,67,South,Premium,102.11,9,1,0,2,1,0,Bank Transfer,3.1,900.6
+CUST01194,2023-05-31,,0,Male,22,East,Standard,56.16,13,0,1,4,0,1,Credit Card,5.0,730.11
+CUST01195,2022-12-16,,0,Female,46,West,Standard,57.3,18,1,1,3,1,1,Bank Transfer,4.3,1010.78
+CUST01196,2024-04-22,,0,Female,56,North,Standard,57.86,2,0,0,3,0,1,Bank Transfer,4.5,115.72
+CUST01197,2023-03-22,,0,Female,51,North,Standard,59.8,15,0,1,4,1,1,Bank Transfer,4.2,896.97
+CUST01198,2024-04-09,,0,Male,60,East,Basic,24.94,2,1,1,3,1,1,Cash,3.5,48.88
+CUST01199,2022-12-16,,0,Female,62,South,Premium,97.35,18,3,0,1,0,0,Credit Card,4.7,1647.22
+CUST01200,2023-08-30,2024-04-26,1,Male,40,West,Basic,25.83,10,5,0,3,0,0,E-Wallet,2.0,232.5
+CUST01201,2023-10-26,2024-05-23,1,Male,22,East,Premium,101.19,8,1,0,3,0,1,Credit Card,5.0,793.34
+CUST01202,2024-04-02,,0,Male,47,North,Premium,99.9,2,2,0,2,0,1,Bank Transfer,4.2,191.81
+CUST01203,2022-05-17,,0,Female,23,Central,Basic,28.6,25,0,1,3,1,1,E-Wallet,4.0,715.06
+CUST01204,2024-01-29,,0,Female,63,South,Premium,96.8,5,2,0,3,0,0,Credit Card,2.7,464.64
+CUST01205,2024-06-17,,0,Male,61,Central,Standard,58.65,1,2,1,4,1,0,Bank Transfer,4.4,56.3
+CUST01206,2022-08-31,,0,Male,21,East,Basic,28.3,22,1,1,4,1,1,Credit Card,4.6,610.06
+CUST01207,2023-06-27,,0,Male,46,North,Premium,104.89,12,1,0,2,1,1,Credit Card,2.8,1233.55
+CUST01208,2022-02-09,,0,Male,40,West,Standard,62.98,29,4,2,2,0,0,Bank Transfer,2.8,1680.33
+CUST01209,2022-08-17,,0,Male,23,Central,Standard,57.92,22,3,0,1,1,1,E-Wallet,2.5,1197.74
+CUST01210,2023-07-02,,0,Male,49,West,Standard,60.49,12,3,0,1,1,1,Credit Card,4.0,682.28
+CUST01211,2022-08-11,,0,Female,59,North,Basic,32.82,22,0,0,3,1,1,Cash,3.4,722.1
+CUST01212,2022-01-06,,0,Male,35,Central,Premium,97.92,30,2,1,2,1,1,Credit Card,5.0,2820.01
+CUST01213,2022-11-18,2024-01-12,1,Male,32,West,Basic,25.74,19,2,1,2,0,0,Credit Card,2.0,469.47
+CUST01214,2023-04-13,,0,Male,57,West,Basic,24.6,14,1,2,3,0,1,Credit Card,2.6,337.5
+CUST01215,2024-01-02,,0,Female,49,Central,Standard,63.81,6,2,0,3,1,0,Credit Card,3.5,367.53
+CUST01216,2022-03-16,,0,Female,26,North,Standard,59.42,27,2,2,1,1,0,Credit Card,4.2,1540.08
+CUST01217,2022-01-04,,0,Female,54,West,Standard,60.86,30,2,3,2,1,1,E-Wallet,4.1,1752.88
+CUST01218,2024-04-26,,0,Male,27,East,Basic,28.27,2,3,2,2,0,0,Bank Transfer,3.6,53.14
+CUST01219,2023-10-08,,0,Female,37,Central,Basic,26.19,8,4,2,2,1,1,Bank Transfer,3.9,192.73
+CUST01220,2022-04-28,,0,Male,23,South,Basic,26.75,26,3,0,4,0,0,Cash,3.6,653.67
+CUST01221,2024-05-30,,0,Female,65,South,Premium,95.97,1,1,0,3,0,1,Bank Transfer,4.5,94.05
+CUST01222,2023-08-29,,0,Female,20,North,Basic,32.54,10,0,4,2,1,0,Credit Card,2.9,325.4
+CUST01223,2023-05-19,,0,Female,59,East,Premium,104.47,13,3,0,3,0,1,Credit Card,3.1,1276.6
+CUST01224,2023-07-28,,0,Female,28,West,Premium,100.1,11,0,0,2,1,1,Credit Card,4.2,1101.12
+CUST01225,2023-03-17,,0,Female,60,South,Premium,95.44,15,0,0,3,1,1,Bank Transfer,5.0,1431.55
+CUST01226,2022-07-13,,0,Male,34,North,Premium,101.48,23,2,0,1,1,1,Credit Card,2.9,2240.67
+CUST01227,2024-04-26,2024-05-26,1,Female,49,East,Basic,33.78,2,0,2,3,1,0,Bank Transfer,3.7,67.57
+CUST01228,2023-12-16,2024-05-14,1,Male,21,East,Basic,32.91,6,2,3,2,1,0,E-Wallet,3.1,189.53
+CUST01229,2023-01-27,,0,Female,21,North,Standard,59.9,17,1,0,1,0,1,E-Wallet,4.1,997.98
+CUST01230,2022-01-26,,0,Male,34,North,Basic,29.29,29,3,1,1,1,1,E-Wallet,1.9,798.35
+CUST01231,2023-03-11,,0,Male,58,West,Standard,59.88,15,2,0,2,1,0,Credit Card,3.2,862.25
+CUST01232,2022-06-22,,0,Male,36,North,Standard,63.67,24,6,1,3,1,0,Credit Card,2.9,1344.62
+CUST01233,2022-10-27,,0,Male,22,West,Premium,102.27,20,1,0,1,1,1,Bank Transfer,3.2,2004.51
+CUST01234,2023-10-07,,0,Female,49,West,Basic,28.83,8,0,1,3,0,1,Credit Card,1.0,230.66
+CUST01235,2022-11-22,,0,Female,39,Central,Premium,98.76,19,5,0,3,0,1,Credit Card,5.0,1688.75
+CUST01236,2023-02-14,,0,Male,23,East,Basic,28.54,16,0,0,3,0,0,Bank Transfer,1.0,456.72
+CUST01237,2022-04-28,,0,Male,52,East,Standard,56.8,26,2,1,3,1,0,Credit Card,4.0,1417.63
+CUST01238,2024-04-15,,0,Female,39,East,Standard,64.05,2,0,1,1,1,0,E-Wallet,2.2,128.09
+CUST01239,2024-02-26,,0,Male,18,Central,Premium,97.63,4,4,0,2,1,1,Credit Card,2.3,359.27
+CUST01240,2023-12-25,,0,Female,37,West,Standard,61.46,6,1,0,4,1,1,Cash,3.6,361.39
+CUST01241,2022-08-13,,0,Female,39,West,Premium,98.01,22,1,2,2,1,1,E-Wallet,4.2,2113.0
+CUST01242,2023-06-16,,0,Female,65,North,Premium,98.56,12,2,0,2,0,1,Credit Card,2.4,1135.39
+CUST01243,2022-04-23,,0,Female,28,Central,Premium,99.65,26,0,0,3,0,0,Bank Transfer,2.4,2590.86
+CUST01244,2022-05-20,,0,Male,30,North,Basic,31.63,25,1,1,2,0,0,Bank Transfer,2.2,774.83
+CUST01245,2023-07-13,,0,Female,59,Central,Premium,99.21,11,3,0,3,1,1,E-Wallet,3.7,1025.86
+CUST01246,2022-01-01,,0,Male,20,North,Premium,96.57,30,2,0,4,0,0,Bank Transfer,2.5,2781.28
+CUST01247,2022-03-31,,0,Male,26,South,Basic,30.05,27,2,1,1,1,0,Bank Transfer,4.8,778.82
+CUST01248,2023-10-16,2024-02-13,1,Female,29,East,Basic,27.69,8,1,1,3,0,1,Bank Transfer,2.3,217.09
+CUST01249,2022-11-16,,0,Male,40,East,Basic,34.62,19,1,0,1,1,1,Credit Card,4.0,644.65
+CUST01250,2023-07-04,,0,Female,31,West,Basic,29.21,12,0,0,2,0,1,Cash,5.0,350.52
+CUST01251,2024-03-15,,0,Female,50,South,Standard,57.99,3,0,0,3,1,0,Credit Card,3.6,173.96
+CUST01252,2024-06-12,,0,Female,35,East,Premium,105.91,1,0,1,3,0,1,Credit Card,1.7,105.91
+CUST01253,2022-05-19,,0,Female,66,West,Standard,62.21,25,2,0,3,1,1,Credit Card,3.9,1492.96
+CUST01254,2023-05-26,,0,Male,58,South,Standard,57.3,13,0,1,4,0,1,E-Wallet,3.3,744.9
+CUST01255,2024-05-17,,0,Male,26,East,Premium,97.62,1,7,2,2,1,1,Bank Transfer,3.5,83.95
+CUST01256,2024-04-24,2024-05-24,1,Female,40,North,Basic,31.41,2,1,2,3,1,1,E-Wallet,5.0,61.57
+CUST01257,2022-09-16,,0,Male,27,Central,Premium,100.12,21,3,0,2,0,0,E-Wallet,3.6,1976.38
+CUST01258,2023-11-04,2024-01-03,1,Female,36,South,Standard,62.66,7,1,4,2,0,1,E-Wallet,4.0,429.85
+CUST01259,2024-06-20,,0,Female,64,West,Standard,58.0,1,1,3,2,1,1,Bank Transfer,2.8,56.84
+CUST01260,2023-11-21,2024-05-19,1,Female,22,South,Basic,32.09,7,0,0,3,1,0,Credit Card,3.2,224.65
+CUST01261,2022-01-10,2024-03-30,1,Male,64,West,Standard,53.28,30,2,1,2,0,0,Credit Card,4.6,1534.32
+CUST01262,2022-09-18,2023-06-15,1,Male,69,South,Basic,29.53,21,1,0,3,1,1,Bank Transfer,3.6,607.66
+CUST01263,2023-10-12,,0,Male,40,West,Premium,98.14,8,3,1,3,0,0,Bank Transfer,3.8,738.0
+CUST01264,2022-06-21,,0,Male,47,East,Basic,28.62,24,2,3,1,0,1,Bank Transfer,4.5,659.52
+CUST01265,2024-06-16,2024-06-30,1,Female,42,North,Premium,99.68,1,1,1,2,0,1,Bank Transfer,5.0,97.69
+CUST01266,2022-01-13,,0,Male,45,East,Standard,63.41,29,2,2,2,1,0,Bank Transfer,2.3,1765.21
+CUST01267,2022-06-17,,0,Male,51,North,Basic,26.53,24,1,1,2,1,1,Credit Card,3.0,623.94
+CUST01268,2023-10-04,2024-05-01,1,Male,62,East,Standard,53.43,9,4,0,3,1,0,Credit Card,5.0,442.37
+CUST01269,2023-08-19,,0,Female,65,East,Basic,26.88,10,2,0,2,1,1,E-Wallet,5.0,258.01
+CUST01270,2022-11-17,,0,Female,64,South,Premium,103.06,19,1,1,3,0,1,Credit Card,3.2,1918.93
+CUST01271,2022-11-15,,0,Male,42,Central,Premium,95.06,19,0,1,3,1,1,E-Wallet,3.8,1806.05
+CUST01272,2023-09-05,,0,Male,27,West,Premium,98.27,9,2,0,2,1,1,Bank Transfer,3.9,849.09
+CUST01273,2022-11-25,,0,Male,31,West,Basic,32.51,19,0,1,3,0,1,Cash,3.7,617.67
+CUST01274,2024-02-24,,0,Male,59,West,Standard,59.81,4,2,1,1,0,1,E-Wallet,3.7,229.69
+CUST01275,2024-02-16,,0,Female,63,North,Standard,63.38,4,1,0,1,1,1,Bank Transfer,4.9,248.43
+CUST01276,2024-06-29,,0,Female,47,West,Premium,93.89,1,0,3,1,1,1,Bank Transfer,1.7,93.89
+CUST01277,2023-07-04,2023-10-02,1,Male,58,West,Basic,29.03,12,2,1,2,0,1,Credit Card,2.8,334.37
+CUST01278,2023-02-23,,0,Male,42,South,Standard,64.0,16,2,0,1,0,0,Bank Transfer,4.1,983.06
+CUST01279,2023-08-29,,0,Other,31,East,Standard,56.61,10,0,1,4,0,1,E-Wallet,3.0,566.09
+CUST01280,2022-04-05,,0,Male,52,West,Basic,33.09,27,0,0,2,0,1,Bank Transfer,3.8,893.55
+CUST01281,2024-03-27,,0,Female,69,Central,Basic,29.28,3,1,1,3,0,0,Bank Transfer,4.6,86.09
+CUST01282,2023-08-04,2023-12-02,1,Male,65,West,Standard,61.29,11,1,0,1,1,1,Credit Card,5.0,660.73
+CUST01283,2022-11-14,,0,Female,51,North,Premium,103.78,19,3,0,2,1,0,E-Wallet,3.8,1853.58
+CUST01284,2022-08-24,,0,Male,27,North,Premium,101.28,22,2,2,2,0,1,Credit Card,5.0,2139.02
+CUST01285,2022-11-30,,0,Female,52,North,Standard,58.22,19,2,1,3,1,0,E-Wallet,3.6,1061.86
+CUST01286,2024-06-03,2024-06-30,1,Other,28,West,Standard,61.68,1,1,1,2,0,1,Bank Transfer,3.2,60.44
+CUST01287,2023-01-11,,0,Male,28,South,Basic,28.0,17,2,1,2,0,1,Bank Transfer,2.0,457.04
+CUST01288,2023-04-04,,0,Male,38,Central,Premium,100.81,15,0,1,2,1,1,Credit Card,2.5,1512.15
+CUST01289,2022-05-17,,0,Male,38,West,Premium,96.23,25,1,0,3,0,0,Credit Card,3.5,2357.74
+CUST01290,2023-08-11,,0,Male,39,South,Premium,100.08,10,0,3,1,0,0,E-Wallet,3.5,1000.77
+CUST01291,2023-07-01,2024-01-27,1,Male,62,South,Premium,103.56,12,4,1,3,1,0,E-Wallet,3.7,1143.28
+CUST01292,2023-05-28,,0,Male,24,West,Basic,29.09,13,1,0,2,0,1,Bank Transfer,5.0,370.65
+CUST01293,2022-10-23,,0,Female,34,West,Premium,103.27,20,2,0,3,1,0,Bank Transfer,4.3,1982.8
+CUST01294,2022-11-16,,0,Male,19,South,Standard,69.27,19,2,1,2,0,1,Bank Transfer,4.3,1263.49
+CUST01295,2023-07-26,,0,Male,29,South,Basic,29.9,11,2,1,2,0,1,Bank Transfer,5.0,315.78
+CUST01296,2024-04-11,2024-05-11,1,Female,59,South,Standard,61.83,2,1,1,1,1,1,Bank Transfer,3.1,121.19
+CUST01297,2022-12-15,2024-02-08,1,Male,35,West,Basic,31.42,18,0,1,4,1,0,Credit Card,3.0,565.57
+CUST01298,2024-04-19,2024-05-19,1,Female,28,South,Basic,30.67,2,1,1,2,0,1,E-Wallet,4.7,60.1
+CUST01299,2024-02-18,2024-05-18,1,Male,33,North,Standard,62.35,4,1,2,4,1,0,E-Wallet,4.0,244.43
+CUST01300,2024-05-22,,0,Female,66,West,Standard,59.25,1,1,0,2,1,1,Credit Card,3.5,58.06
+CUST01301,2022-08-17,,0,Female,68,North,Premium,98.0,22,3,1,1,1,1,E-Wallet,3.4,2026.69
+CUST01302,2022-09-27,,0,Female,35,East,Basic,25.41,21,2,0,2,0,0,Bank Transfer,3.3,512.29
+CUST01303,2024-04-07,,0,Other,52,West,Basic,28.96,2,3,1,1,1,0,Credit Card,3.4,54.45
+CUST01304,2024-03-08,,0,Male,43,East,Basic,32.69,3,1,0,4,1,1,Credit Card,3.5,96.12
+CUST01305,2022-10-18,,0,Other,33,South,Basic,27.17,20,1,1,3,1,1,E-Wallet,3.2,532.54
+CUST01306,2023-12-26,2024-04-24,1,Male,23,South,Basic,30.73,6,3,0,3,1,1,E-Wallet,4.1,173.32
+CUST01307,2022-06-14,,0,Male,61,Central,Standard,59.62,24,0,1,2,0,0,E-Wallet,4.2,1430.9
+CUST01308,2022-01-05,,0,Male,60,South,Standard,58.13,30,2,3,2,1,1,E-Wallet,2.9,1674.08
+CUST01309,2024-04-30,,0,Female,64,East,Premium,94.43,2,1,0,4,1,1,Credit Card,4.4,185.08
+CUST01310,2023-01-14,,0,Male,64,South,Premium,104.08,17,1,1,1,1,1,Credit Card,2.2,1733.95
+CUST01311,2022-03-19,,0,Female,65,West,Standard,61.54,27,2,2,3,1,1,Credit Card,4.0,1595.16
+CUST01312,2023-02-14,,0,Female,59,South,Basic,37.99,16,2,1,2,1,1,E-Wallet,4.1,583.46
+CUST01313,2023-07-28,,0,Female,29,Central,Basic,33.23,11,0,1,4,1,0,Cash,3.4,365.51
+CUST01314,2022-05-12,,0,Female,30,South,Premium,104.01,26,0,1,3,1,1,Credit Card,3.6,2704.3
+CUST01315,2023-08-24,2024-04-20,1,Male,21,East,Standard,54.74,10,3,1,4,1,0,E-Wallet,3.3,514.57
+CUST01316,2024-01-19,,0,Male,56,East,Premium,94.69,5,1,4,2,1,0,Bank Transfer,3.0,463.98
+CUST01317,2022-02-11,,0,Male,19,South,Premium,100.12,29,0,2,1,1,1,Credit Card,3.5,2903.39
+CUST01318,2022-03-30,,0,Male,43,East,Premium,96.55,27,1,1,2,1,1,Bank Transfer,3.0,2554.6
+CUST01319,2023-02-06,,0,Male,44,East,Premium,97.95,17,0,1,3,0,0,E-Wallet,4.6,1665.08
+CUST01320,2022-10-23,,0,Male,44,Central,Standard,67.57,20,1,1,3,1,1,Credit Card,1.4,1324.35
+CUST01321,2024-04-19,,0,Male,32,West,Basic,33.56,2,3,0,1,1,1,E-Wallet,3.4,63.09
+CUST01322,2022-10-22,,0,Other,25,Central,Premium,97.18,20,1,0,2,1,0,Credit Card,1.6,1904.79
+CUST01323,2023-09-08,,0,Female,24,North,Standard,52.89,9,0,0,1,1,1,Credit Card,2.4,476.02
+CUST01324,2023-06-10,,0,Male,64,Central,Basic,26.93,12,1,1,3,0,1,Credit Card,2.9,316.7
+CUST01325,2024-03-10,,0,Female,63,South,Standard,58.32,3,0,0,1,0,0,E-Wallet,4.8,174.96
+CUST01326,2023-11-22,,0,Male,57,West,Standard,59.03,7,3,3,3,0,1,Bank Transfer,4.7,388.39
+CUST01327,2023-09-29,,0,Male,29,South,Premium,96.15,9,2,0,1,0,1,E-Wallet,3.6,830.76
+CUST01328,2023-02-26,,0,Female,30,North,Standard,63.38,16,0,0,2,0,1,Bank Transfer,3.6,1014.07
+CUST01329,2024-05-14,2024-06-13,1,Female,60,West,Basic,27.86,1,3,0,4,1,0,Bank Transfer,4.5,26.18
+CUST01330,2022-01-23,,0,Male,34,East,Premium,101.94,29,2,2,1,0,1,E-Wallet,4.6,2837.89
+CUST01331,2023-07-29,,0,Other,34,Central,Premium,100.15,11,0,0,1,1,0,Bank Transfer,2.9,1101.67
+CUST01332,2022-05-23,,0,Female,53,South,Standard,62.81,25,1,1,1,0,1,E-Wallet,4.2,1538.73
+CUST01333,2023-10-27,2024-02-24,1,Female,38,North,Basic,29.28,8,5,2,2,0,0,Credit Card,2.5,210.79
+CUST01334,2022-05-25,,0,Female,25,East,Standard,57.22,25,1,1,2,1,1,Bank Transfer,3.1,1401.77
+CUST01335,2022-08-13,,0,Female,22,Central,Standard,58.19,22,0,2,2,0,1,E-Wallet,4.1,1280.27
+CUST01336,2023-05-18,2023-10-15,1,Male,43,East,Basic,28.24,13,1,1,3,1,0,E-Wallet,2.8,359.73
+CUST01337,2024-03-31,,0,Male,33,Central,Basic,36.18,3,1,1,1,0,0,Credit Card,3.1,106.38
+CUST01338,2023-09-08,,0,Male,53,West,Standard,60.22,9,2,0,3,0,0,Bank Transfer,1.8,520.3
+CUST01339,2022-04-14,,0,Male,45,East,Standard,60.0,26,1,0,3,1,0,Bank Transfer,4.0,1528.9
+CUST01340,2022-02-08,,0,Female,46,East,Standard,62.64,29,2,2,4,0,1,Bank Transfer,2.6,1743.79
+CUST01341,2022-07-17,,0,Male,64,East,Basic,29.99,23,1,0,4,0,1,Credit Card,2.7,675.97
+CUST01342,2023-10-08,,0,Other,29,West,Standard,63.36,8,3,1,2,0,1,Credit Card,4.9,476.43
+CUST01343,2023-08-02,,0,Female,54,North,Premium,98.87,11,0,0,2,1,1,E-Wallet,2.8,1087.61
+CUST01344,2023-01-26,2023-10-23,1,Female,47,Central,Basic,28.57,17,1,0,3,0,1,E-Wallet,4.3,475.96
+CUST01345,2022-06-28,,0,Female,40,East,Basic,27.05,24,0,0,1,1,0,Bank Transfer,4.6,649.18
+CUST01346,2023-07-08,,0,Female,33,West,Standard,65.54,11,1,1,2,1,0,E-Wallet,4.4,706.52
+CUST01347,2023-03-24,,0,Male,31,North,Premium,99.78,15,4,2,1,1,1,Credit Card,3.3,1376.97
+CUST01348,2023-05-15,,0,Female,27,Central,Standard,56.47,13,1,0,2,0,1,Bank Transfer,3.1,719.4
+CUST01349,2022-01-15,,0,Male,24,West,Basic,30.58,29,1,2,2,0,1,E-Wallet,2.6,869.1
+CUST01350,2023-09-15,,0,Female,62,Central,Basic,28.04,9,0,0,1,0,1,E-Wallet,1.7,252.36
+CUST01351,2023-10-31,,0,Male,69,East,Premium,98.82,8,3,0,1,1,1,Bank Transfer,4.3,743.14
+CUST01352,2022-10-16,,0,Female,54,North,Basic,30.92,20,2,1,3,0,0,E-Wallet,4.2,593.71
+CUST01353,2023-04-23,,0,Female,46,West,Standard,64.55,14,0,1,1,1,0,Bank Transfer,4.0,903.74
+CUST01354,2022-08-19,,0,Male,20,North,Standard,60.29,22,2,1,4,1,1,E-Wallet,1.0,1273.43
+CUST01355,2023-02-24,,0,Male,32,East,Basic,27.86,16,0,1,1,0,1,Bank Transfer,3.3,445.71
+CUST01356,2022-06-06,,0,Other,53,North,Premium,98.48,25,0,0,3,1,0,E-Wallet,4.1,2461.88
+CUST01357,2023-07-04,,0,Female,64,North,Standard,61.96,12,2,2,2,0,1,Credit Card,4.8,713.77
+CUST01358,2023-03-17,,0,Female,63,South,Standard,54.11,15,2,1,1,0,1,Bank Transfer,3.8,779.26
+CUST01359,2022-04-07,,0,Female,69,North,Basic,26.86,27,0,1,2,0,1,Bank Transfer,3.7,725.27
+CUST01360,2023-02-15,,0,Male,36,Central,Basic,30.63,16,2,0,2,0,0,Bank Transfer,2.8,470.45
+CUST01361,2022-10-16,,0,Male,30,West,Standard,54.87,20,3,3,3,1,1,E-Wallet,3.9,1031.56
+CUST01362,2022-09-11,,0,Male,59,South,Standard,59.05,21,1,1,3,1,1,Cash,3.3,1215.3
+CUST01363,2022-07-15,2023-03-12,1,Female,38,West,Basic,28.56,23,1,3,1,0,0,E-Wallet,2.8,643.63
+CUST01364,2023-08-21,,0,Male,54,West,Basic,32.62,10,1,1,1,1,1,Credit Card,2.3,319.7
+CUST01365,2024-04-13,2024-05-13,1,Female,44,East,Basic,29.24,2,2,0,2,0,1,E-Wallet,2.6,56.14
+CUST01366,2023-06-06,,0,Female,69,East,Premium,103.55,13,2,1,1,0,1,Credit Card,3.8,1292.3
+CUST01367,2023-06-01,,0,Female,46,South,Premium,100.23,13,2,0,2,0,0,Bank Transfer,2.1,1250.83
+CUST01368,2023-09-27,,0,Female,37,East,Premium,105.32,9,2,0,4,1,1,E-Wallet,3.2,909.96
+CUST01369,2024-04-21,,0,Other,42,East,Basic,25.83,2,2,0,2,1,0,Credit Card,4.8,49.59
+CUST01370,2024-05-14,,0,Male,23,East,Premium,104.84,1,2,0,3,1,1,E-Wallet,2.1,100.65
+CUST01371,2022-04-28,,0,Female,53,West,Basic,28.76,26,0,0,3,1,1,E-Wallet,3.9,747.67
+CUST01372,2024-03-16,,0,Female,19,South,Standard,64.41,3,1,1,3,0,1,Bank Transfer,4.0,189.37
+CUST01373,2024-06-27,,0,Female,39,West,Premium,103.55,1,3,0,1,0,1,Credit Card,3.2,97.33
+CUST01374,2022-06-08,,0,Female,49,Central,Basic,21.43,25,1,0,3,1,1,Bank Transfer,4.1,525.14
+CUST01375,2024-03-25,,0,Male,33,West,Standard,61.43,3,3,1,3,1,1,Cash,3.3,173.23
+CUST01376,2022-08-16,,0,Male,35,Central,Basic,32.98,22,0,0,1,0,1,Credit Card,4.3,725.62
+CUST01377,2024-05-26,,0,Female,22,North,Basic,33.98,1,3,0,2,1,0,Bank Transfer,2.4,31.94
+CUST01378,2022-08-04,,0,Male,53,North,Standard,56.46,23,3,0,4,0,0,Credit Card,5.0,1220.67
+CUST01379,2023-11-27,,0,Female,47,Central,Standard,61.76,7,2,1,3,0,0,Credit Card,4.9,415.03
+CUST01380,2022-01-15,,0,Female,62,Central,Premium,100.58,29,0,1,1,1,1,E-Wallet,1.3,2916.68
+CUST01381,2022-06-06,,0,Male,36,West,Standard,61.28,25,1,2,2,1,1,Credit Card,4.7,1501.46
+CUST01382,2023-10-10,,0,Female,40,Central,Standard,62.99,8,1,0,2,0,1,Cash,2.9,493.82
+CUST01383,2022-09-18,2024-02-10,1,Male,51,South,Basic,33.46,21,3,0,2,0,0,Bank Transfer,4.9,660.5
+CUST01384,2022-06-06,,0,Female,30,North,Basic,28.02,25,1,1,2,1,1,Bank Transfer,4.5,686.56
+CUST01385,2022-02-16,,0,Female,60,North,Premium,100.79,28,2,1,1,1,0,Credit Card,2.4,2709.13
+CUST01386,2022-11-20,,0,Female,46,Central,Basic,30.11,19,0,0,3,1,1,Cash,4.1,572.15
+CUST01387,2024-04-23,,0,Male,53,East,Standard,59.27,2,1,0,3,1,0,Credit Card,2.8,116.17
+CUST01388,2023-11-16,,0,Male,39,East,Basic,29.56,7,1,0,3,0,0,Bank Transfer,4.0,202.77
+CUST01389,2022-05-10,,0,Female,69,Central,Standard,60.58,26,1,0,1,1,1,Bank Transfer,3.5,1543.53
+CUST01390,2023-02-15,,0,Female,69,South,Standard,58.18,16,2,0,3,1,0,Bank Transfer,2.8,893.71
+CUST01391,2022-04-05,,0,Female,64,East,Basic,32.64,27,1,1,1,0,1,Bank Transfer,2.2,863.63
+CUST01392,2023-09-19,,0,Male,53,Central,Basic,33.8,9,0,2,2,0,1,E-Wallet,3.7,304.18
+CUST01393,2024-01-25,,0,Male,26,South,Standard,57.53,5,0,1,4,0,1,Credit Card,4.0,287.64
+CUST01394,2022-10-19,,0,Male,56,South,Standard,63.94,20,0,0,2,1,1,Bank Transfer,3.3,1278.9
+CUST01395,2024-03-04,2024-04-03,1,Female,68,West,Basic,27.53,3,7,1,1,1,0,E-Wallet,2.7,71.04
+CUST01396,2024-03-21,2024-04-20,1,Male,36,South,Standard,62.68,3,0,1,1,1,1,Bank Transfer,3.0,188.05
+CUST01397,2022-10-10,,0,Male,55,East,Basic,33.94,20,3,2,2,1,1,Credit Card,2.4,638.06
+CUST01398,2022-03-10,,0,Female,23,East,Premium,99.71,28,2,1,3,0,1,Credit Card,4.2,2680.11
+CUST01399,2023-10-22,2024-04-19,1,Male,69,Central,Standard,57.56,8,2,0,4,1,0,Credit Card,1.3,442.05
+CUST01400,2022-01-11,2023-03-07,1,Other,64,Central,Basic,28.22,30,1,0,3,0,1,Credit Card,4.5,829.78
+CUST01401,2022-09-11,,0,Female,32,South,Standard,61.08,21,2,1,3,0,0,Bank Transfer,3.4,1231.28
+CUST01402,2024-04-21,,0,Female,37,North,Standard,65.88,2,1,1,3,1,0,Bank Transfer,4.0,129.13
+CUST01403,2024-05-21,,0,Male,26,West,Basic,24.91,1,0,0,3,0,0,Credit Card,4.1,24.91
+CUST01404,2023-07-04,,0,Male,49,North,Standard,60.29,12,1,0,1,1,0,Bank Transfer,3.6,709.02
+CUST01405,2022-05-14,,0,Female,21,South,Basic,29.73,25,2,0,4,1,0,Cash,3.1,713.42
+CUST01406,2023-12-13,2024-05-11,1,Female,67,South,Basic,28.62,6,0,1,2,1,0,Cash,4.6,171.72
+CUST01407,2022-01-23,,0,Female,35,North,Basic,29.75,29,1,1,4,0,1,E-Wallet,1.8,845.43
+CUST01408,2024-03-25,,0,Male,22,West,Standard,58.36,3,3,0,1,1,0,Credit Card,4.8,164.58
+CUST01409,2022-12-12,2023-09-08,1,Female,37,North,Basic,33.72,18,1,0,3,1,0,Credit Card,2.4,594.81
+CUST01410,2022-10-29,,0,Female,40,Central,Standard,64.02,20,3,0,3,1,1,E-Wallet,3.2,1203.53
+CUST01411,2022-12-29,,0,Female,28,East,Standard,60.25,18,1,4,4,1,0,Credit Card,4.9,1062.89
+CUST01412,2023-01-31,,0,Female,54,Central,Standard,59.57,17,0,1,3,1,0,Credit Card,5.0,1012.63
+CUST01413,2022-08-06,,0,Female,39,East,Premium,98.51,23,0,1,2,0,1,Bank Transfer,3.7,2265.75
+CUST01414,2022-05-21,,0,Female,21,South,Premium,100.26,25,2,0,2,1,0,Credit Card,2.1,2406.26
+CUST01415,2023-09-08,2023-10-08,1,Male,46,West,Standard,65.53,9,0,1,2,1,0,E-Wallet,4.4,589.8
+CUST01416,2022-07-29,2023-11-21,1,Female,61,North,Standard,59.68,23,1,1,1,1,1,E-Wallet,3.5,1345.16
+CUST01417,2023-09-15,,0,Male,51,West,Basic,27.47,9,2,1,1,1,1,E-Wallet,2.4,237.36
+CUST01418,2023-09-08,2023-12-07,1,Male,30,North,Premium,98.8,9,2,0,1,0,1,E-Wallet,3.7,853.6
+CUST01419,2024-04-07,,0,Male,59,Central,Basic,32.25,2,1,1,2,0,1,Credit Card,2.2,63.21
+CUST01420,2023-11-14,,0,Male,26,Central,Basic,27.84,7,1,3,4,1,1,E-Wallet,3.7,190.96
+CUST01421,2023-04-05,,0,Male,59,North,Standard,59.89,15,2,0,4,0,1,Bank Transfer,2.6,862.4
+CUST01422,2022-12-22,2023-07-20,1,Male,48,West,Basic,31.41,18,2,3,1,0,0,E-Wallet,1.5,542.74
+CUST01423,2022-11-20,2023-11-15,1,Female,24,North,Basic,28.06,19,2,1,1,0,1,Credit Card,1.8,511.89
+CUST01424,2022-05-13,,0,Female,21,South,Standard,54.7,25,1,2,1,0,0,E-Wallet,2.9,1340.07
+CUST01425,2024-06-06,,0,Male,36,Central,Standard,56.78,1,2,0,1,1,1,Cash,4.0,54.5
+CUST01426,2024-03-15,,0,Female,59,South,Standard,57.41,3,2,1,1,1,1,Credit Card,4.8,165.35
+CUST01427,2024-04-19,,0,Female,47,Central,Premium,99.3,2,0,0,2,0,1,Credit Card,4.9,198.61
+CUST01428,2022-05-07,,0,Male,48,Central,Basic,30.12,26,0,0,2,1,1,Credit Card,2.0,783.2
+CUST01429,2022-04-16,,0,Male,52,East,Basic,32.46,26,2,0,2,0,1,Bank Transfer,3.3,810.23
+CUST01430,2023-08-27,,0,Female,38,South,Standard,56.31,10,0,0,2,1,0,Credit Card,2.9,563.08
+CUST01431,2024-03-09,,0,Female,48,South,Basic,32.02,3,2,3,2,0,0,E-Wallet,3.4,92.23
+CUST01432,2023-01-13,,0,Female,36,East,Standard,58.88,17,2,0,3,1,1,Bank Transfer,4.9,960.88
+CUST01433,2024-06-23,,0,Male,48,West,Basic,24.63,1,2,3,3,0,1,Bank Transfer,3.7,23.65
+CUST01434,2022-02-20,2024-04-10,1,Male,49,South,Standard,60.03,28,2,2,2,1,1,E-Wallet,4.4,1613.63
+CUST01435,2022-01-29,,0,Male,19,North,Standard,63.94,29,1,0,1,1,1,Bank Transfer,5.0,1817.14
+CUST01436,2023-04-07,,0,Male,69,East,Standard,62.64,15,0,2,1,1,1,Bank Transfer,1.9,939.59
+CUST01437,2022-10-23,,0,Male,27,South,Standard,59.76,20,1,0,1,0,1,E-Wallet,3.0,1171.32
+CUST01438,2022-10-24,,0,Male,19,West,Standard,63.37,20,1,0,2,1,1,E-Wallet,4.1,1242.0
+CUST01439,2023-12-27,,0,Female,19,South,Basic,30.57,6,1,2,1,0,1,Credit Card,3.8,179.73
+CUST01440,2024-02-18,,0,Female,41,Central,Basic,32.93,4,1,0,2,1,1,Credit Card,4.5,129.1
+CUST01441,2023-02-11,,0,Male,34,North,Basic,25.01,16,1,1,1,0,1,Credit Card,3.1,392.08
+CUST01442,2024-02-08,,0,Female,49,East,Standard,56.24,4,0,1,3,1,1,Bank Transfer,3.7,224.96
+CUST01443,2024-03-24,2024-05-23,1,Male,33,Central,Standard,62.18,3,0,2,1,0,1,Credit Card,2.7,186.53
+CUST01444,2023-09-05,2023-11-04,1,Male,33,West,Standard,64.61,9,2,3,2,1,1,E-Wallet,4.6,558.21
+CUST01445,2023-02-09,,0,Male,63,Central,Basic,31.24,16,2,1,1,1,1,E-Wallet,3.5,479.88
+CUST01446,2022-12-12,,0,Female,56,Central,Standard,58.5,18,0,0,1,1,0,Credit Card,4.9,1052.96
+CUST01447,2023-09-14,,0,Other,48,West,Premium,97.44,9,2,1,3,1,1,Bank Transfer,4.9,841.87
+CUST01448,2023-02-24,2023-04-25,1,Female,60,Central,Basic,29.04,16,1,1,3,0,1,Bank Transfer,2.2,455.41
+CUST01449,2022-07-01,,0,Male,41,East,Basic,33.63,24,1,2,1,0,0,Bank Transfer,5.0,791.0
+CUST01450,2024-04-04,,0,Female,18,South,Basic,28.96,2,1,1,3,0,1,Bank Transfer,4.4,56.77
+CUST01451,2022-01-01,,0,Male,28,Central,Standard,63.13,30,1,0,2,1,1,E-Wallet,3.3,1856.12
+CUST01452,2024-04-10,,0,Female,38,East,Standard,61.95,2,3,0,2,1,1,Credit Card,4.3,116.46
+CUST01453,2023-07-21,,0,Female,21,South,Basic,35.13,11,2,1,2,1,1,Credit Card,3.0,370.99
+CUST01454,2023-01-06,,0,Male,24,South,Standard,60.59,18,0,2,3,0,1,Bank Transfer,4.9,1090.63
+CUST01455,2024-06-29,,0,Female,43,Central,Basic,29.84,1,3,1,1,1,1,Bank Transfer,3.6,28.05
+CUST01456,2023-10-23,,0,Female,64,East,Standard,63.28,8,1,2,2,1,0,Credit Card,4.4,496.14
+CUST01457,2023-03-07,2024-03-31,1,Male,67,Central,Standard,57.18,16,2,1,2,1,0,Credit Card,2.9,878.35
+CUST01458,2022-11-05,,0,Female,29,West,Standard,58.66,20,4,0,3,1,1,Bank Transfer,3.8,1079.31
+CUST01459,2022-05-17,,0,Male,48,South,Basic,24.95,25,3,1,4,0,1,Credit Card,4.4,586.32
+CUST01460,2022-07-21,,0,Female,34,Central,Premium,96.23,23,1,1,3,0,0,Cash,3.8,2168.96
+CUST01461,2023-03-12,2024-02-05,1,Female,50,South,Standard,65.76,15,1,2,3,0,0,Bank Transfer,4.1,966.67
+CUST01462,2022-11-09,,0,Female,28,East,Basic,32.07,19,0,2,4,1,1,Credit Card,2.7,609.27
+CUST01463,2022-04-27,,0,Female,45,North,Basic,25.88,26,4,0,3,1,0,Bank Transfer,3.8,619.0
+CUST01464,2023-10-28,,0,Female,49,Central,Standard,63.57,8,0,0,3,0,1,Credit Card,2.7,508.6
+CUST01465,2024-03-13,,0,Male,18,Central,Premium,97.88,3,2,0,4,0,1,Bank Transfer,3.5,281.89
+CUST01466,2023-07-29,,0,Female,64,South,Premium,101.91,11,3,0,1,0,1,Bank Transfer,3.0,1053.78
+CUST01467,2022-09-01,,0,Male,45,East,Standard,61.87,22,3,2,2,1,0,Bank Transfer,3.3,1279.43
+CUST01468,2023-06-21,,0,Female,59,West,Premium,104.98,12,2,0,3,0,1,E-Wallet,1.7,1209.43
+CUST01469,2023-08-25,2023-10-24,1,Male,24,East,Basic,28.38,10,0,0,4,0,1,Credit Card,3.5,283.77
+CUST01470,2022-03-16,,0,Male,19,Central,Basic,27.77,27,2,1,3,0,1,Cash,3.4,719.78
+CUST01471,2024-03-16,,0,Female,59,West,Premium,91.92,3,0,1,3,0,1,E-Wallet,2.0,275.77
+CUST01472,2023-01-21,,0,Male,41,East,Premium,99.62,17,2,1,4,1,0,Credit Card,3.8,1625.87
+CUST01473,2024-06-21,,0,Female,21,North,Standard,62.17,1,1,0,2,1,0,Credit Card,4.3,60.92
+CUST01474,2022-07-29,,0,Male,61,South,Premium,102.58,23,0,0,1,0,0,Credit Card,3.8,2359.25
+CUST01475,2023-04-20,,0,Male,36,East,Premium,103.75,14,2,0,1,1,0,Credit Card,4.3,1394.36
+CUST01476,2023-02-22,,0,Female,43,East,Premium,100.86,16,1,1,2,0,1,Bank Transfer,3.0,1581.48
+CUST01477,2022-12-13,,0,Male,28,North,Premium,101.5,18,1,0,2,1,1,Credit Card,3.3,1790.54
+CUST01478,2023-06-13,,0,Male,57,Central,Premium,100.19,12,1,1,2,0,0,Cash,3.6,1178.29
+CUST01479,2023-10-02,,0,Female,67,South,Basic,32.11,9,1,0,2,0,1,Credit Card,3.6,283.23
+CUST01480,2024-05-25,,0,Male,60,East,Premium,97.19,1,3,2,4,1,1,Credit Card,1.2,91.36
+CUST01481,2024-02-02,,0,Female,28,West,Basic,25.76,4,3,2,2,0,1,Credit Card,2.6,96.87
+CUST01482,2022-06-28,2023-08-22,1,Male,62,East,Premium,97.5,24,3,1,3,0,0,Credit Card,4.5,2199.69
+CUST01483,2022-07-01,,0,Male,20,South,Standard,60.63,24,4,2,4,1,1,E-Wallet,2.7,1338.73
+CUST01484,2023-10-26,2024-02-23,1,Female,29,East,Standard,56.09,8,1,1,2,1,1,Bank Transfer,3.3,439.74
+CUST01485,2022-01-25,,0,Male,20,North,Standard,58.09,29,1,0,2,1,1,Credit Card,3.4,1650.93
+CUST01486,2022-06-29,,0,Male,59,East,Basic,28.19,24,2,0,3,1,0,E-Wallet,2.2,649.41
+CUST01487,2023-12-11,,0,Male,44,East,Basic,32.34,6,0,1,3,1,1,E-Wallet,5.0,194.01
+CUST01488,2023-05-16,,0,Male,66,West,Premium,101.97,13,3,0,2,1,1,E-Wallet,3.5,1246.08
+CUST01489,2024-05-05,2024-06-04,1,Female,19,North,Premium,100.2,1,2,3,1,1,1,E-Wallet,2.6,96.19
+CUST01490,2022-06-10,,0,Male,66,North,Basic,31.34,25,0,2,1,1,1,Bank Transfer,4.1,783.58
+CUST01491,2022-06-26,,0,Female,33,East,Premium,101.4,24,2,0,1,0,0,Bank Transfer,3.2,2336.31
+CUST01492,2022-10-12,,0,Female,19,West,Premium,98.9,20,1,2,1,0,1,Bank Transfer,3.6,1938.42
+CUST01493,2022-03-04,,0,Male,47,East,Standard,58.36,28,2,0,1,0,0,Credit Card,4.9,1568.78
+CUST01494,2023-10-24,2024-05-21,1,Female,37,East,Basic,34.6,8,2,1,2,0,0,Bank Transfer,3.0,265.73
+CUST01495,2023-10-28,,0,Male,55,South,Premium,92.52,8,1,0,4,1,1,E-Wallet,4.6,725.38
+CUST01496,2022-06-05,,0,Other,45,South,Standard,57.77,25,1,1,3,0,0,Bank Transfer,3.2,1415.27
+CUST01497,2024-05-31,,0,Male,42,West,Premium,99.38,1,0,2,4,0,0,Cash,3.6,99.38
+CUST01498,2023-04-14,,0,Female,49,Central,Premium,101.67,14,3,1,3,0,1,Bank Transfer,3.8,1337.98
+CUST01499,2022-02-18,,0,Female,27,South,Premium,103.4,28,0,0,3,0,1,E-Wallet,3.2,2895.1
+CUST01500,2024-04-28,,0,Male,59,Central,Standard,65.56,2,2,1,2,1,0,Bank Transfer,2.5,125.88
+CUST01501,2022-03-25,2022-05-24,1,Female,57,North,Basic,29.71,27,0,0,2,1,1,E-Wallet,4.0,802.3
+CUST01502,2022-12-27,,0,Female,50,South,Basic,29.92,18,3,1,3,1,0,Bank Transfer,4.6,506.18
+CUST01503,2023-11-20,,0,Male,30,South,Basic,31.08,7,2,0,4,0,0,Credit Card,4.1,208.84
+CUST01504,2022-05-28,,0,Male,58,West,Basic,28.4,25,1,0,2,1,1,Credit Card,4.1,695.72
+CUST01505,2023-09-22,,0,Female,59,Central,Standard,56.44,9,1,1,1,1,0,Cash,3.0,497.78
+CUST01506,2022-12-08,,0,Female,64,South,Standard,59.7,19,0,0,3,1,1,Credit Card,4.2,1134.32
+CUST01507,2023-04-21,,0,Other,54,South,Premium,102.23,14,0,0,1,1,0,Bank Transfer,3.9,1431.17
+CUST01508,2022-03-04,,0,Female,33,West,Basic,29.26,28,3,0,1,1,1,Bank Transfer,4.4,770.16
+CUST01509,2023-12-02,,0,Female,62,West,Standard,61.23,7,3,1,3,1,1,Bank Transfer,3.6,402.9
+CUST01510,2022-12-26,,0,Female,39,Central,Basic,24.38,18,1,1,2,1,1,E-Wallet,4.1,430.13
+CUST01511,2023-07-15,,0,Male,37,North,Basic,30.05,11,0,0,3,1,1,E-Wallet,3.0,330.5
+CUST01512,2022-11-23,,0,Male,67,North,Basic,28.78,19,0,0,4,1,1,Cash,4.2,546.81
+CUST01513,2024-02-08,,0,Female,60,East,Standard,56.16,4,1,0,2,1,1,Bank Transfer,2.2,220.17
+CUST01514,2024-01-06,2024-02-05,1,Female,44,South,Basic,31.96,5,2,0,2,1,0,Bank Transfer,3.2,153.42
+CUST01515,2022-05-21,,0,Male,58,Central,Standard,65.53,25,1,0,1,0,1,E-Wallet,2.8,1605.41
+CUST01516,2022-08-03,,0,Male,33,South,Basic,32.96,23,1,0,2,0,0,Cash,5.0,742.92
+CUST01517,2023-03-11,,0,Female,51,Central,Premium,103.15,15,4,1,3,1,1,Cash,4.2,1423.49
+CUST01518,2024-06-09,,0,Female,49,Central,Premium,102.13,1,3,0,2,0,1,E-Wallet,2.4,96.0
+CUST01519,2023-12-24,,0,Male,43,Central,Premium,101.93,6,1,0,1,1,0,Credit Card,2.1,599.34
+CUST01520,2022-11-14,,0,Male,42,South,Premium,94.59,19,3,0,1,0,1,Credit Card,1.8,1689.41
+CUST01521,2022-02-01,,0,Male,19,West,Premium,99.61,29,3,1,2,0,0,E-Wallet,2.4,2715.26
+CUST01522,2023-11-01,,0,Male,29,South,Premium,101.52,8,2,0,2,1,1,E-Wallet,2.7,779.64
+CUST01523,2022-10-12,,0,Male,57,Central,Standard,61.58,20,2,0,3,1,0,E-Wallet,2.5,1182.42
+CUST01524,2022-11-01,,0,Male,26,East,Basic,33.81,20,3,0,2,1,1,Credit Card,3.0,635.54
+CUST01525,2023-03-05,,0,Female,29,North,Basic,26.89,16,4,2,1,0,0,Bank Transfer,4.3,395.86
+CUST01526,2023-04-22,,0,Male,43,Central,Basic,31.81,14,2,1,2,1,0,Credit Card,3.3,427.55
+CUST01527,2022-10-13,,0,Female,26,East,Standard,56.79,20,5,0,4,0,1,Bank Transfer,4.2,1022.31
+CUST01528,2022-05-24,,0,Female,27,West,Standard,59.35,25,3,0,1,0,0,Bank Transfer,2.4,1394.84
+CUST01529,2023-02-28,,0,Male,49,Central,Premium,99.8,16,1,1,3,0,1,Cash,3.1,1564.93
+CUST01530,2022-01-19,,0,Female,51,East,Premium,102.58,29,0,1,2,1,1,Credit Card,2.6,2974.75
+CUST01531,2022-01-18,,0,Male,65,Central,Standard,62.22,29,1,0,3,0,0,Bank Transfer,3.9,1768.43
+CUST01532,2024-02-08,,0,Female,37,South,Standard,60.35,4,2,3,1,1,1,Bank Transfer,3.3,231.75
+CUST01533,2023-08-13,,0,Male,56,East,Premium,93.53,10,0,0,4,0,0,E-Wallet,5.0,935.34
+CUST01534,2023-01-06,2024-03-01,1,Female,19,South,Basic,31.32,18,4,0,2,0,0,Bank Transfer,2.8,518.73
+CUST01535,2022-06-24,,0,Female,18,South,Premium,99.19,24,1,0,3,0,0,Cash,2.5,2332.88
+CUST01536,2022-07-13,2023-02-08,1,Male,68,East,Basic,34.17,23,4,0,1,1,1,Credit Card,3.8,722.94
+CUST01537,2023-05-17,,0,Male,53,North,Standard,63.45,13,0,3,3,1,0,Credit Card,3.3,824.86
+CUST01538,2022-04-23,,0,Female,41,East,Basic,27.18,26,2,2,3,0,1,E-Wallet,4.0,678.31
+CUST01539,2022-04-24,,0,Female,44,North,Premium,101.74,26,2,0,2,1,1,Bank Transfer,3.4,2539.34
+CUST01540,2022-08-10,,0,Male,19,Central,Standard,61.8,23,0,1,2,1,0,Credit Card,3.4,1421.3
+CUST01541,2023-11-09,,0,Female,48,Central,Basic,31.58,7,2,1,3,1,1,Bank Transfer,2.8,212.2
+CUST01542,2024-04-10,,0,Male,31,East,Basic,31.19,2,1,0,1,1,1,E-Wallet,3.2,61.13
+CUST01543,2023-10-06,,0,Female,19,Central,Standard,61.88,8,3,1,3,0,0,Credit Card,2.0,465.34
+CUST01544,2024-06-15,2024-06-30,1,Male,46,West,Premium,104.49,1,3,1,1,1,0,Credit Card,4.7,98.22
+CUST01545,2022-09-21,,0,Female,32,South,Premium,98.34,21,1,2,1,1,1,E-Wallet,4.8,2023.75
+CUST01546,2022-02-24,,0,Male,29,South,Standard,57.27,28,0,0,3,1,1,Bank Transfer,4.4,1603.63
+CUST01547,2024-05-20,,0,Male,54,North,Basic,32.34,1,2,1,1,1,1,Credit Card,3.0,31.04
+CUST01548,2023-10-05,,0,Male,45,Central,Standard,54.34,8,1,0,4,0,0,Credit Card,2.9,426.02
+CUST01549,2024-03-10,,0,Male,37,North,Standard,61.95,3,2,0,3,0,0,Bank Transfer,4.0,178.42
+CUST01550,2024-02-17,,0,Female,56,South,Premium,101.42,4,1,1,2,1,1,Credit Card,2.5,397.57
+CUST01551,2023-04-03,,0,Male,41,South,Basic,22.95,15,0,0,3,1,0,E-Wallet,4.6,344.3
+CUST01552,2024-05-27,,0,Female,38,Central,Standard,58.08,1,0,2,3,0,1,E-Wallet,1.1,58.08
+CUST01553,2022-06-11,,0,Male,27,West,Standard,64.72,25,2,1,1,0,0,Bank Transfer,3.0,1553.23
+CUST01554,2023-01-15,,0,Male,63,West,Premium,95.62,17,0,0,3,1,1,Cash,2.4,1625.51
+CUST01555,2022-03-28,,0,Male,31,Central,Premium,100.63,27,2,0,1,0,1,Bank Transfer,4.7,2608.27
+CUST01556,2022-02-24,,0,Male,54,Central,Premium,96.98,28,1,0,2,0,0,Credit Card,4.6,2661.0
+CUST01557,2023-04-21,,0,Male,35,North,Standard,57.86,14,3,2,2,0,0,E-Wallet,4.1,761.48
+CUST01558,2024-03-10,,0,Male,41,Central,Basic,35.74,3,1,0,3,1,1,Bank Transfer,5.0,105.07
+CUST01559,2022-06-27,,0,Female,31,West,Premium,100.36,24,1,1,1,1,0,Credit Card,3.5,2360.48
+CUST01560,2023-01-26,,0,Male,51,Central,Standard,61.54,17,0,0,1,1,1,Credit Card,4.1,1046.19
+CUST01561,2022-12-15,,0,Female,29,North,Basic,29.65,18,1,2,2,1,1,Bank Transfer,1.9,523.07
+CUST01562,2022-01-08,,0,Female,39,North,Standard,55.44,30,0,1,2,0,0,Credit Card,3.2,1663.34
+CUST01563,2024-04-12,,0,Male,23,North,Premium,96.44,2,1,1,3,0,0,E-Wallet,3.6,189.01
+CUST01564,2022-11-09,,0,Male,53,North,Basic,33.53,19,1,1,3,1,1,E-Wallet,2.6,624.24
+CUST01565,2024-01-29,,0,Other,62,East,Standard,60.45,5,1,0,1,0,1,Bank Transfer,3.8,296.2
+CUST01566,2024-04-14,,0,Female,53,Central,Standard,57.68,2,0,0,1,1,0,Bank Transfer,1.5,115.36
+CUST01567,2023-03-19,,0,Female,39,South,Basic,29.92,15,1,0,2,1,1,Bank Transfer,4.0,439.88
+CUST01568,2024-02-06,,0,Male,31,Central,Basic,31.97,4,3,2,2,0,1,Credit Card,3.1,120.23
+CUST01569,2022-11-24,2023-08-21,1,Female,33,East,Premium,101.35,19,2,1,1,1,1,Credit Card,2.7,1848.69
+CUST01570,2022-02-23,,0,Female,53,North,Premium,97.68,28,3,0,2,1,0,Credit Card,4.2,2570.95
+CUST01571,2024-01-31,,0,Female,42,East,Basic,25.26,5,0,0,2,1,0,Credit Card,5.0,126.32
+CUST01572,2022-08-27,,0,Other,49,West,Premium,98.77,22,2,0,1,0,1,Bank Transfer,4.4,2086.0
+CUST01573,2022-08-17,,0,Male,50,West,Premium,103.32,22,2,0,2,0,1,E-Wallet,2.7,2182.06
+CUST01574,2023-08-02,2024-03-29,1,Male,62,Central,Standard,62.55,11,2,1,3,1,1,Bank Transfer,4.2,660.56
+CUST01575,2022-02-20,2022-11-17,1,Female,53,Central,Standard,61.22,28,2,2,2,1,0,Cash,3.2,1645.63
+CUST01576,2023-09-01,2024-03-29,1,Female,37,South,Premium,99.48,10,6,1,3,0,1,E-Wallet,4.6,875.4
+CUST01577,2023-08-27,,0,Male,35,South,Standard,58.44,10,2,0,1,1,1,Cash,3.7,561.02
+CUST01578,2022-09-21,,0,Male,55,West,Basic,29.53,21,2,0,2,1,0,E-Wallet,2.0,595.39
+CUST01579,2023-02-22,,0,Male,20,North,Premium,102.34,16,0,0,2,1,0,Bank Transfer,3.3,1637.37
+CUST01580,2024-03-13,,0,Male,40,East,Standard,63.02,3,1,2,3,0,1,Bank Transfer,2.7,185.28
+CUST01581,2022-04-06,,0,Female,49,South,Basic,29.2,27,2,0,3,0,1,Credit Card,2.7,756.98
+CUST01582,2022-03-29,,0,Female,62,South,Standard,67.6,27,1,0,3,0,0,E-Wallet,3.2,1788.66
+CUST01583,2022-03-19,2023-10-10,1,Male,33,North,Standard,60.27,27,4,1,3,0,1,Bank Transfer,3.8,1497.04
+CUST01584,2022-10-15,,0,Male,22,North,Premium,98.95,20,1,1,1,1,1,Bank Transfer,4.4,1939.4
+CUST01585,2022-04-30,,0,Male,21,Central,Standard,64.42,26,1,0,3,0,1,E-Wallet,3.0,1641.35
+CUST01586,2024-03-24,2024-04-23,1,Male,38,East,Basic,23.88,3,1,1,3,1,1,Bank Transfer,4.7,70.19
+CUST01587,2023-05-06,,0,Female,57,North,Standard,61.43,14,1,1,4,0,1,Bank Transfer,1.8,842.82
+CUST01588,2023-03-28,,0,Other,68,South,Standard,59.77,15,4,0,3,1,0,Bank Transfer,2.7,824.85
+CUST01589,2023-05-15,2024-03-10,1,Female,31,South,Basic,34.33,13,0,2,3,0,0,E-Wallet,5.0,446.35
+CUST01590,2022-06-14,,0,Male,56,West,Standard,61.8,24,0,0,2,0,1,E-Wallet,2.4,1483.31
+CUST01591,2022-07-01,,0,Female,48,North,Premium,100.41,24,1,1,3,0,0,E-Wallet,4.8,2361.58
+CUST01592,2023-04-14,,0,Female,31,Central,Basic,31.98,14,2,0,4,1,1,E-Wallet,3.5,429.78
+CUST01593,2024-06-28,2024-06-30,1,Female,23,East,Standard,56.82,1,3,0,3,0,1,Credit Card,3.4,53.41
+CUST01594,2024-01-05,,0,Male,29,Central,Basic,32.89,5,0,2,2,0,0,Cash,4.4,164.45
+CUST01595,2024-04-02,,0,Male,33,South,Basic,25.96,2,2,0,1,0,1,Credit Card,4.3,49.84
+CUST01596,2022-01-07,,0,Male,34,Central,Standard,61.07,30,0,0,3,1,1,E-Wallet,4.8,1831.96
+CUST01597,2022-11-26,,0,Male,62,South,Basic,30.1,19,2,0,3,1,0,Credit Card,3.3,548.97
+CUST01598,2024-02-14,,0,Male,40,South,Premium,94.7,4,2,1,3,1,1,Bank Transfer,3.6,363.65
+CUST01599,2023-11-04,,0,Male,31,South,Basic,30.2,7,1,2,1,1,1,E-Wallet,3.2,207.15
+CUST01600,2022-05-31,,0,Female,24,South,Standard,60.84,25,2,0,3,0,1,Bank Transfer,2.4,1460.06
+CUST01601,2022-03-26,,0,Female,63,South,Basic,28.03,27,2,1,1,1,1,Bank Transfer,3.7,726.42
+CUST01602,2022-05-27,,0,Male,49,West,Premium,96.95,25,0,2,3,0,0,E-Wallet,3.3,2423.82
+CUST01603,2023-09-16,,0,Male,32,Central,Standard,61.47,9,3,0,1,0,0,Bank Transfer,1.6,520.01
+CUST01604,2023-01-16,,0,Female,61,West,Standard,61.08,17,1,0,3,1,0,Credit Card,4.6,1017.54
+CUST01605,2023-07-02,,0,Female,34,West,Basic,30.67,12,2,2,1,1,1,Bank Transfer,3.6,353.32
+CUST01606,2022-10-12,,0,Female,58,North,Standard,60.02,20,1,0,1,0,0,Credit Card,2.8,1176.32
+CUST01607,2023-12-01,,0,Other,64,North,Basic,28.29,7,2,1,2,0,0,E-Wallet,3.8,190.11
+CUST01608,2022-03-23,,0,Female,61,North,Premium,106.81,27,2,0,1,1,1,Credit Card,3.0,2768.43
+CUST01609,2023-05-29,2023-12-25,1,Other,51,East,Standard,59.1,13,5,1,3,1,0,Bank Transfer,3.7,691.41
+CUST01610,2024-06-15,,0,Male,22,North,Standard,57.39,1,2,1,4,0,0,Bank Transfer,4.9,55.1
+CUST01611,2024-03-25,,0,Male,62,Central,Standard,60.15,3,1,1,4,0,1,Credit Card,3.9,176.85
+CUST01612,2023-12-10,,0,Male,44,West,Standard,59.45,6,3,0,1,1,0,Bank Transfer,3.0,335.28
+CUST01613,2023-06-07,2024-05-02,1,Male,69,Central,Standard,59.03,12,0,1,3,1,1,Bank Transfer,2.5,708.31
+CUST01614,2024-01-16,,0,Male,40,North,Standard,65.61,5,2,1,2,1,0,Cash,2.8,314.94
+CUST01615,2023-01-21,,0,Female,57,East,Standard,56.6,17,1,0,4,0,0,E-Wallet,4.3,942.97
+CUST01616,2023-12-08,2024-02-06,1,Female,31,East,Standard,60.1,6,3,0,3,1,1,E-Wallet,3.4,338.98
+CUST01617,2023-04-16,,0,Female,32,West,Standard,56.8,14,1,1,1,0,1,Bank Transfer,4.1,779.32
+CUST01618,2022-04-29,2023-09-21,1,Male,60,Central,Basic,28.37,26,0,1,2,1,1,Bank Transfer,3.2,737.54
+CUST01619,2023-01-31,,0,Female,50,South,Premium,105.2,17,0,2,2,0,1,Credit Card,2.6,1788.37
+CUST01620,2023-06-16,,0,Female,48,Central,Standard,60.83,12,0,0,3,0,1,Bank Transfer,4.1,730.01
+CUST01621,2022-09-18,,0,Male,52,North,Standard,60.8,21,0,0,2,0,1,E-Wallet,2.7,1276.76
+CUST01622,2024-03-15,,0,Female,34,South,Premium,97.17,3,0,0,3,1,1,Bank Transfer,3.1,291.51
+CUST01623,2022-09-13,,0,Male,45,East,Basic,28.72,21,0,0,2,1,1,Bank Transfer,2.3,603.04
+CUST01624,2024-01-04,,0,Male,36,West,Premium,105.46,5,3,1,4,1,1,Credit Card,2.6,495.66
+CUST01625,2024-06-23,,0,Female,63,West,Premium,101.49,1,2,0,4,1,0,Credit Card,4.4,97.43
+CUST01626,2022-08-14,,0,Male,40,East,Premium,98.97,22,5,1,2,1,1,Credit Card,4.5,1959.62
+CUST01627,2022-02-22,,0,Male,49,North,Premium,101.31,28,0,0,3,1,1,Bank Transfer,4.6,2836.73
+CUST01628,2024-05-16,,0,Female,57,East,Standard,60.79,1,0,2,3,1,1,Bank Transfer,4.6,60.79
+CUST01629,2023-05-15,,0,Female,30,North,Basic,27.47,13,1,0,3,1,0,Bank Transfer,3.1,349.99
+CUST01630,2023-05-21,,0,Male,37,South,Standard,58.88,13,0,0,1,0,0,Bank Transfer,4.2,765.49
+CUST01631,2024-05-03,,0,Male,52,East,Basic,36.75,1,2,0,2,1,0,E-Wallet,4.6,35.28
+CUST01632,2022-12-30,2024-04-23,1,Male,22,North,Basic,31.17,18,1,2,2,0,1,E-Wallet,2.6,549.77
+CUST01633,2022-10-07,,0,Female,26,South,Premium,95.28,21,1,1,2,1,0,E-Wallet,3.7,1960.92
+CUST01634,2023-08-16,,0,Male,46,East,Basic,31.52,10,3,1,1,0,0,Bank Transfer,3.4,296.29
+CUST01635,2023-12-15,,0,Male,23,West,Premium,103.9,6,2,0,2,1,0,Bank Transfer,1.6,598.46
+CUST01636,2022-06-07,,0,Female,42,East,Premium,97.28,25,1,0,3,1,0,Cash,3.8,2383.28
+CUST01637,2023-09-24,2023-11-23,1,Female,48,Central,Premium,98.62,9,1,0,2,0,1,Credit Card,2.8,869.82
+CUST01638,2022-02-28,,0,Male,39,East,Premium,104.35,28,2,2,3,1,1,Credit Card,4.6,2804.96
+CUST01639,2023-12-28,,0,Female,19,Central,Premium,100.09,6,1,1,1,1,0,Bank Transfer,2.7,588.56
+CUST01640,2022-05-08,,0,Female,62,South,Premium,99.56,26,1,2,3,0,1,Bank Transfer,3.8,2536.82
+CUST01641,2024-01-06,,0,Male,22,East,Standard,55.98,5,0,0,4,0,0,Credit Card,3.6,279.91
+CUST01642,2023-12-22,2024-04-20,1,Male,44,South,Basic,33.2,6,1,1,2,0,0,E-Wallet,1.8,195.23
+CUST01643,2024-05-31,,0,Female,42,South,Premium,99.42,1,1,1,3,1,1,Bank Transfer,3.2,97.44
+CUST01644,2022-04-25,,0,Male,25,North,Premium,93.48,26,0,1,1,1,1,Bank Transfer,3.9,2430.4
+CUST01645,2022-07-28,,0,Female,18,South,Standard,55.27,23,2,0,3,1,1,Bank Transfer,4.5,1220.41
+CUST01646,2023-06-10,,0,Male,37,South,Basic,28.31,12,1,0,1,0,1,Bank Transfer,3.5,332.87
+CUST01647,2023-06-05,2023-10-03,1,Male,61,East,Standard,56.77,13,2,0,2,0,1,Credit Card,4.4,708.51
+CUST01648,2023-07-06,,0,Male,40,East,Basic,27.24,12,1,1,2,0,0,Credit Card,4.0,320.37
+CUST01649,2022-08-25,,0,Male,49,West,Premium,107.02,22,1,0,2,0,0,Credit Card,4.1,2307.44
+CUST01650,2022-10-08,,0,Male,28,North,Premium,102.11,21,4,1,2,1,0,E-Wallet,4.1,1972.81
+CUST01651,2022-12-25,,0,Male,56,South,Basic,22.26,18,1,2,2,1,1,Bank Transfer,3.2,392.63
+CUST01652,2022-07-20,,0,Female,64,North,Standard,59.05,23,1,2,2,0,0,Bank Transfer,2.5,1330.92
+CUST01653,2024-01-28,2024-03-28,1,Other,41,Central,Basic,29.72,5,3,1,3,1,0,Bank Transfer,5.0,139.69
+CUST01654,2022-10-05,,0,Female,28,South,Standard,55.56,21,0,0,2,0,1,Bank Transfer,4.3,1166.74
+CUST01655,2022-08-23,,0,Female,46,North,Basic,31.59,22,2,2,1,1,0,Credit Card,3.4,667.25
+CUST01656,2023-05-09,,0,Male,43,West,Standard,53.87,13,2,0,2,0,0,Credit Card,4.1,672.25
+CUST01657,2022-01-04,,0,Other,33,West,Standard,63.28,30,1,3,3,1,0,E-Wallet,3.9,1860.46
+CUST01658,2023-10-28,,0,Male,52,South,Basic,34.31,8,0,2,2,0,0,Bank Transfer,2.6,274.52
+CUST01659,2023-03-18,,0,Female,37,Central,Standard,67.05,15,0,1,2,1,1,E-Wallet,3.2,1005.72
+CUST01660,2022-01-29,,0,Other,63,West,Basic,25.27,29,2,0,2,0,1,Bank Transfer,4.8,703.43
+CUST01661,2022-04-19,2023-03-15,1,Female,20,West,Standard,55.88,26,1,2,2,0,0,E-Wallet,3.5,1423.75
+CUST01662,2023-09-02,,0,Other,18,Central,Basic,32.07,10,1,0,1,1,0,Bank Transfer,3.9,314.27
+CUST01663,2023-12-28,,0,Female,64,North,Standard,63.54,6,1,2,2,0,1,Credit Card,4.8,373.6
+CUST01664,2024-03-15,2024-04-14,1,Male,18,West,Premium,102.42,3,2,2,1,1,1,E-Wallet,3.5,294.96
+CUST01665,2022-03-16,,0,Male,34,East,Premium,103.23,27,1,1,1,1,1,Credit Card,2.6,2731.44
+CUST01666,2024-04-17,,0,Female,19,West,Premium,104.12,2,1,1,1,1,1,Credit Card,3.6,204.08
+CUST01667,2022-05-26,,0,Male,46,North,Premium,100.6,25,2,1,2,1,0,Credit Card,2.9,2414.32
+CUST01668,2022-05-08,,0,Female,37,North,Basic,29.35,26,0,3,2,0,1,E-Wallet,2.1,763.16
+CUST01669,2024-05-02,2024-06-01,1,Other,23,South,Basic,25.89,1,3,1,4,1,1,E-Wallet,4.3,24.33
+CUST01670,2022-02-11,,0,Male,25,East,Standard,59.1,29,3,0,2,1,0,E-Wallet,3.2,1610.95
+CUST01671,2022-12-22,,0,Female,46,North,Premium,99.56,18,1,0,3,1,1,Cash,1.0,1756.16
+CUST01672,2022-02-10,,0,Female,65,Central,Premium,97.14,29,0,3,1,0,0,Credit Card,3.8,2817.09
+CUST01673,2022-02-03,,0,Female,68,East,Basic,29.88,29,1,0,1,1,0,Bank Transfer,3.8,849.06
+CUST01674,2022-01-17,,0,Other,50,East,Standard,56.8,29,2,1,3,0,1,Bank Transfer,5.0,1581.39
+CUST01675,2023-11-08,,0,Female,20,Central,Basic,33.33,7,2,0,2,0,1,Cash,3.5,223.98
+CUST01676,2022-06-02,,0,Other,52,West,Premium,101.27,25,1,2,1,0,0,Credit Card,4.6,2481.05
+CUST01677,2023-01-13,,0,Female,22,Central,Standard,58.61,17,4,0,2,0,0,Cash,4.1,916.68
+CUST01678,2023-08-11,2024-05-07,1,Male,44,Central,Basic,30.56,10,3,3,2,0,1,Credit Card,2.9,287.23
+CUST01679,2023-08-22,,0,Male,61,West,Standard,56.67,10,4,0,3,0,0,E-Wallet,3.8,521.41
+CUST01680,2023-09-21,,0,Female,29,West,Standard,56.98,9,2,1,1,1,1,Bank Transfer,3.3,492.3
+CUST01681,2024-05-23,,0,Male,37,West,Premium,98.09,1,1,1,2,0,1,E-Wallet,2.8,96.13
+CUST01682,2022-12-08,,0,Female,62,West,Basic,29.41,19,0,1,3,1,1,Credit Card,3.0,558.87
+CUST01683,2022-01-27,,0,Female,37,West,Premium,100.41,29,2,1,4,0,1,Credit Card,2.8,2795.51
+CUST01684,2024-04-04,,0,Male,26,Central,Standard,60.43,2,2,0,3,0,1,Credit Card,3.5,116.02
+CUST01685,2022-10-14,2023-06-11,1,Female,56,South,Premium,96.03,20,2,1,1,1,1,Bank Transfer,3.5,1843.85
+CUST01686,2023-10-08,,0,Female,21,South,Premium,99.75,8,0,0,3,1,0,Bank Transfer,3.0,797.98
+CUST01687,2024-01-01,,0,Female,68,North,Basic,27.54,6,0,0,3,1,1,Cash,3.3,165.22
+CUST01688,2022-06-17,2023-03-14,1,Male,36,South,Basic,19.76,24,1,2,3,1,0,Bank Transfer,1.6,464.83
+CUST01689,2023-09-02,,0,Male,55,South,Standard,69.22,10,2,2,3,0,0,Credit Card,2.5,664.48
+CUST01690,2022-09-25,2024-01-18,1,Male,44,Central,Basic,27.59,21,6,2,4,1,0,Credit Card,3.2,509.94
+CUST01691,2024-01-19,2024-03-19,1,Female,62,West,Premium,97.76,5,2,0,1,1,1,Credit Card,5.0,469.25
+CUST01692,2024-03-31,,0,Male,60,West,Standard,55.95,3,0,0,1,0,0,E-Wallet,4.1,167.85
+CUST01693,2023-03-31,,0,Female,30,Central,Premium,96.82,15,0,1,3,1,1,E-Wallet,2.5,1452.26
+CUST01694,2024-06-24,,0,Male,30,South,Basic,29.42,1,3,0,1,1,1,Cash,5.0,27.66
+CUST01695,2023-11-16,,0,Male,39,Central,Basic,34.05,7,1,1,1,0,0,Bank Transfer,3.5,233.55
+CUST01696,2023-02-05,2023-09-03,1,Female,45,North,Standard,59.41,17,2,3,2,1,1,Credit Card,2.4,969.52
+CUST01697,2023-04-21,,0,Female,69,West,Basic,29.02,14,2,0,3,1,1,Credit Card,3.4,390.02
+CUST01698,2023-12-03,,0,Male,64,East,Standard,63.59,7,1,1,1,1,1,Bank Transfer,4.5,436.23
+CUST01699,2023-09-26,2023-10-26,1,Male,62,North,Premium,98.42,9,2,1,3,0,0,Cash,2.4,850.32
+CUST01700,2023-07-12,,0,Male,39,North,Standard,60.05,11,8,0,1,1,1,Credit Card,2.5,554.89
+CUST01701,2023-07-30,,0,Female,60,Central,Premium,97.23,11,1,2,1,0,1,Credit Card,5.0,1048.09
+CUST01702,2022-05-10,2022-08-08,1,Female,36,South,Basic,35.05,26,3,0,2,0,0,E-Wallet,3.8,856.51
+CUST01703,2024-04-01,,0,Male,25,West,Basic,33.14,3,1,0,1,0,0,E-Wallet,3.0,97.42
+CUST01704,2022-12-29,,0,Male,69,East,Premium,99.53,18,2,0,3,1,1,Credit Card,3.4,1719.9
+CUST01705,2023-12-06,,0,Male,25,North,Premium,98.79,6,0,1,3,1,1,E-Wallet,3.8,592.75
+CUST01706,2024-03-29,,0,Female,59,East,Standard,59.89,3,1,0,3,1,0,Credit Card,3.3,176.09
+CUST01707,2023-11-24,2023-12-24,1,Other,43,South,Premium,99.57,7,3,2,1,1,0,Cash,4.8,655.2
+CUST01708,2022-10-19,,0,Male,65,South,Standard,55.35,20,0,1,2,0,1,Credit Card,3.6,1106.99
+CUST01709,2023-01-06,,0,Female,68,East,Basic,33.24,18,3,3,1,0,0,Credit Card,4.2,562.39
+CUST01710,2024-03-04,2024-05-03,1,Male,43,West,Basic,29.31,3,0,1,1,1,1,Credit Card,3.6,87.93
+CUST01711,2022-01-29,,0,Male,40,South,Premium,105.69,29,1,1,2,1,0,Credit Card,3.5,3003.57
+CUST01712,2022-05-29,,0,Female,60,East,Basic,31.26,25,2,0,3,1,1,Bank Transfer,4.4,750.13
+CUST01713,2024-02-18,,0,Female,30,North,Standard,52.43,4,0,2,1,0,0,E-Wallet,4.4,209.71
+CUST01714,2022-10-23,,0,Female,45,East,Standard,56.15,20,0,1,1,0,1,Bank Transfer,1.9,1122.9
+CUST01715,2022-01-11,,0,Female,26,East,Standard,53.55,30,3,0,4,0,1,E-Wallet,3.5,1510.16
+CUST01716,2023-05-27,,0,Male,37,Central,Standard,56.11,13,1,0,2,0,1,Bank Transfer,5.0,714.81
+CUST01717,2023-11-07,,0,Female,36,South,Basic,25.09,7,4,1,4,0,1,Credit Card,3.1,161.57
+CUST01718,2022-04-23,2023-01-18,1,Male,65,West,Basic,30.75,26,0,2,4,1,0,Cash,4.0,799.44
+CUST01719,2022-07-06,,0,Female,56,West,Standard,59.04,24,2,1,2,1,0,E-Wallet,4.7,1360.32
+CUST01720,2024-03-17,,0,Male,68,Central,Standard,62.21,3,2,1,1,1,1,Credit Card,2.4,179.17
+CUST01721,2024-01-14,,0,Female,29,West,Standard,59.88,5,1,1,3,0,1,Bank Transfer,3.1,293.39
+CUST01722,2022-08-15,,0,Male,32,East,Standard,59.27,22,2,0,1,0,1,Bank Transfer,1.9,1251.76
+CUST01723,2022-11-06,2023-12-01,1,Male,48,Central,Basic,36.0,20,5,0,1,1,0,Credit Card,3.6,647.99
+CUST01724,2022-04-08,,0,Female,31,North,Premium,100.66,27,1,0,3,1,1,Bank Transfer,3.9,2663.42
+CUST01725,2022-02-24,2022-08-23,1,Male,28,South,Standard,59.75,28,2,2,2,1,1,Bank Transfer,4.1,1606.04
+CUST01726,2023-09-15,,0,Female,43,South,Basic,27.43,9,0,1,1,1,0,Credit Card,5.0,246.87
+CUST01727,2023-10-26,,0,Male,59,South,Standard,56.46,8,1,0,3,1,1,Credit Card,3.6,442.66
+CUST01728,2024-01-28,,0,Male,44,East,Premium,102.3,5,2,0,3,0,1,E-Wallet,2.3,491.05
+CUST01729,2023-02-10,,0,Male,28,North,Premium,102.12,16,3,0,1,0,1,Credit Card,2.6,1535.92
+CUST01730,2022-03-10,2022-07-08,1,Male,55,Central,Basic,34.7,28,2,1,1,1,0,Credit Card,2.7,932.86
+CUST01731,2022-11-08,,0,Female,51,Central,Standard,61.43,20,1,0,1,0,0,E-Wallet,3.7,1203.96
+CUST01732,2022-10-16,,0,Male,60,South,Basic,28.81,20,0,0,2,0,0,E-Wallet,5.0,576.21
+CUST01733,2024-02-01,2024-05-31,1,Female,36,North,Basic,31.52,5,1,1,3,0,1,Credit Card,3.4,154.46
+CUST01734,2023-07-02,2024-05-27,1,Female,23,North,Standard,59.75,12,2,0,3,0,1,E-Wallet,4.9,688.31
+CUST01735,2024-01-21,2024-03-21,1,Male,63,North,Standard,62.59,5,1,1,3,1,0,E-Wallet,3.4,306.67
+CUST01736,2022-05-28,,0,Female,69,West,Premium,103.99,25,1,0,1,0,1,Credit Card,2.3,2547.83
+CUST01737,2023-04-12,,0,Female,55,West,Basic,29.48,14,0,0,1,0,1,Bank Transfer,2.7,412.78
+CUST01738,2024-01-09,,0,Female,66,South,Basic,35.26,5,1,1,1,1,1,E-Wallet,2.8,172.78
+CUST01739,2022-09-01,,0,Male,59,North,Standard,63.56,22,2,2,1,1,0,Credit Card,3.4,1342.28
+CUST01740,2023-05-06,,0,Male,45,North,Basic,30.04,14,2,0,1,1,0,Bank Transfer,3.9,403.78
+CUST01741,2024-04-28,2024-05-28,1,Female,18,Central,Basic,32.0,2,1,1,2,1,1,E-Wallet,2.8,62.72
+CUST01742,2023-05-22,,0,Female,52,Central,Basic,30.91,13,2,0,1,1,0,Bank Transfer,4.3,385.71
+CUST01743,2022-12-31,2023-03-31,1,Female,57,South,Standard,60.06,18,2,2,3,1,1,Bank Transfer,4.5,1037.77
+CUST01744,2023-04-27,2023-09-24,1,Male,25,North,Basic,35.73,14,1,1,3,0,1,Bank Transfer,3.2,490.21
+CUST01745,2022-07-20,,0,Female,69,South,Standard,61.54,23,0,1,2,1,0,Credit Card,4.4,1415.48
+CUST01746,2022-06-03,,0,Male,64,Central,Basic,27.47,25,2,0,1,1,0,Bank Transfer,1.6,659.21
+CUST01747,2023-03-26,,0,Female,24,Central,Basic,26.91,15,1,2,3,1,1,Bank Transfer,1.1,395.52
+CUST01748,2023-05-16,,0,Male,28,West,Standard,57.03,13,2,0,4,1,0,E-Wallet,4.3,711.72
+CUST01749,2022-03-14,,0,Female,56,South,Basic,31.46,27,0,0,1,1,0,E-Wallet,3.1,849.38
+CUST01750,2023-12-14,,0,Male,21,South,Standard,58.97,6,1,1,3,1,1,Bank Transfer,5.0,346.72
+CUST01751,2022-10-23,,0,Male,42,North,Basic,30.99,20,1,0,3,0,1,Cash,3.4,607.4
+CUST01752,2022-01-17,,0,Female,29,North,Standard,62.8,29,1,0,2,0,1,Credit Card,2.5,1784.75
+CUST01753,2023-10-03,,0,Male,43,West,Basic,36.08,9,1,0,2,0,1,Credit Card,5.0,318.19
+CUST01754,2022-08-05,2023-03-03,1,Male,55,East,Basic,29.03,23,0,2,2,0,0,Credit Card,4.2,667.8
+CUST01755,2022-03-02,,0,Male,63,East,Standard,55.76,28,3,1,2,0,0,Credit Card,5.0,1467.72
+CUST01756,2023-09-08,,0,Female,29,East,Premium,105.37,9,1,0,2,0,1,Bank Transfer,2.9,929.34
+CUST01757,2022-02-11,,0,Female,60,South,Basic,25.62,29,1,0,4,1,1,Credit Card,3.9,728.08
+CUST01758,2022-01-25,,0,Male,68,South,Standard,55.5,29,2,0,3,1,1,Credit Card,2.6,1545.14
+CUST01759,2022-02-08,,0,Female,54,Central,Standard,65.29,29,1,2,1,1,0,Credit Card,1.8,1855.52
+CUST01760,2024-03-13,2024-04-12,1,Female,63,South,Standard,63.19,3,1,0,2,1,0,E-Wallet,4.2,185.77
+CUST01761,2022-05-11,,0,Male,41,South,Premium,101.44,26,0,0,3,0,0,E-Wallet,3.0,2637.56
+CUST01762,2023-05-13,,0,Female,33,South,Basic,29.84,13,1,2,1,1,1,E-Wallet,2.5,380.16
+CUST01763,2022-08-17,,0,Female,30,West,Premium,99.27,22,1,2,2,0,0,Credit Card,2.1,2140.31
+CUST01764,2022-04-18,,0,Female,42,South,Standard,58.04,26,2,0,4,1,0,Bank Transfer,3.7,1448.62
+CUST01765,2022-06-21,,0,Male,69,North,Basic,29.14,24,5,1,2,0,1,Credit Card,3.6,629.44
+CUST01766,2023-03-11,,0,Female,21,North,Premium,99.85,15,1,0,1,1,1,Credit Card,3.0,1467.76
+CUST01767,2023-04-23,2024-04-17,1,Female,28,Central,Standard,55.87,14,6,0,1,0,1,E-Wallet,2.8,688.28
+CUST01768,2022-04-12,,0,Male,49,West,Standard,57.53,27,1,2,2,0,1,Bank Transfer,4.3,1522.23
+CUST01769,2024-05-15,,0,Male,66,North,Standard,53.65,1,0,0,2,0,1,Credit Card,1.0,53.65
+CUST01770,2023-06-08,,0,Male,24,West,Standard,60.22,12,2,0,2,1,0,Bank Transfer,4.1,693.78
+CUST01771,2022-10-02,,0,Male,63,West,Basic,30.22,21,2,1,2,0,1,Credit Card,4.0,609.32
+CUST01772,2023-09-05,,0,Female,28,Central,Standard,65.33,9,2,1,1,1,0,Bank Transfer,2.3,564.41
+CUST01773,2022-02-13,,0,Male,45,West,Basic,31.12,28,1,3,1,0,0,Bank Transfer,1.6,853.84
+CUST01774,2024-03-27,,0,Male,58,South,Premium,98.32,3,2,1,2,0,1,Credit Card,4.1,283.17
+CUST01775,2022-01-17,,0,Female,40,West,Premium,99.39,29,4,1,1,1,1,Cash,2.3,2651.7
+CUST01776,2022-11-26,,0,Male,62,Central,Standard,61.45,19,3,1,3,1,1,Bank Transfer,5.0,1097.51
+CUST01777,2023-07-23,,0,Other,40,Central,Standard,60.67,11,3,2,1,1,1,E-Wallet,5.0,627.36
+CUST01778,2024-04-02,2024-05-02,1,Male,67,Central,Basic,31.72,2,0,1,3,0,1,E-Wallet,3.9,63.45
+CUST01779,2023-05-12,,0,Male,45,North,Basic,31.12,13,1,3,2,0,1,E-Wallet,3.4,396.48
+CUST01780,2024-03-25,,0,Male,60,South,Premium,99.23,3,2,0,2,1,1,Bank Transfer,3.3,285.79
+CUST01781,2022-01-12,2024-05-31,1,Male,64,North,Basic,28.38,30,1,2,3,0,1,Credit Card,1.8,834.45
+CUST01782,2022-11-14,,0,Male,43,East,Standard,58.22,19,2,0,2,1,0,Bank Transfer,3.2,1061.96
+CUST01783,2023-08-15,,0,Female,42,South,Premium,97.21,10,2,0,3,0,0,Bank Transfer,3.0,933.26
+CUST01784,2022-08-04,,0,Other,46,West,Premium,96.74,23,0,2,2,1,1,Credit Card,2.9,2225.1
+CUST01785,2022-12-05,,0,Male,36,Central,Standard,65.51,19,3,0,2,0,0,Bank Transfer,3.9,1169.93
+CUST01786,2024-02-15,,0,Female,50,East,Standard,60.36,4,2,1,3,0,1,E-Wallet,3.6,231.8
+CUST01787,2023-10-23,2024-01-21,1,Female,53,South,Standard,59.52,8,1,1,2,1,1,Cash,4.3,466.67
+CUST01788,2022-03-22,,0,Female,31,North,Premium,98.5,27,3,2,2,1,1,Bank Transfer,3.1,2499.99
+CUST01789,2023-12-28,,0,Male,31,Central,Standard,61.28,6,1,0,3,1,1,Bank Transfer,4.1,360.31
+CUST01790,2023-04-30,,0,Male,52,North,Standard,63.6,14,4,1,4,1,0,E-Wallet,3.5,819.18
+CUST01791,2023-01-09,,0,Male,47,South,Basic,32.16,17,0,1,2,1,1,Credit Card,4.1,546.72
+CUST01792,2023-12-11,,0,Female,45,South,Basic,32.75,6,0,1,2,1,0,Credit Card,3.4,196.53
+CUST01793,2022-07-19,,0,Female,34,East,Standard,58.23,23,5,0,1,1,0,Credit Card,5.0,1205.37
+CUST01794,2023-06-21,,0,Male,20,West,Premium,99.98,12,0,0,2,1,1,E-Wallet,1.1,1199.73
+CUST01795,2023-04-11,,0,Male,33,North,Premium,98.27,14,1,2,2,1,0,Credit Card,4.1,1348.26
+CUST01796,2022-03-30,,0,Female,63,East,Premium,100.31,27,1,0,3,1,0,Credit Card,4.4,2654.23
+CUST01797,2022-09-25,,0,Female,47,Central,Standard,63.81,21,1,0,2,1,1,Bank Transfer,2.2,1313.16
+CUST01798,2023-10-17,,0,Other,69,West,Premium,101.31,8,1,0,3,1,1,E-Wallet,5.0,794.26
+CUST01799,2023-07-25,,0,Female,46,East,Premium,104.87,11,2,1,1,1,1,Cash,3.5,1107.43
+CUST01800,2023-05-04,2023-08-02,1,Male,62,North,Standard,59.12,14,2,2,2,0,1,Bank Transfer,3.4,794.63
+CUST01801,2024-05-26,,0,Female,32,South,Basic,27.57,1,0,1,4,0,1,Cash,3.9,27.57
+CUST01802,2023-06-22,,0,Female,63,Central,Standard,61.53,12,0,0,1,1,0,Credit Card,4.4,738.32
+CUST01803,2022-02-16,,0,Male,42,North,Premium,100.35,28,3,1,1,0,1,Credit Card,3.6,2641.12
+CUST01804,2022-10-15,2023-11-09,1,Female,68,West,Basic,30.96,20,0,0,2,1,1,Cash,3.6,619.16
+CUST01805,2024-02-17,2024-04-17,1,Female,55,West,Premium,100.51,4,0,2,3,1,0,Bank Transfer,4.3,402.04
+CUST01806,2022-01-16,2023-01-11,1,Male,59,South,Basic,28.54,29,1,1,2,1,1,Credit Card,4.5,811.01
+CUST01807,2023-12-12,2024-03-11,1,Female,64,South,Standard,60.58,6,3,1,2,1,1,Bank Transfer,3.8,341.66
+CUST01808,2023-02-05,,0,Female,69,Central,Standard,62.91,17,2,2,3,0,0,E-Wallet,2.0,1026.69
+CUST01809,2024-03-04,2024-05-03,1,Female,55,Central,Standard,63.22,3,1,3,1,1,0,E-Wallet,2.5,185.86
+CUST01810,2022-03-27,,0,Male,40,South,Standard,58.52,27,0,2,3,1,0,E-Wallet,4.6,1580.08
+CUST01811,2022-09-07,,0,Male,42,South,Premium,100.68,22,2,1,1,0,1,Bank Transfer,3.2,2126.43
+CUST01812,2023-01-26,,0,Female,59,West,Standard,64.42,17,0,0,2,1,1,E-Wallet,2.9,1095.16
+CUST01813,2024-02-21,,0,Male,24,South,Basic,28.59,4,0,0,3,1,1,Bank Transfer,3.9,114.35
+CUST01814,2022-12-01,,0,Female,39,East,Standard,58.04,19,1,2,3,0,1,Bank Transfer,3.8,1080.74
+CUST01815,2023-09-21,2024-03-19,1,Female,34,North,Basic,32.37,9,0,1,3,1,1,E-Wallet,3.3,291.36
+CUST01816,2023-06-03,2024-01-29,1,Male,35,South,Basic,31.85,13,3,1,3,1,1,Bank Transfer,4.2,389.17
+CUST01817,2022-05-17,,0,Female,66,Central,Standard,57.48,25,1,2,2,0,1,Credit Card,2.2,1408.24
+CUST01818,2024-06-01,,0,Female,58,East,Premium,95.79,1,1,0,1,1,1,Bank Transfer,1.8,93.88
+CUST01819,2023-11-19,,0,Male,27,Central,Standard,60.62,7,2,0,1,1,1,Bank Transfer,5.0,407.4
+CUST01820,2024-04-19,,0,Female,27,East,Standard,58.73,2,1,0,3,0,1,Credit Card,2.4,115.12
+CUST01821,2023-05-13,,0,Female,24,South,Standard,54.94,13,1,1,3,1,1,Credit Card,2.0,699.91
+CUST01822,2024-04-06,,0,Female,65,North,Basic,27.93,2,3,1,4,0,1,Credit Card,3.2,52.51
+CUST01823,2023-12-28,,0,Female,67,Central,Premium,101.8,6,1,0,1,1,1,Credit Card,3.5,598.57
+CUST01824,2023-04-22,,0,Male,55,East,Standard,59.54,14,1,0,2,0,1,E-Wallet,3.0,816.83
+CUST01825,2023-08-17,,0,Female,44,West,Premium,104.69,10,2,4,2,0,1,Credit Card,3.3,1005.01
+CUST01826,2022-08-11,2024-03-03,1,Female,69,South,Basic,23.73,22,1,1,3,1,1,Credit Card,2.1,511.58
+CUST01827,2023-01-07,2024-02-01,1,Female,50,North,Basic,34.0,18,2,1,2,0,1,E-Wallet,4.2,587.59
+CUST01828,2023-02-06,,0,Female,18,South,Premium,98.96,17,4,1,3,0,1,E-Wallet,2.0,1547.71
+CUST01829,2023-03-19,,0,Male,61,West,Standard,58.52,15,2,0,2,1,0,Credit Card,3.5,842.76
+CUST01830,2023-05-05,,0,Female,51,North,Basic,25.34,14,1,0,1,1,0,Credit Card,3.7,347.62
+CUST01831,2023-09-07,,0,Male,21,West,Basic,31.39,9,1,0,1,1,1,Cash,4.1,276.82
+CUST01832,2022-09-30,,0,Male,34,South,Premium,94.51,21,2,0,1,1,0,Bank Transfer,3.7,1905.32
+CUST01833,2023-06-10,,0,Male,21,East,Standard,62.44,12,0,2,2,1,1,Cash,2.4,749.32
+CUST01834,2022-06-08,,0,Other,60,South,Standard,55.45,25,2,0,1,1,1,Credit Card,3.1,1330.8
+CUST01835,2022-06-01,,0,Female,43,South,Basic,25.92,25,3,0,2,0,1,Credit Card,2.8,609.19
+CUST01836,2023-09-12,,0,Female,21,South,Standard,56.42,9,1,1,2,0,1,Credit Card,1.9,497.59
+CUST01837,2022-07-07,2024-03-28,1,Female,18,Central,Premium,97.84,24,1,1,3,0,1,Credit Card,3.9,2301.25
+CUST01838,2024-03-23,2024-04-22,1,Female,24,West,Basic,32.82,3,1,1,3,1,1,E-Wallet,2.7,96.48
+CUST01839,2022-04-08,,0,Female,47,West,Standard,64.5,27,1,0,1,1,1,Cash,3.6,1706.72
+CUST01840,2022-05-11,,0,Female,67,West,Premium,98.15,26,1,0,1,1,1,Cash,3.4,2500.92
+CUST01841,2024-03-15,2024-05-14,1,Male,26,Central,Basic,29.85,3,5,0,1,1,0,E-Wallet,2.4,80.6
+CUST01842,2022-06-20,,0,Male,52,East,Standard,61.46,24,2,0,4,0,0,E-Wallet,2.3,1416.03
+CUST01843,2022-07-02,,0,Female,25,South,Standard,59.0,24,3,1,2,0,1,E-Wallet,3.2,1331.09
+CUST01844,2022-12-30,,0,Female,41,East,Standard,61.34,18,0,0,1,1,1,E-Wallet,2.2,1104.16
+CUST01845,2022-02-08,,0,Male,36,Central,Standard,59.98,29,1,0,3,1,1,Credit Card,4.5,1704.57
+CUST01846,2023-06-11,,0,Male,53,West,Standard,59.23,12,1,2,2,0,1,Bank Transfer,4.8,696.54
+CUST01847,2024-06-06,,0,Female,67,South,Standard,55.73,1,0,0,3,1,0,Bank Transfer,4.3,55.73
+CUST01848,2023-05-12,,0,Male,69,North,Standard,60.44,13,0,0,1,0,1,E-Wallet,3.8,785.68
+CUST01849,2023-05-31,,0,Female,60,North,Standard,62.87,13,1,0,2,1,0,E-Wallet,3.6,800.9
+CUST01850,2022-12-15,2023-01-14,1,Other,44,East,Basic,27.66,18,2,1,2,1,1,E-Wallet,2.5,477.88
+CUST01851,2023-02-01,2024-02-26,1,Male,49,West,Standard,54.09,17,2,2,3,1,1,Bank Transfer,4.3,882.67
+CUST01852,2023-12-23,,0,Male,31,North,Premium,99.03,6,1,0,3,0,1,E-Wallet,4.9,582.3
+CUST01853,2022-06-10,,0,Female,35,East,Standard,64.52,25,2,0,2,0,1,Cash,3.2,1548.46
+CUST01854,2022-01-16,,0,Female,45,Central,Standard,63.63,29,2,0,1,0,1,Credit Card,3.5,1771.34
+CUST01855,2023-05-08,,0,Female,46,East,Standard,58.25,13,2,1,2,1,1,Cash,2.7,726.94
+CUST01856,2023-03-02,,0,Other,33,East,Premium,101.36,16,2,2,4,0,1,Bank Transfer,3.2,1556.84
+CUST01857,2022-04-18,,0,Male,52,East,Premium,101.83,26,5,0,2,0,1,Bank Transfer,2.2,2382.84
+CUST01858,2024-06-12,,0,Female,64,South,Basic,34.46,1,1,1,3,1,1,E-Wallet,3.2,33.77
+CUST01859,2023-03-26,,0,Female,48,East,Standard,55.34,15,2,0,2,1,0,Bank Transfer,3.9,796.87
+CUST01860,2022-11-07,,0,Female,21,East,Standard,56.78,20,1,0,2,1,0,Bank Transfer,3.8,1112.96
+CUST01861,2024-01-09,,0,Male,54,South,Standard,53.96,5,1,0,2,1,1,Bank Transfer,3.8,264.41
+CUST01862,2022-06-19,,0,Female,34,South,Basic,27.95,24,0,1,3,1,0,Credit Card,1.1,670.91
+CUST01863,2023-06-30,,0,Female,56,Central,Premium,103.19,12,0,2,3,1,1,Bank Transfer,3.5,1238.27
+CUST01864,2023-02-18,,0,Male,65,West,Basic,28.31,16,2,1,2,1,1,Credit Card,4.1,434.85
+CUST01865,2022-09-08,2023-02-05,1,Male,63,North,Standard,56.07,22,0,1,2,0,1,Cash,3.5,1233.44
+CUST01866,2024-01-29,2024-03-29,1,Female,43,North,Standard,60.67,5,1,0,2,1,1,Credit Card,4.6,297.28
+CUST01867,2024-02-20,,0,Male,65,East,Basic,30.75,4,4,0,1,1,0,Bank Transfer,3.4,113.15
+CUST01868,2022-05-21,,0,Male,56,Central,Premium,96.94,25,1,1,4,0,0,Cash,3.9,2375.0
+CUST01869,2022-10-01,,0,Male,58,East,Premium,98.47,21,0,0,2,1,1,Cash,2.5,2067.91
+CUST01870,2023-02-20,,0,Female,21,North,Standard,60.44,16,0,0,3,0,0,E-Wallet,4.1,967.07
+CUST01871,2023-08-31,,0,Female,47,South,Standard,62.23,10,1,0,3,0,0,Bank Transfer,4.3,609.83
+CUST01872,2024-01-09,2024-03-09,1,Female,47,West,Basic,28.04,5,0,1,3,1,1,Credit Card,2.8,140.22
+CUST01873,2024-06-09,,0,Male,39,Central,Standard,57.61,1,2,1,4,1,1,Bank Transfer,2.1,55.31
+CUST01874,2022-02-08,2024-03-29,1,Female,28,South,Basic,35.73,29,1,0,2,1,1,Credit Card,3.0,1015.38
+CUST01875,2024-03-24,,0,Female,19,West,Standard,59.17,3,3,2,3,0,1,E-Wallet,2.5,166.85
+CUST01876,2022-01-29,,0,Female,61,Central,Premium,100.74,29,1,2,1,1,1,Credit Card,4.1,2862.98
+CUST01877,2023-04-22,,0,Female,29,Central,Basic,31.94,14,1,1,2,0,1,E-Wallet,3.0,438.15
+CUST01878,2022-11-14,,0,Male,47,North,Premium,94.63,19,1,2,3,0,1,Bank Transfer,4.2,1762.0
+CUST01879,2022-09-02,,0,Female,53,South,Basic,29.93,22,3,0,1,0,1,Bank Transfer,1.9,619.04
+CUST01880,2024-01-18,,0,Male,35,Central,Premium,95.05,5,1,2,3,0,0,Bank Transfer,2.7,465.76
+CUST01881,2023-11-28,,0,Female,43,Central,Basic,29.6,7,1,1,3,0,1,E-Wallet,2.7,203.04
+CUST01882,2022-09-29,,0,Male,24,West,Standard,64.11,21,2,0,3,1,1,Credit Card,3.8,1292.44
+CUST01883,2023-03-16,2024-02-09,1,Male,18,North,Basic,26.99,15,1,0,2,1,1,Bank Transfer,1.4,396.82
+CUST01884,2024-01-18,,0,Male,43,East,Premium,94.99,5,8,1,3,1,1,Credit Card,3.2,398.96
+CUST01885,2022-08-27,2023-07-23,1,Female,40,North,Standard,65.65,22,3,0,2,1,0,Credit Card,3.1,1357.71
+CUST01886,2023-01-12,,0,Male,43,East,Basic,26.55,17,3,1,3,1,0,Bank Transfer,3.9,424.25
+CUST01887,2022-09-23,,0,Female,62,South,Standard,55.49,21,1,0,2,1,1,Credit Card,3.6,1142.07
+CUST01888,2022-12-25,,0,Male,23,South,Standard,64.85,18,1,0,2,1,1,Credit Card,2.5,1143.9
+CUST01889,2022-12-06,2023-11-01,1,Male,23,Central,Standard,56.43,19,3,1,2,1,1,E-Wallet,1.2,1007.85
+CUST01890,2023-01-24,,0,Female,61,South,Premium,104.92,17,1,1,1,1,0,Bank Transfer,2.7,1748.05
+CUST01891,2023-07-31,,0,Male,25,Central,Standard,60.81,11,4,2,1,1,1,Credit Card,2.2,615.42
+CUST01892,2023-11-20,,0,Male,41,North,Basic,33.84,7,0,0,1,0,0,Credit Card,2.3,236.89
+CUST01893,2022-01-03,,0,Female,39,South,Basic,30.55,30,0,1,2,1,1,Credit Card,2.8,916.45
+CUST01894,2023-03-05,2024-03-29,1,Male,36,North,Standard,63.23,16,3,0,3,1,0,Bank Transfer,4.3,950.97
+CUST01895,2022-05-22,,0,Male,54,North,Standard,57.23,25,2,0,1,1,1,E-Wallet,2.2,1373.63
+CUST01896,2023-01-11,,0,Male,35,South,Standard,58.15,17,2,0,1,0,1,Bank Transfer,1.6,948.99
+CUST01897,2023-11-01,2023-12-31,1,Female,48,North,Basic,23.64,8,1,0,2,1,1,Credit Card,2.9,185.36
+CUST01898,2022-11-20,2024-03-14,1,Female,54,South,Standard,62.91,19,1,0,3,1,0,Bank Transfer,3.2,1171.3
+CUST01899,2022-05-26,,0,Female,47,South,Premium,101.25,25,1,1,1,1,0,Bank Transfer,3.2,2480.59
+CUST01900,2022-10-20,,0,Female,59,South,Basic,26.97,20,1,1,1,0,1,Bank Transfer,2.8,528.57
+CUST01901,2023-10-27,,0,Male,50,East,Standard,54.74,8,2,1,1,0,0,E-Wallet,3.3,420.43
+CUST01902,2023-03-08,,0,Male,27,North,Premium,100.84,16,2,2,2,1,1,Credit Card,3.7,1548.83
+CUST01903,2023-12-06,,0,Female,54,West,Standard,65.02,6,3,1,1,0,0,Credit Card,2.6,366.7
+CUST01904,2023-08-08,,0,Male,29,South,Basic,29.58,10,1,1,2,0,1,E-Wallet,4.5,289.85
+CUST01905,2023-02-03,,0,Male,47,North,Standard,58.01,17,3,0,3,0,0,Credit Card,3.3,927.07
+CUST01906,2024-03-27,,0,Male,44,Central,Premium,97.18,3,3,1,2,1,1,Credit Card,4.5,274.04
+CUST01907,2024-06-07,,0,Male,56,South,Basic,33.74,1,1,1,1,1,1,E-Wallet,3.8,33.06
+CUST01908,2022-12-10,,0,Other,26,South,Standard,57.65,18,1,0,2,1,1,E-Wallet,2.2,1016.99
+CUST01909,2022-05-20,,0,Male,38,West,Basic,28.88,25,1,1,2,1,0,E-Wallet,1.5,707.47
+CUST01910,2022-07-06,,0,Female,29,East,Standard,63.12,24,0,2,4,1,1,Credit Card,4.6,1514.76
+CUST01911,2024-03-15,,0,Male,46,East,Standard,61.9,3,1,1,1,0,1,Bank Transfer,2.6,181.99
+CUST01912,2022-03-02,,0,Other,50,South,Standard,58.99,28,1,0,3,1,0,Credit Card,3.4,1618.72
+CUST01913,2023-01-15,,0,Male,60,North,Basic,27.89,17,0,0,3,0,1,Bank Transfer,2.9,474.18
+CUST01914,2023-12-11,,0,Male,32,Central,Standard,64.39,6,1,0,1,1,1,Credit Card,4.8,378.59
+CUST01915,2024-03-17,,0,Female,19,Central,Standard,56.64,3,2,2,4,0,0,E-Wallet,3.4,163.13
+CUST01916,2023-03-16,,0,Female,69,North,Standard,59.36,15,0,1,2,1,1,Credit Card,2.1,890.39
+CUST01917,2022-11-15,,0,Male,56,South,Standard,55.47,19,2,1,3,1,1,Credit Card,3.2,1011.82
+CUST01918,2022-10-29,2023-03-28,1,Male,61,Central,Standard,63.56,20,1,0,1,0,0,Bank Transfer,4.6,1245.71
+CUST01919,2022-12-10,,0,Male,35,East,Premium,98.57,18,1,2,1,0,0,Cash,2.6,1738.69
+CUST01920,2022-01-11,,0,Male,20,North,Standard,57.89,30,1,1,2,0,1,E-Wallet,1.9,1702.0
+CUST01921,2022-03-03,,0,Male,24,West,Standard,61.97,28,2,0,2,1,1,Cash,4.2,1665.89
+CUST01922,2024-04-24,,0,Female,60,South,Premium,95.71,2,1,3,2,0,0,Bank Transfer,2.5,187.6
+CUST01923,2022-08-14,,0,Male,35,North,Basic,31.9,22,1,2,2,0,1,Credit Card,1.8,687.68
+CUST01924,2022-06-02,,0,Male,61,Central,Basic,28.91,25,1,1,2,1,1,Credit Card,2.6,708.26
+CUST01925,2023-12-12,,0,Female,55,South,Standard,56.37,6,0,2,2,1,0,E-Wallet,3.7,338.24
+CUST01926,2023-07-18,,0,Other,54,East,Standard,57.02,11,0,1,1,0,1,Credit Card,3.9,627.21
+CUST01927,2024-02-11,,0,Female,50,South,Premium,97.94,4,0,0,2,1,1,Credit Card,3.8,391.75
+CUST01928,2023-07-25,,0,Male,61,South,Premium,98.66,11,1,0,2,1,0,Credit Card,2.4,1063.53
+CUST01929,2023-08-07,,0,Male,48,East,Standard,56.39,10,0,1,2,1,1,Bank Transfer,4.3,563.94
+CUST01930,2023-10-22,,0,Female,28,East,Standard,60.87,8,3,1,1,0,1,Credit Card,4.2,457.77
+CUST01931,2024-05-10,,0,Male,21,South,Standard,56.32,1,1,1,1,1,0,Credit Card,3.9,55.19
+CUST01932,2023-07-29,,0,Male,35,East,Basic,22.89,11,3,1,1,1,0,Bank Transfer,2.4,236.73
+CUST01933,2022-11-06,,0,Female,21,North,Premium,105.75,20,2,1,4,1,0,Bank Transfer,2.8,2030.38
+CUST01934,2024-06-03,,0,Female,66,East,Premium,100.58,1,2,3,2,1,0,Bank Transfer,3.8,96.56
+CUST01935,2022-08-31,2023-10-25,1,Female,51,East,Standard,66.02,22,2,0,1,1,0,E-Wallet,4.0,1394.31
+CUST01936,2023-05-08,2023-08-06,1,Male,46,South,Basic,26.86,13,1,0,1,1,1,Credit Card,2.5,342.18
+CUST01937,2023-01-01,,0,Male,41,North,Basic,31.43,18,1,0,1,1,1,E-Wallet,5.0,554.41
+CUST01938,2022-11-26,,0,Other,39,West,Basic,32.67,19,2,1,2,1,0,Credit Card,3.3,595.97
+CUST01939,2022-04-17,2022-09-14,1,Male,19,West,Premium,99.42,26,2,2,1,0,1,Bank Transfer,4.4,2481.57
+CUST01940,2022-08-14,,0,Female,61,Central,Basic,25.66,22,2,1,2,0,0,Bank Transfer,2.2,541.87
+CUST01941,2024-04-04,,0,Female,23,East,Premium,99.2,2,4,0,2,0,0,Cash,3.7,182.52
+CUST01942,2022-08-06,,0,Female,59,East,Standard,61.87,23,3,0,3,1,0,Bank Transfer,2.2,1337.61
+CUST01943,2024-01-23,,0,Male,42,North,Standard,61.75,5,2,2,2,1,0,Credit Card,3.6,296.42
+CUST01944,2023-05-21,,0,Male,38,West,Standard,59.99,13,1,0,2,1,1,Bank Transfer,3.9,764.21
+CUST01945,2022-09-16,,0,Female,33,Central,Standard,62.68,21,1,1,3,1,0,Bank Transfer,4.0,1289.99
+CUST01946,2024-06-06,,0,Female,48,North,Standard,62.54,1,1,0,2,0,1,Bank Transfer,2.7,61.29
+CUST01947,2024-02-13,,0,Female,31,East,Premium,98.42,4,2,0,3,0,0,Credit Card,1.7,377.93
+CUST01948,2023-06-01,,0,Male,56,West,Standard,55.43,13,0,0,3,1,0,Bank Transfer,3.8,720.57
+CUST01949,2024-02-12,,0,Male,45,Central,Standard,60.56,4,3,1,2,1,1,Credit Card,3.1,227.71
+CUST01950,2022-02-23,2023-11-15,1,Female,49,South,Standard,57.75,28,2,1,2,0,0,E-Wallet,3.1,1552.32
+CUST01951,2022-02-16,,0,Female,45,West,Basic,30.42,28,1,1,4,0,1,Bank Transfer,2.5,834.76
+CUST01952,2023-12-28,,0,Female,68,Central,Standard,64.03,6,0,0,3,0,0,Credit Card,3.4,384.16
+CUST01953,2023-11-20,,0,Male,66,North,Premium,101.3,7,0,3,4,0,1,E-Wallet,3.5,709.12
+CUST01954,2023-06-05,,0,Female,26,South,Basic,33.88,13,1,2,1,0,1,Bank Transfer,4.5,431.62
+CUST01955,2022-04-09,2024-03-29,1,Female,62,Central,Basic,26.96,27,0,0,2,1,0,Credit Card,1.5,727.8
+CUST01956,2022-01-20,,0,Female,39,Central,Basic,33.25,29,1,1,4,0,1,Credit Card,2.1,945.03
+CUST01957,2024-06-08,,0,Male,49,East,Standard,65.02,1,1,0,2,0,1,Bank Transfer,3.9,63.72
+CUST01958,2024-01-23,2024-03-23,1,Male,22,West,Basic,30.18,5,2,1,4,1,0,Bank Transfer,1.3,144.88
+CUST01959,2023-07-27,2024-04-22,1,Female,40,East,Standard,66.96,11,1,1,1,1,1,Cash,2.7,721.79
+CUST01960,2024-06-09,,0,Male,22,South,Basic,27.42,1,1,0,4,0,0,Credit Card,5.0,26.87
+CUST01961,2023-05-05,,0,Male,59,Central,Basic,28.07,14,0,0,2,1,0,Credit Card,3.2,393.03
+CUST01962,2023-02-23,2023-10-21,1,Female,49,East,Standard,61.94,16,3,1,1,0,0,Cash,4.2,931.57
+CUST01963,2023-11-21,2024-03-20,1,Male,27,West,Basic,30.15,7,1,1,3,1,1,Cash,1.8,206.85
+CUST01964,2024-04-29,,0,Female,56,South,Premium,97.76,2,2,0,1,1,0,Credit Card,4.2,187.7
+CUST01965,2022-03-03,2023-06-26,1,Male,32,North,Basic,31.85,28,3,1,1,1,0,E-Wallet,3.1,838.22
+CUST01966,2022-05-25,,0,Female,24,East,Standard,61.06,25,4,1,1,0,1,Credit Card,3.8,1404.3
+CUST01967,2022-08-04,,0,Other,46,South,Basic,28.23,23,3,0,3,1,0,E-Wallet,4.0,610.36
+CUST01968,2022-01-03,,0,Male,64,North,Standard,60.56,30,0,0,4,1,1,E-Wallet,3.0,1816.71
+CUST01969,2022-06-09,,0,Male,20,East,Premium,102.27,25,3,2,1,0,0,Credit Card,4.0,2403.28
+CUST01970,2024-01-09,,0,Male,36,South,Premium,98.16,5,1,0,2,0,1,Credit Card,2.3,481.01
+CUST01971,2024-02-20,,0,Male,27,South,Basic,31.54,4,0,1,1,1,1,Credit Card,3.5,126.16
+CUST01972,2022-04-30,,0,Female,45,East,Standard,57.39,26,1,1,3,1,0,Credit Card,4.0,1462.27
+CUST01973,2024-06-11,,0,Female,46,South,Standard,57.97,1,2,0,1,0,0,Credit Card,2.9,55.65
+CUST01974,2022-03-30,2023-10-21,1,Male,32,Central,Basic,33.32,27,4,2,1,1,1,E-Wallet,2.5,827.79
+CUST01975,2022-11-25,,0,Male,52,East,Basic,31.83,19,4,2,1,0,1,Credit Card,3.0,556.41
+CUST01976,2023-08-03,,0,Male,23,South,Premium,94.33,11,2,0,2,0,0,Bank Transfer,4.6,996.12
+CUST01977,2024-06-28,2024-06-30,1,Female,29,North,Premium,98.87,1,2,1,3,1,0,E-Wallet,4.4,94.91
+CUST01978,2022-12-23,,0,Male,64,North,Premium,101.46,18,2,0,2,0,0,Bank Transfer,4.2,1753.21
+CUST01979,2023-09-02,,0,Female,55,Central,Premium,100.41,10,1,3,1,0,1,Bank Transfer,5.0,983.98
+CUST01980,2022-09-24,,0,Female,30,East,Standard,61.84,21,0,5,2,0,1,Credit Card,3.5,1298.74
+CUST01981,2023-09-09,,0,Female,46,South,Basic,30.34,9,0,0,3,1,0,Bank Transfer,3.7,273.04
+CUST01982,2022-11-19,,0,Male,36,South,Basic,29.59,19,0,1,1,1,0,Credit Card,1.5,562.25
+CUST01983,2023-09-27,,0,Female,20,North,Basic,29.5,9,1,2,1,1,0,E-Wallet,2.6,260.19
+CUST01984,2023-06-25,2023-07-25,1,Male,25,Central,Standard,63.26,12,3,1,1,0,0,Credit Card,4.0,713.61
+CUST01985,2023-10-11,,0,Male,25,North,Premium,102.07,8,2,0,3,1,1,E-Wallet,4.4,783.93
+CUST01986,2022-07-14,,0,Female,37,North,Premium,101.2,23,0,0,2,0,1,Bank Transfer,2.2,2327.7
+CUST01987,2024-01-08,,0,Female,64,Central,Premium,100.26,5,1,0,2,1,0,Bank Transfer,3.4,491.26
+CUST01988,2022-11-28,,0,Male,21,East,Premium,98.34,19,2,0,1,1,1,Credit Card,5.0,1793.79
+CUST01989,2022-06-19,,0,Male,68,South,Premium,99.07,24,0,1,2,0,0,Credit Card,3.4,2377.67
+CUST01990,2023-06-05,2023-09-03,1,Male,38,East,Basic,33.18,13,2,0,4,1,1,E-Wallet,4.9,414.14
+CUST01991,2023-04-08,,0,Male,20,West,Premium,102.9,14,1,2,1,0,1,Credit Card,3.8,1411.81
+CUST01992,2022-02-09,,0,Male,62,West,Standard,58.04,29,3,0,4,0,0,Credit Card,4.1,1582.29
+CUST01993,2023-06-21,,0,Male,25,West,Basic,30.29,12,2,1,2,0,1,Bank Transfer,2.6,348.94
+CUST01994,2022-09-18,,0,Male,40,Central,Premium,101.49,21,2,2,1,1,0,E-Wallet,1.9,2045.95
+CUST01995,2023-01-30,,0,Female,33,North,Premium,101.29,17,3,1,2,1,1,Bank Transfer,4.2,1618.61
+CUST01996,2022-08-14,,0,Female,30,East,Basic,31.27,22,1,0,4,0,1,E-Wallet,3.8,674.1
+CUST01997,2022-05-04,2023-09-26,1,Female,20,South,Basic,26.65,26,2,1,2,0,0,Bank Transfer,3.6,665.28
+CUST01998,2022-02-07,,0,Male,65,West,Standard,56.48,29,1,2,3,0,1,Credit Card,2.2,1605.04
+CUST01999,2022-11-24,2023-12-19,1,Female,26,East,Standard,63.5,19,5,2,1,0,1,Bank Transfer,3.1,1085.86
+CUST02000,2022-09-08,2023-06-05,1,Female,31,West,Premium,104.52,22,0,2,2,1,1,E-Wallet,2.9,2299.38
